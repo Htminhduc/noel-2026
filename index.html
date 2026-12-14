@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Noël 2026, bản ngắn</title>
-<meta name="claude:search" content="Bản tóm tắt một màn hình cho chuyến Noël 1 đêm 25–26/12, 5 người, một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi, tiền mỗi người, lựa chọn gợi ý và việc cần làm trước 16/12, giống một tấm thẻ quyết định nhanh.">
+<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 25–26/12, 5 người, một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi với tiền mỗi người, lựa chọn gợi ý, lịch di chuyển giờ đi giờ về, và danh sách hạn chót có ô đánh dấu lưu trên máy, giống một tấm thẻ quyết định kèm checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1510);--ink:light-dark(#10201a,#e7f0eb);--mute:light-dark(#4b5e56,#a8bcb3);--pine:light-dark(#0f4a37,#0c3326);--tint:light-dark(#edf5f0,#12231c);--red:light-dark(#cf3426,#ff7a6b);--blu:light-dark(#2463a8,#7fb6ff);--grn:light-dark(#1d7a57,#5cc79a);--snow:#f2f8f5}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1510);--ink:light-dark(#10201a,#e7f0eb);--mute:light-dark(#4b5e56,#a8bcb3);--pine:light-dark(#0f4a37,#0c3326);--tint:light-dark(#edf5f0,#12231c);--line:light-dark(#d3e2d9,#243a30);--red:light-dark(#cf3426,#ff7a6b);--blu:light-dark(#2463a8,#7fb6ff);--grn:light-dark(#1d7a57,#5cc79a);--snow:#f2f8f5}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif}
-main{max-width:880px;margin:0 auto;padding:clamp(20px,4vw,44px) max(16px,4vw,env(safe-area-inset-left,0px))}
+main{max-width:920px;margin:0 auto;padding:clamp(20px,4vw,44px) max(16px,4vw,env(safe-area-inset-left,0px))}
 h1{font-size:clamp(28px,4.5vw,42px);line-height:1.1;font-weight:800;margin:0 0 6px}
+h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 .sub{color:var(--mute);margin:0 0 22px}
 .mx{display:grid;grid-template-columns:minmax(7em,.9fr) repeat(3,minmax(0,1fr));gap:6px}
 .hd{font-weight:800;font-size:14px;padding:0 4px 2px;align-self:end}
@@ -28,16 +29,32 @@ h1{font-size:clamp(28px,4.5vw,42px);line-height:1.1;font-weight:800;margin:0 0 6
 .lau{color:var(--red)}.est{color:var(--blu)}.ott{color:var(--grn)}
 @media(max-width:540px){.mx{grid-template-columns:repeat(3,minmax(0,1fr))}.pl{grid-column:1/-1;margin-top:6px}.h0{display:none}}
 .note{font-size:13.5px;color:var(--mute);margin:10px 0 0}
-.box{display:grid;gap:14px 32px;margin-top:22px}
-@media(min-width:720px){.box{grid-template-columns:1fr 1fr}}
-.box>div{border-radius:12px;padding:16px 18px}
-.rec{background:var(--pine);color:var(--snow)}
-.rec h2,.todo h2{font-size:18px;margin:0 0 8px}
-.rec p{margin:0 0 8px}
-.todo{background:var(--tint)}
-ol{margin:0;padding-left:1.2em}li{margin:4px 0}
-a{color:inherit;text-underline-offset:3px}
-.rec a{color:var(--snow)}
+.rec{background:var(--pine);color:var(--snow);border-radius:12px;padding:16px 18px;margin-top:20px}
+.rec p{margin:0 0 6px}.rec p:last-child{margin:0}
+.rec a{color:var(--snow);text-underline-offset:3px}
+.two{display:grid;gap:28px 36px;margin-top:30px}
+@media(min-width:780px){.two{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.tt{display:grid;grid-template-columns:minmax(5.6em,auto) repeat(3,minmax(0,1fr));font-size:14.5px;line-height:1.35}
+.tt>div{padding:8px 6px;border-bottom:1px solid var(--line)}
+.tt .th{font-weight:800;font-size:13.5px;border-bottom:2px solid var(--ink)}
+.tt .rh{font-weight:600}
+.tt .rh small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
+.tt .all{grid-column:span 3}
+@media(max-width:480px){.tt{grid-template-columns:minmax(4.6em,auto) repeat(3,minmax(0,1fr));font-size:14px}.tt>div{padding:8px 4px}.tt .th{font-size:12px}}
+.tt b{font-weight:800}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{border-bottom:1px solid var(--line)}
+.chk label{display:grid;grid-template-columns:22px 5.2em minmax(0,1fr);gap:4px 10px;align-items:start;padding:10px 2px;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--grn);cursor:pointer}
+.chk .d{font-weight:800;font-size:14px;line-height:1.3}
+.chk .d small{display:block;font-weight:600;color:var(--mute);font-size:12px}
+.chk .d small.soon{color:var(--red)}
+.chk .t{font-size:15px;line-height:1.4}
+.chk .t small{display:block;color:var(--mute);font-size:13px}
+.chk input:checked~.t{color:var(--mute);text-decoration:line-through}
+.chk input:checked~.d small{visibility:hidden}
+input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.prog{font-size:13.5px;color:var(--mute);margin:0 0 4px}
 </style>
 </head>
 <body>
@@ -60,23 +77,66 @@ a{color:inherit;text-underline-offset:3px}
   <div class="c" role="cell"><b class="ott">$443</b><span>Cabin cạnh Nordik Spa</span></div>
  </div>
  <p class="note">Giá Airbnb, Kayak, Metro xem ngày 13/12/2026, chưa đặt gì. Xăng, ăn ngoài, chơi và bảo hiểm Turo là ước tính.</p>
- <div class="box">
-  <div class="rec">
-   <h2>Gợi ý: Cantons-de-l'Est, tiết kiệm, $226</h2>
-   <p>Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12. Chỉ 1 giờ lái.</p>
-   <p>Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199.</p>
-   <p><a href="chi-tiet.html">Xem bản chi tiết</a></p>
-  </div>
-  <div class="todo">
-   <h2>Cần làm</h2>
-   <ol>
-    <li>Chốt nơi và mức trước thứ Tư 16/12.</li>
-    <li>Đặt chỗ ở ngay sau đó: đêm 25 còn rất ít chỗ.</li>
-    <li>Linh đặt xe Avis trung tâm, nhận thứ Năm 24 (ngày 25 hãng xe đóng), trả trước 17:00 ngày 26.</li>
-    <li>Đi chợ trước 17:00 ngày 24.</li>
-   </ol>
-  </div>
+
+ <div class="rec">
+  <p><b>Gợi ý: Cantons-de-l'Est, tiết kiệm, $226.</b> Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12, 1 giờ lái. Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199.</p>
+  <p><a href="chi-tiet.html">Xem bản chi tiết</a></p>
+ </div>
+
+ <div class="two">
+  <section aria-labelledby="h-lich">
+   <h2 id="h-lich">Lịch di chuyển</h2>
+   <div class="tt" role="table" aria-label="Giờ đi, giờ về theo từng nơi">
+    <div class="th" role="columnheader"></div><div class="th lau" role="columnheader">Laurentides</div><div class="th est" role="columnheader">Cantons</div><div class="th ott" role="columnheader">Ottawa</div>
+    <div class="rh" role="rowheader">Thứ Năm 24</div>
+    <div class="all" role="cell">Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel). Đi chợ trước <b>17:00</b>.</div>
+    <div class="rh" role="rowheader">Thứ Sáu 25<small>rời Montreal</small></div>
+    <div role="cell"><b>9:30</b> → 10:30</div>
+    <div role="cell"><b>9:30</b> → 10:30</div>
+    <div role="cell"><b>9:00</b> → 11:00</div>
+    <div class="rh" role="rowheader">Nhận nhà</div>
+    <div class="all" role="cell">Khoảng <b>16:00</b> (giờ chính xác ghi trên trang Airbnb khi đặt)</div>
+    <div class="rh" role="rowheader">Thứ Bảy 26<small>trả nhà</small></div>
+    <div class="all" role="cell"><b>11:00</b>, rồi ăn trưa, chơi gần đó</div>
+    <div class="rh" role="rowheader">Lên đường về<small>tới Montreal</small></div>
+    <div role="cell"><b>15:00</b> → 16:00</div>
+    <div role="cell"><b>15:00</b> → 16:00</div>
+    <div role="cell"><b>14:00</b> → 16:00</div>
+    <div class="rh" role="rowheader">Trả xe</div>
+    <div class="all" role="cell">Trước <b>17:00</b> ở Avis Metcalfe (thứ Bảy đóng lúc 17:00)</div>
+   </div>
+   <p class="note">Bạn Kingston: tới Montreal trước sáng 25, hoặc nếu đi Ottawa thì tự tới thẳng Ottawa (khoảng 2 giờ lái).</p>
+  </section>
+
+  <section aria-labelledby="h-han">
+   <h2 id="h-han">Hạn chót</h2>
+   <p class="prog" id="prog"></p>
+   <ul class="chk" id="todo">
+    <li><label><input type="checkbox" data-k="chot"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Chốt nơi và mức</span></label></li>
+    <li><label><input type="checkbox" data-k="nha"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Đặt chỗ ở<small>Đêm 25 còn rất ít chỗ cho ở 1 đêm</small></span></label></li>
+    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Linh đặt xe Avis trung tâm<small>Nhận 24/12, trả trước 17:00 ngày 26</small></span></label></li>
+    <li><label><input type="checkbox" data-k="king"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Bạn Kingston chốt cách tới</span></label></li>
+    <li><label><input type="checkbox" data-k="h18"><span class="d" data-date="2026-12-18">T6 18/12<small></small></span><span class="t">Hạn hủy còn hoàn một phần<small>3 chỗ ở Ottawa. Chalet AuCalm không hoàn tiền sau 24 giờ</small></span></label></li>
+    <li><label><input type="checkbox" data-k="h20"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Lakefront Chalet, Porte de l'Estrie</small></span></label></li>
+    <li><label><input type="checkbox" data-k="avis"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Linh gọi Avis hỏi giờ ngày 24 và 26<small>(514) 866-2847</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nhận xe, đi chợ và SAQ trước 17:00<small>Ngày 25 gần như mọi cửa hàng đều đóng</small></span></label></li>
+    <li><label><input type="checkbox" data-k="tra"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Trả xe trước 17:00</span></label></li>
+   </ul>
+   <p class="note">Dấu tích chỉ lưu trên trình duyệt của người đang xem.</p>
+  </section>
  </div>
 </main>
+<script>
+{
+const K='noel26-han',box=document.getElementById('todo');
+let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const today=new Date();today.setHours(0,0,0,0);
+for(const d of box.querySelectorAll('.d')){const n=Math.round((new Date(d.dataset.date+'T00:00')-today)/864e5),s=d.querySelector('small');
+ s.textContent=n>1?`còn ${n} ngày`:n==1?'ngày mai':n==0?'hôm nay':'đã qua';if(n<=1)s.classList.add('soon')}
+const prog=()=>{const all=box.querySelectorAll('input'),done=[...all].filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
+for(const i of box.querySelectorAll('input')){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()})}
+prog();
+}
+</script>
 </body>
 </html>
