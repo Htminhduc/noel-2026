@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Noël 2026, bản ngắn</title>
-<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 25–26/12, 5 hoặc 7 người (nút chuyển; 7 người đi một minivan), một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi với tiền mỗi người, lựa chọn gợi ý, lịch di chuyển giờ đi giờ về, và danh sách hạn chót có ô đánh dấu lưu trên máy, giống một tấm thẻ quyết định kèm checklist.">
+<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 25–26/12, 5 hoặc 7 người (nút chuyển; 7 người đi một minivan), một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi với tiền mỗi người, lựa chọn gợi ý, lịch di chuyển giờ đi giờ về, lưu ý mùa đông, và danh sách hạn chót có ô đánh dấu lưu trên máy, giống một tấm thẻ quyết định kèm checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -59,6 +59,8 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
 .seg button{font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:9px 18px;min-height:44px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.win{margin-top:30px;border-top:2px solid var(--ink);padding-top:16px}
+.win ul{margin:0;padding-left:1.2em}.win li{margin:0 0 6px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -69,38 +71,38 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
  <div class="seg" id="seg" role="group" aria-label="Số người"><button type="button" data-n="5" aria-pressed="true">5 người</button><button type="button" data-n="7" aria-pressed="false">7 người, vừa 1 minivan</button></div>
  <div class="mx n5" role="table" aria-label="Tiền mỗi người theo nơi và mức, 5 người">
   <div class="h0" role="columnheader"></div><div class="hd" role="columnheader">Tiết kiệm</div><div class="hd" role="columnheader">Vừa</div><div class="hd" role="columnheader">Thoải mái</div>
-  <div class="pl lau" role="rowheader">Laurentides<small>khoảng 1 giờ</small></div>
-  <div class="c" role="cell"><b class="lau">$215</b><span>Chalet ven hồ</span></div>
-  <div class="c" role="cell"><b class="lau">$298</b><span>+ trượt tuyết</span></div>
-  <div class="c" role="cell"><b class="lau">$459</b><span>Chalet có hot tub + spa</span></div>
+  <div class="pl lau" role="rowheader">Laurentides<small>Chertsey, 1 giờ 15</small></div>
+  <div class="c" role="cell"><b class="lau">$225</b><span>Chalet có hot tub + sauna</span></div>
+  <div class="c" role="cell"><b class="lau">$349</b><span>+ spa Strøm</span></div>
+  <div class="c" role="cell"><b class="lau">$476</b><span>Chalet lớn hơn + spa</span></div>
   <div class="pl est" role="rowheader">Cantons-de-l'Est<small>khoảng 1 giờ</small></div>
   <div class="c pick" role="cell"><b class="est">$226</b><span>Nhà có hot tub + sauna</span></div>
-  <div class="c" role="cell"><b class="est">$310</b><span>+ trượt tuyết Bromont</span></div>
-  <div class="c" role="cell"><b class="est">$388</b><span>+ spa Balnea, minivan</span></div>
+  <div class="c" role="cell"><b class="est">$333</b><span>+ spa Balnea</span></div>
+  <div class="c" role="cell"><b class="est">$381</b><span>+ spa Balnea, minivan</span></div>
   <div class="pl ott" role="rowheader">Ottawa<small>khoảng 2 giờ</small></div>
   <div class="c" role="cell"><b class="ott">$199</b><span>Căn 3 phòng ngủ</span></div>
-  <div class="c" role="cell"><b class="ott">$334</b><span>Căn trung tâm + trượt tuyết</span></div>
-  <div class="c" role="cell"><b class="ott">$443</b><span>Cabin cạnh Nordik Spa</span></div>
+  <div class="c" role="cell"><b class="ott">$417</b><span>Căn trung tâm + Nordik Spa</span></div>
+  <div class="c" role="cell"><b class="ott">$496</b><span>Cabin cạnh Nordik + spa</span></div>
  </div>
  <div class="mx n7" role="table" aria-label="Tiền mỗi người theo nơi và mức, 7 người" hidden>
   <div class="h0" role="columnheader"></div><div class="hd" role="columnheader">Tiết kiệm</div><div class="hd" role="columnheader">Vừa</div><div class="hd" role="columnheader">Thoải mái</div>
-  <div class="pl lau" role="rowheader">Laurentides<small>khoảng 1 giờ</small></div>
+  <div class="pl lau" role="rowheader">Laurentides<small>Chertsey, 1 giờ 15</small></div>
   <div class="c" role="cell"><b class="lau">$256</b><span>Chalet có hot tub</span></div>
-  <div class="c" role="cell"><b class="lau">$331</b><span>+ trượt tuyết</span></div>
-  <div class="c" role="cell"><b class="lau">$426</b><span>+ spa Strøm</span></div>
+  <div class="c" role="cell"><b class="lau">$372</b><span>+ spa Strøm</span></div>
+  <div class="c" role="cell"><b class="lau">$437</b><span>+ spa, xe Enterprise</span></div>
   <div class="pl est" role="rowheader">Cantons-de-l'Est<small>khoảng 1 giờ 15</small></div>
   <div class="c pick" role="cell"><b class="est">$215</b><span>Nhà 4 phòng ngủ ở Dunham</span></div>
-  <div class="c" role="cell"><b class="est">$291</b><span>+ trượt tuyết Bromont</span></div>
-  <div class="c" role="cell"><b class="est">$480</b><span>Condo Bromont, hot tub chung + spa</span></div>
+  <div class="c" role="cell"><b class="est">$314</b><span>+ spa Balnea</span></div>
+  <div class="c" role="cell"><b class="est">$473</b><span>Condo Bromont, hot tub chung + spa</span></div>
   <div class="pl ott" role="rowheader">Ottawa<small>khoảng 2 giờ</small></div>
   <div class="c" role="cell"><b class="ott">$194</b><span>Căn tầng hầm ở Gatineau</span></div>
-  <div class="c" role="cell"><b class="ott">$305</b><span>Nhà ở Hull + trượt tuyết</span></div>
-  <div class="c" role="cell"><b class="ott">$400</b><span>Cabin cạnh Nordik Spa</span></div>
+  <div class="c" role="cell"><b class="ott">$388</b><span>Nhà ở Hull + Nordik Spa</span></div>
+  <div class="c" role="cell"><b class="ott">$453</b><span>Cabin cạnh Nordik + spa</span></div>
  </div>
- <p class="note">Giá Airbnb, Kayak, Metro xem ngày 13/12/2026, chưa đặt gì. Xăng, ăn ngoài, chơi và bảo hiểm Turo là ước tính.<span class="n7" hidden> 7 người đi một minivan 7 chỗ (Turo, hoặc Enterprise ở mức thoải mái).</span></p>
+ <p class="note">Giá Airbnb, Kayak, Metro xem ngày 13/12/2026 (Laurentides 5 người xem lại 14/12), chưa đặt gì. Xăng, ăn ngoài, chơi (spa) và bảo hiểm Turo là ước tính.<span class="n7" hidden> 7 người đi một minivan 7 chỗ (Turo, hoặc Enterprise ở mức thoải mái).</span></p>
 
  <div class="rec">
-  <p class="n5"><b>Gợi ý: Cantons-de-l'Est, tiết kiệm, $226.</b> Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12, 1 giờ lái. Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199.</p>
+  <p class="n5"><b>Gợi ý: Cantons-de-l'Est, tiết kiệm, $226.</b> Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12, 1 giờ lái. Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199. Muốn hủy được muộn khi thời tiết xấu: Laurentides, $225, chalet có hot tub và sauna, hủy miễn phí tới 24/12.</p>
   <p class="n7" hidden><b>Gợi ý cho 7 người: Cantons-de-l'Est, tiết kiệm, $215.</b> Nhà ở Dunham có 4 phòng ngủ, 8 giường, 2 phòng tắm, 4,5 sao (10 đánh giá), hoàn một phần nếu hủy trước 18/12, không có hot tub. Rẻ nhất là Ottawa, $194, nhưng chỉ 1 phòng tắm và không hoàn tiền sau 24 giờ.</p>
   <p><a id="chitiet" href="chi-tiet.html">Xem bản chi tiết</a></p>
  </div>
@@ -121,13 +123,13 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
     <div class="rh" role="rowheader">Thứ Bảy 26<small>trả nhà</small></div>
     <div class="all" role="cell"><b>11:00</b>, rồi ăn trưa, chơi gần đó</div>
     <div class="rh" role="rowheader">Lên đường về<small>tới Montreal</small></div>
-    <div role="cell"><b>15:00</b> → 16:00</div>
-    <div role="cell"><b>15:00</b> → 16:00</div>
-    <div role="cell"><b>14:00</b> → 16:00</div>
+    <div role="cell"><b>14:30</b> → 15:45</div>
+    <div role="cell"><b>14:30</b> → <span class="n5">15:30</span><span class="n7" hidden>15:45</span></div>
+    <div role="cell"><b>13:00</b> → 15:00</div>
     <div class="rh" role="rowheader">Trả xe</div>
     <div class="all" role="cell">Trước <b>17:00</b> <span class="n5">ở Avis Metcalfe (thứ Bảy đóng lúc 17:00)</span><span class="n7" hidden>ở chỗ đã thuê (hỏi giờ ngày 26)</span></div>
    </div>
-   <p class="note">Bạn Kingston: tới Montreal trước sáng 25, hoặc nếu đi Ottawa thì tự tới thẳng Ottawa (khoảng 2 giờ lái).</p>
+   <p class="note">Trời tối khoảng 16:15. Có tuyết thì đường chậm thêm 30–60 phút, nên giờ về đã để dư trước giờ trả xe. Bạn Kingston: tới Montreal trước sáng 25, hoặc nếu đi Ottawa thì tự tới thẳng Ottawa (khoảng 2 giờ lái).</p>
   </section>
 
   <section aria-labelledby="h-han">
@@ -139,15 +141,27 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
     <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t"><span class="n5">Linh đặt xe Avis trung tâm</span><span class="n7" hidden>Linh đặt minivan 7 chỗ</span><small>Nhận 24/12, trả trước 17:00 ngày 26</small></span></label></li>
     <li><label><input type="checkbox" data-k="king"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Bạn Kingston chốt cách tới</span></label></li>
     <li><label><input type="checkbox" data-k="h18"><span class="d" data-date="2026-12-18">T6 18/12<small></small></span><span class="t">Hạn hủy còn hoàn một phần<small class="n5">3 chỗ ở Ottawa. Chalet AuCalm không hoàn tiền sau 24 giờ</small><small class="n7" hidden>Nhà ở Dunham, cabin cạnh Nordik. AuCalm, condo Bromont, căn ở Gatineau không hoàn tiền sau 24 giờ</small></span></label></li>
-    <li class="n5"><label><input type="checkbox" data-k="h20"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Lakefront Chalet, Porte de l'Estrie</small></span></label></li>
+    <li class="n5"><label><input type="checkbox" data-k="h20"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Porte de l'Estrie (Cantons)</small></span></label></li>
     <li><label><input type="checkbox" data-k="avis"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t"><span class="n5">Linh gọi Avis hỏi giờ ngày 24 và 26</span><span class="n7" hidden>Linh hỏi chỗ thuê xe giờ nhận ngày 24, trả ngày 26</span><small class="n5">(514) 866-2847</small></span></label></li>
-    <li class="n7" hidden><label><input type="checkbox" data-k="h24"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Nhà ở Hull (Ottawa, mức vừa)</small></span></label></li>
-    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nhận xe, đi chợ và SAQ trước 17:00<small>Ngày 25 gần như mọi cửa hàng đều đóng</small></span></label></li>
+    <li><label><input type="checkbox" data-k="troi"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Xem dự báo thời tiết<small>Có cảnh báo bão tuyết hay mưa băng thì bàn lại</small></span></label></li>
+    <li><label><input type="checkbox" data-k="h24"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Hạn hủy miễn phí<small class="n5">Le Chantelois (Laurentides)</small><small class="n7" hidden>Nhà ở Hull (Ottawa, mức vừa)</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nhận xe, đi chợ và SAQ trước 17:00<small>Ngày 25 gần như mọi cửa hàng đều đóng. Đêm 24 đậu xe tránh biển dọn tuyết</small></span></label></li>
+    <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-25">T6 25/12<small></small></span><span class="t">Xem Québec 511 trước khi đi<small>Thêm Ontario 511 nếu đi Ottawa</small></span></label></li>
     <li><label><input type="checkbox" data-k="tra"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Trả xe trước 17:00</span></label></li>
    </ul>
    <p class="note">Dấu tích chỉ lưu trên trình duyệt của người đang xem.</p>
   </section>
  </div>
+
+ <section class="win" aria-labelledby="h-win">
+  <h2 id="h-win">Mùa đông</h2>
+  <ul>
+   <li>Năm nay ấm (El Niño): Noël có thể không có tuyết, có khi mưa hoặc mưa băng. Bảng không tính trượt tuyết: mức vừa dùng spa thay vào. Trượt phao cũng tùy thời tiết.</li>
+   <li>Trời tối khoảng 16:15. Có tuyết thì đường chậm thêm 30–60 phút, nên giờ về đã dời sớm.</li>
+   <li>Đêm 24 ở Montreal: đậu xe tránh biển cấm đậu khi dọn tuyết, kẻo bị kéo xe.</li>
+   <li>Không đi lên mặt băng hồ, sông. Mang giày đi tuyết, áo nhiều lớp, đồ bơi cho hot tub.</li>
+  </ul>
+ </section>
 </main>
 <script>
 {
