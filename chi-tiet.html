@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Kế hoạch Noël 2026</title>
-<meta name="claude:search" content="Kế hoạch chi tiết chuyến đi Noël 1 đêm 25–26/12 cho 5 người, một người lái xe thuê. So sánh 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa–Gatineau) ở 3 mức chi trong bảng 3×3, bấm vào ô để xem chỗ ở, xe, xăng, đi chợ, ăn ngoài, chơi. Có lịch từng ngày, danh sách đi chợ có giá, chỗ ăn, giá thuê xe ngày lễ và hạn hủy, giống một bảng so sánh ngân sách du lịch.">
+<meta name="claude:search" content="Kế hoạch chi tiết chuyến đi Noël 1 đêm 25–26/12 cho 5 hoặc 7 người (nút chuyển số người; 7 người đi một minivan), một người lái xe thuê. So sánh 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa–Gatineau) ở 3 mức chi trong bảng 3×3, bấm vào ô để xem chỗ ở, xe, xăng, đi chợ, ăn ngoài, chơi. Có lịch từng ngày, danh sách đi chợ có giá, chỗ ăn, giá thuê xe ngày lễ và hạn hủy, giống một bảng so sánh ngân sách du lịch.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -45,6 +45,10 @@ p{margin:0 0 12px}
 .cell[aria-pressed=true]{border-color:var(--ink);background:var(--bg)}
 .cell.lau b,.pl.lau{color:var(--red)}.cell.est b,.pl.est{color:var(--blu)}.cell.ott b,.pl.ott{color:var(--grn)}
 button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:24px;overflow:hidden;margin:0 0 14px}
+.seg button{font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:9px 18px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
 @media(max-width:560px){.mx{grid-template-columns:repeat(3,minmax(0,1fr))}.mx .pl{grid-column:1/-1;margin-top:8px}.mx .hd0{display:none}.cell{padding:8px}}
 .det{display:grid;gap:16px 40px;margin-top:22px;background:var(--tint);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
 @media(min-width:800px){.det{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
@@ -93,7 +97,8 @@ li{margin:4px 0}
    <div>
     <h1 id="h1">Noël 25–26/12, 5 người, Linh lái</h1>
     <p class="lead" id="lead1"></p>
-    <p class="lead">Ottawa rẻ nhất ở mức tiết kiệm và tiện cho bạn từ Kingston. Cantons-de-l'Est có hot tub và sauna ngay ở mức tiết kiệm. Laurentides gần Montreal và nhiều trò nhất.</p>
+    <p class="lead n5">Ottawa rẻ nhất ở mức tiết kiệm và tiện cho bạn từ Kingston. Cantons-de-l'Est có hot tub và sauna ngay ở mức tiết kiệm. Laurentides gần Montreal và nhiều trò nhất.</p>
+    <p class="lead n7" hidden>7 người vừa đủ một minivan 7 chỗ, nên tiền xe mỗi người rẻ hơn. Ottawa vẫn rẻ nhất. Ở Laurentides, đêm 25 chỉ còn Chalet AuCalm (có hot tub) đủ chỗ cho 7 người.</p>
     <div class="todo"><b>Chốt trước thứ Tư 16/12:</b> đi nơi nào, mức nào. Đêm 25 còn rất ít chỗ cho ở 1 đêm. Ngày 25 các hãng xe trong phố đóng cửa, nên Linh nhận xe từ thứ Năm 24.</div>
    </div>
    <svg id="map" role="img" aria-label="Sơ đồ: Montreal, Kingston, Ottawa–Gatineau, Laurentides và Cantons-de-l'Est, với thời gian lái xe"></svg>
@@ -107,10 +112,11 @@ li{margin:4px 0}
 <section class="band" id="chon">
  <div class="in">
   <h2>Mỗi người trả bao nhiêu: 3 nơi × 3 mức</h2>
-  <p class="note">Bấm vào một ô để xem chi tiết. Số là tổng cả chuyến cho mỗi người, chia đều cho 5.</p>
+  <div class="seg" id="seg" role="group" aria-label="Số người"><button type="button" data-n="5" aria-pressed="true">5 người</button><button type="button" data-n="7" aria-pressed="false">7 người, vừa 1 minivan</button></div>
+  <p class="note">Bấm vào một ô để xem chi tiết. Số là tổng cả chuyến cho mỗi người, chia đều cho <span class="nN">5</span>.</p>
   <div class="mx" id="mx"></div>
   <div class="det" id="det"></div>
-  <p class="note" style="margin-top:14px">Đi chợ tính theo danh sách ở mục Tiền ăn (giá Metro). Ăn ngoài: tiết kiệm $0, vừa 1 bữa trưa ngày 26 ($25), thoải mái $40. Chơi: tiết kiệm $30, vừa $70, thoải mái $100. Ăn ngoài, chơi, xăng và bảo hiểm Turo là ước tính. Giá chỗ ở là tổng Airbnb 1 đêm cho 5 người đã gồm phí, xem ngày 13/12/2026; chỗ nào cũng đã mở trang kiểm tra là đặt được đêm 25 và có máy báo khí CO. Nhiều chỗ khác hiện trong kết quả tìm nhưng không cho đặt riêng 1 đêm này.</p>
+  <p class="note" style="margin-top:14px">Đi chợ tính theo danh sách ở mục Tiền ăn (giá Metro). Ăn ngoài: tiết kiệm $0, vừa 1 bữa trưa ngày 26 ($25), thoải mái $40. Chơi: tiết kiệm $30, vừa $70, thoải mái $100. Ăn ngoài, chơi, xăng và bảo hiểm Turo là ước tính. Giá chỗ ở là tổng Airbnb 1 đêm cho <span class="nN">5</span> người đã gồm phí, xem ngày 13/12/2026; chỗ nào cũng đã mở trang kiểm tra là đặt được đêm 25 và có máy báo khí CO. Nhiều chỗ khác hiện trong kết quả tìm nhưng không cho đặt riêng 1 đêm này.</p>
  </div>
 </section>
 
@@ -120,7 +126,8 @@ li{margin:4px 0}
   <div class="d24">
    <h4>Thứ Năm 24/12, cả 3 nơi giống nhau</h4>
    <ul>
-    <li>Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel). Gọi (514) 866-2847 hỏi giờ ngày 24, vì có thể đóng sớm.</li>
+    <li class="n5">Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel). Gọi (514) 866-2847 hỏi giờ ngày 24, vì có thể đóng sớm.</li>
+    <li class="n7" hidden>Linh nhận minivan 7 chỗ: Turo (chủ xe gửi địa chỉ sau khi đặt; chọn xe không ở gần sân bay) hoặc Enterprise, 4827 boul. Métropolitain Est. Hỏi giờ mở ngày 24 và 26.</li>
     <li>Đi chợ và SAQ trước 17:00 cho cả chuyến: ngày 25 gần như mọi cửa hàng đều đóng.</li>
     <li>Nếu thuê Turo thì nhận xe sáng 25 và đi chợ ngày 24 không cần xe.</li>
    </ul>
@@ -131,27 +138,27 @@ li{margin:4px 0}
     <div class="day"><h4>Thứ Sáu 25/12</h4><ul>
      <li><b>9:30</b> rời Montreal (khoảng 1 giờ). Trưa ăn sandwich mang theo.</li>
      <li><b>Trưa</b> trượt phao ở Glissades des Pays-d'en-Haut, Piedmont (khoảng $26–28 cho 2 giờ, giá năm trước; giờ ngày 25 xem glissade.ca). Mức vừa: trượt tuyết Sommet Saint-Sauveur (năm 2023 không mở buổi tối 24 và 25).</li>
-     <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël; mức thoải mái có hot tub.</li>
+     <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël; <span class="n5">mức thoải mái có hot tub.</span><span class="n7" hidden>Chalet AuCalm có hot tub ở cả 3 mức.</span></li>
     </ul></div>
     <div class="day"><h4>Thứ Bảy 26/12</h4><ul>
      <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
      <li>Mức thoải mái: Strøm spa nordique, Saint-Sauveur (khoảng $70,50; thường mở 10:00–22:00).</li>
      <li>Mức vừa và thoải mái: trưa ở rue Principale, Saint-Sauveur.</li>
-     <li><b>Trước 17:00</b> trả xe ở Avis Metcalfe.</li>
+     <li><b>Trước 17:00</b> trả xe.</li>
     </ul></div>
    </div>
    <div>
     <h3 class="est">Cantons-de-l'Est</h3>
     <div class="day"><h4>Thứ Sáu 25/12</h4><ul>
-     <li><b>9:30</b> rời Montreal tới Granby (khoảng 1 giờ). Trưa ăn sandwich mang theo.</li>
+     <li><b>9:30</b> rời Montreal tới <span class="n5">Granby (khoảng 1 giờ)</span><span class="n7" hidden>Dunham, hoặc Bromont ở mức thoải mái (khoảng 1 giờ 15)</span>. Trưa ăn sandwich mang theo.</li>
      <li><b>Trưa</b> đi bộ đường mòn ở Bromont hoặc quanh hồ Boivin, Granby (miễn phí). Mức vừa: trượt tuyết Bromont (vé nửa ngày khoảng $68, giá cũ; giờ ngày 25 cần kiểm tra).</li>
-     <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël, rồi hot tub và sauna ở nhà.</li>
+     <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël<span class="n5">, rồi hot tub và sauna ở nhà.</span><span class="n7" hidden>. Nhà ở Dunham không có hot tub; condo ở Bromont (mức thoải mái) có hot tub dùng chung.</span></li>
     </ul></div>
     <div class="day"><h4>Thứ Bảy 26/12</h4><ul>
      <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
      <li>Mức thoải mái: Balnea, Bromont (khoảng $40 ban ngày, cộng thuế; giờ lễ gọi 450-534-0604).</li>
      <li>Mức vừa và thoải mái: trưa ở Granby hoặc Bromont.</li>
-     <li><b>Trước 17:00</b> trả xe ở Avis Metcalfe.</li>
+     <li><b>Trước 17:00</b> trả xe.</li>
     </ul></div>
    </div>
    <div>
@@ -165,7 +172,7 @@ li{margin:4px 0}
      <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
      <li>Mức thoải mái: Nordik Spa, Chelsea, buổi sáng (khoảng $99; giờ lễ cần kiểm tra).</li>
      <li>Dạo ByWard Market. <b>Khoảng 14:00</b> chia tay bạn Kingston, về Montreal.</li>
-     <li><b>Trước 17:00</b> trả xe ở Avis Metcalfe.</li>
+     <li><b>Trước 17:00</b> trả xe.</li>
     </ul></div>
     <p class="note">Kênh Rideau thường tới tháng 1 mới mở trượt băng.</p>
    </div>
@@ -222,8 +229,9 @@ li{margin:4px 0}
 
 <section class="band" id="xe">
  <div class="in">
-  <h2>Xe: ngày 25 chỉ còn Turo, nên thuê Avis từ thứ Năm 24</h2>
-  <p class="note" style="margin-bottom:6px">Giá tổng trên Kayak, xe trong phố (không lấy ở sân bay), xem ngày 13/12/2026. Avis tính từ 24/12 tới 17:00 ngày 26; Turo tính từ 10:00 ngày 25 tới 17:00 ngày 26, chưa gồm bảo hiểm.</p>
+  <h2><span class="n5">Xe: ngày 25 chỉ còn Turo, nên thuê Avis từ thứ Năm 24</span><span class="n7" hidden>Xe cho 7 người: một minivan 7 chỗ, nhận từ thứ Năm 24</span></h2>
+  <p class="note n5" style="margin-bottom:6px">Giá tổng trên Kayak, xe trong phố (không lấy ở sân bay), xem ngày 13/12/2026. Avis tính từ 24/12 tới 17:00 ngày 26; Turo tính từ 10:00 ngày 25 tới 17:00 ngày 26, chưa gồm bảo hiểm.</p>
+  <p class="note n7" style="margin-bottom:6px" hidden>Giá tổng trên Kayak, minivan trong phố (không lấy ở sân bay), xem ngày 13/12/2026. Tính từ 12:00 ngày 24 tới 17:00 ngày 26, trừ dòng ghi 25→26. Giá Turo chưa gồm bảo hiểm. Avis trung tâm không còn minivan.</p>
   <div id="cars"></div>
   <div class="cols" style="margin-top:22px">
    <ul>
@@ -232,12 +240,15 @@ li{margin:4px 0}
    </ul>
    <ul>
     <li><b>Turo</b> là xe của người dân cho thuê, nhận được ngày 25. Linh cần tài khoản Turo được duyệt trước. Bảo hiểm Turo tính riêng (gói Standard khoảng 18–25% giá thuê, theo một nguồn không chính thức). Xem giới hạn km, và chủ xe có thể hủy.</li>
-    <li>5 người với Nissan Kicks hơi chật: mỗi người một balo nhỏ. Ford Escape rộng hơn; minivan rộng nhất.</li>
+    <li class="n5">5 người với Nissan Kicks hơi chật: mỗi người một balo nhỏ. Ford Escape rộng hơn; minivan rộng nhất.</li>
+    <li class="n7" hidden>7 người vừa đủ một minivan 7 chỗ (Grand Caravan, Pacifica). Khi dựng đủ 3 hàng ghế, cốp sau còn ít chỗ: mỗi người một balo nhỏ.</li>
+    <li class="n7" hidden><b>Enterprise</b>, 4827 boul. Métropolitain Est: Chrysler Pacifica, $457 cho 24→26, hủy miễn phí trước 48 giờ (đặt qua Booking.com trên Kayak). Giờ lễ chưa xác nhận.</li>
    </ul>
    <ul>
     <li>Lái xe: Laurentides khoảng 1 giờ, Cantons-de-l'Est khoảng 1 giờ, Ottawa khoảng 2 giờ mỗi chiều. Xe thuê ở Québec có sẵn lốp mùa đông.</li>
-    <li>Nếu bạn Kingston tự đi tới Ottawa thì xe chỉ chở 4 người.</li>
-    <li><a href="https://www.ca.kayak.com/cars/Montreal,Quebec,Canada-c6966/2026-12-25-10h/2026-12-26-17h?sort=price_a&amp;fs=pickupcity=NON_AIRPORT">Xem xe trong phố ngày 25 trên Kayak</a></li>
+    <li>Nếu bạn Kingston tự đi tới Ottawa thì xe chỉ chở <span class="nK">4</span> người.</li>
+    <li class="n5"><a href="https://www.ca.kayak.com/cars/Montreal,Quebec,Canada-c6966/2026-12-25-10h/2026-12-26-17h?sort=price_a&amp;fs=pickupcity=NON_AIRPORT">Xem xe trong phố ngày 25 trên Kayak</a></li>
+    <li class="n7" hidden><a href="https://www.ca.kayak.com/cars/Montreal,Quebec,Canada-c6966/2026-12-24-12h/2026-12-26-17h?sort=price_a&amp;fs=carclass=van;pickupcity=NON_AIRPORT">Xem minivan trong phố 24→26 trên Kayak</a></li>
    </ul>
   </div>
  </div>
@@ -253,15 +264,17 @@ li{margin:4px 0}
     <li><b>26/12 (thứ Bảy):</b> siêu thị mở; cửa hàng khác mở từ 13:00.</li>
    </ul>
    <ul>
-    <li><b>Hạn hủy:</b> Lakefront Chalet và Porte de l'Estrie hủy miễn phí trước 20/12. Hai căn ở Ottawa và cabin cạnh Nordik chỉ hoàn một phần trước 18/12. Chalet AuCalm không hoàn tiền sau 24 giờ.</li>
-    <li>Cả 6 chỗ chính đều có máy báo khí CO.</li>
+    <li class="n5"><b>Hạn hủy (5 người):</b> Lakefront Chalet và Porte de l'Estrie hủy miễn phí trước 20/12. Hai căn ở Ottawa và cabin cạnh Nordik chỉ hoàn một phần trước 18/12. Chalet AuCalm không hoàn tiền sau 24 giờ.</li>
+    <li class="n7" hidden><b>Hạn hủy (7 người):</b> nhà ở Hull hủy miễn phí trước 24/12. Nhà ở Dunham và cabin cạnh Nordik hoàn một phần trước 18/12. Chalet AuCalm, condo Bromont và căn tầng hầm ở Gatineau không hoàn tiền sau 24 giờ.</li>
+    <li>Mọi chỗ ở trong bảng đều có máy báo khí CO.</li>
    </ul>
    <div>
     <h3>Cần chốt</h3>
     <ul>
+     <li>Đi 5 hay 7 người</li>
      <li>Đi nơi nào: Laurentides, Cantons-de-l'Est hay Ottawa</li>
      <li>Mức nào: tiết kiệm, vừa hay thoải mái</li>
-     <li>Linh đặt xe Avis (nhận ngày 24) hay Turo (nhận ngày 25)</li>
+     <li>Linh đặt xe nào: Avis hoặc Turo (5 người), minivan Turo hoặc Enterprise (7 người)</li>
      <li>Bạn Kingston tới bằng gì; ai đặt chỗ ở, chia tiền thế nào</li>
     </ul>
    </div>
@@ -289,17 +302,23 @@ li{margin:4px 0}
 <script>
 {
 const $=id=>document.getElementById(id);
-const N=5,TI={tk:'Tiết kiệm',v:'Vừa',tm:'Thoải mái'};
+let N=5;const TI={tk:'Tiết kiệm',v:'Vừa',tm:'Thoải mái'};
 const PL={lau:{n:'Laurentides',s:'khoảng 1 giờ',gas:30,c:'--red'},est:{n:"Cantons-de-l'Est",s:'khoảng 1 giờ',gas:45,c:'--blu'},ott:{n:'Ottawa, Gatineau',s:'khoảng 2 giờ',gas:65,c:'--grn'}};
-const CAR={tk:['Avis trung tâm, Nissan Kicks (SUV nhỏ, hơi chật cho 5), nhận ngày 24',214,1],v:['Avis trung tâm, Ford Escape (SUV vừa), nhận ngày 24',252,1.15],tm:['Minivan 7 chỗ trên Turo, nhận sáng 25, giá $264–268 cộng bảo hiểm ước tính',330,1.4]};
+const VAN7=['Minivan 7 chỗ trên Turo (Dodge Grand Caravan), nhận ngày 24, giá $193 cộng bảo hiểm ước tính',240,1.4];
+const CARN={5:{tk:['Avis trung tâm, Nissan Kicks (SUV nhỏ, hơi chật cho 5), nhận ngày 24',214,1],v:['Avis trung tâm, Ford Escape (SUV vừa), nhận ngày 24',252,1.15],tm:['Minivan 7 chỗ trên Turo, nhận sáng 25, giá $264–268 cộng bảo hiểm ước tính',330,1.4]},
+ 7:{tk:VAN7,v:VAN7,tm:['Enterprise, boul. Métropolitain Est: Chrysler Pacifica (minivan 7 chỗ), nhận ngày 24, hủy miễn phí trước 48 giờ',457,1.4]}};
 const PLAY={tk:30,v:70,tm:100},OUT={tk:0,v:25,tm:40};
 const DO={
  lau:{tk:"Trượt phao Glissades des Pays-d'en-Haut, đi bộ P'tit Train du Nord",v:'Thêm trượt tuyết Sommet Saint-Sauveur',tm:'Thêm Strøm spa nordique sáng 26, hot tub ở nhà'},
  est:{tk:'Hot tub và sauna ở nhà, đi bộ ở Bromont hoặc hồ Boivin',v:'Thêm trượt tuyết Bromont',tm:'Thêm Balnea spa, Bromont'},
  ott:{tk:'Winter Lights trên Parliament Hill, Gatineau Park, ByWard Market',v:'Thêm trượt tuyết Camp Fortune',tm:'Thêm Nordik Spa, Chelsea'}};
+const DO7={lau:{tk:"Hot tub ở nhà, trượt phao Glissades des Pays-d'en-Haut (khoảng 40 phút lái), đi bộ ra hồ",tm:'Thêm Strøm spa nordique sáng 26'},
+ est:{tk:'Đi bộ ở Bromont hoặc Sutton, dạo làng Dunham',tm:'Thêm Balnea spa, hot tub chung ở condo'}};
+const DOx=(p,k)=>(N==7&&DO7[p]&&DO7[p][k])||DO[p][k];
 const LAKE={n:'Lakefront Chalet',w:'Brownsburg-Chatham, khoảng 1 giờ từ Montreal',id:'1576690229735777546',p:481,r:'4.8 (5)',x:'Ven hồ · 3 phòng ngủ, 3 giường · 2 phòng tắm · hủy miễn phí trước 20/12 · mới, ít đánh giá'};
+const CABIN={n:'Cabin ven sông cạnh Nordik Spa',w:'Chelsea, khoảng 17 phút tới Ottawa',id:'13784480',p:769,r:'4.52 (62)',x:'Lò sưởi củi · 5 phòng ngủ, 6 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12 · không có hot tub'};
 const PORTE={n:"Porte de l'Estrie",w:'Granby, gần Bromont, khoảng 1 giờ từ Montreal',id:'1650148960514640327',p:523,r:'4.91 (22)',x:'Hot tub và sauna · 2 phòng ngủ, 3 giường · 2 phòng tắm · hủy miễn phí trước 20/12',h:1};
-const S={
+const S5={
 lau:{tk:{...LAKE,a:'Rẻ hơn: lều yurt ở Sainte-Agathe $352, nhưng mới, chưa có đánh giá, chỉ có toilet, không ghi có phòng tắm.'},
  v:{...LAKE,a:'Cùng chỗ với mức tiết kiệm: đêm 25 không còn chỗ nào giá ở giữa mà có máy báo CO.'},
  tm:{n:'Chalet AuCalm',w:'Chertsey (Lanaudière, cạnh Laurentides), khoảng 1 giờ 15',id:'999570024986467830',p:896,r:'4.83 (54)',x:'Spa (hot tub), lò sưởi, ra được hồ · 3 phòng ngủ, 6 giường · 2 phòng tắm · không hoàn tiền sau 24 giờ',h:1}},
@@ -308,7 +327,20 @@ est:{tk:{...PORTE,a:'Chỗ có hot tub này lại rẻ nhất trong các chỗ c
  tm:{...PORTE,a:'Gần đồi trượt Sutton: condo #14 ở Sutton $641, có hot tub, ★4.46 (13).'}},
 ott:{tk:{n:'Căn 3 phòng ngủ gần bệnh viện Ottawa General',w:'Ottawa, khoảng 10 phút lái tới trung tâm',id:'1412078110322473314',p:365,r:'4.56 (95)',x:'5 khách · 3 phòng ngủ, 3 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12',a:'Hoặc căn tầng hầm 3 phòng ngủ ở Ottawa $384, ★4.76 (103), không hoàn tiền sau 24 giờ.'},
  v:{n:'Căn 3 phòng ngủ mới sửa, có chỗ đậu xe',w:'Trung tâm Ottawa, gần ByWard Market',id:'1137622854528008870',p:618,r:'4.59 (128)',x:'3 phòng ngủ, 3 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12',a:'Muốn ở trong rừng: chalet trên khu đất 33 mẫu ở Val-des-Monts $607, ★4.91 (136), 2 phòng tắm, khoảng 35 phút tới Ottawa.'},
- tm:{n:'Cabin ven sông cạnh Nordik Spa',w:'Chelsea, khoảng 17 phút tới Ottawa',id:'13784480',p:769,r:'4.52 (62)',x:'Lò sưởi củi · 5 phòng ngủ, 6 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12 · không có hot tub',a:'Hai chỗ có hot tub gần Ottawa (cabin Edelweiss, nhà ở Chelsea) không cho đặt 1 đêm 25/12.'}}};
+ tm:{...CABIN,a:'Hai chỗ có hot tub gần Ottawa (cabin Edelweiss, nhà ở Chelsea) không cho đặt 1 đêm 25/12.'}}};
+const AUCALM={n:'Chalet AuCalm',w:'Chertsey (Lanaudière, cạnh Laurentides), khoảng 1 giờ 15',id:'999570024986467830',p:1003,r:'4.83 (54)',x:'Spa (hot tub), lò sưởi, ra được hồ · 3 phòng ngủ, 6 giường · 2 phòng tắm · không hoàn tiền sau 24 giờ',h:1};
+const DUNHAM={n:'Nhà ở Dunham',w:'Dunham, đường rượu vang, khoảng 1 giờ 15 từ Montreal',id:'1534064424412515768',p:701,r:'4.5 (10)',x:'10 khách · 4 phòng ngủ, 8 giường · 2 phòng tắm · hoàn một phần nếu hủy trước 18/12 · không có hot tub'};
+const S7={
+lau:{tk:{...AUCALM,a:'Cho 7 người, đêm 25 chỉ còn chỗ này vừa đặt được vừa có máy báo CO. Rẻ hơn: 2 lều yurt ở Sainte-Agathe $526, không có điện lưới (đèn năng lượng mặt trời, lò củi), chỉ có toilet.'},
+ v:{...AUCALM,a:'Cùng chỗ với mức tiết kiệm: không còn chỗ nào khác cho 7 người.'},
+ tm:{...AUCALM,a:'Cùng chỗ; mức này thêm Strøm spa.'}},
+est:{tk:{...DUNHAM,a:"Porte de l'Estrie (có hot tub, sauna) chỉ nhận tối đa 6 khách."},
+ v:{...DUNHAM,a:'Cùng nhà với mức tiết kiệm, thêm trượt tuyết Bromont.'},
+ tm:{n:'Condo 302, Bromont',w:'Bromont, gần đồi trượt tuyết, khoảng 1 giờ từ Montreal',id:'1566798130431272421',p:1359,r:'4.89 (18)',x:'Hot tub dùng chung (theo giờ mở) · 5 phòng ngủ, 6 giường · 1,5 phòng tắm · không hoàn tiền sau 24 giờ',h:2,a:'Rẻ hơn, hoàn một phần trước 18/12: Chalet Le Champêytr ở Sutton $1,179, hot tub dùng chung, nhưng chỉ 4 giường.'}},
+ott:{tk:{n:'Căn tầng hầm 3 phòng ngủ ở Gatineau',w:'Gatineau, gần sân bay Gatineau, khoảng 20 phút tới trung tâm Ottawa',id:'1335814380014637140',p:524,r:'4.91 (96)',x:'9 khách · 3 phòng ngủ, 4 giường · 1 phòng tắm · không hoàn tiền sau 24 giờ',a:'Hai căn ở Ottawa của bản 5 người chỉ nhận tối đa 5–6 khách.'},
+ v:{n:'Nhà 3 phòng ngủ ở Hull, có chỗ đậu xe',w:'Gatineau (Hull), qua cầu là tới trung tâm Ottawa',id:'1799080975763712210',p:771,r:'4.83 (6)',x:'10 khách · 3 phòng ngủ, 6 giường · 1,5 phòng tắm · hủy miễn phí trước 24/12 · mới, ít đánh giá'},
+ tm:{...CABIN,a:'Giá cho 7 người không đổi so với 5 người.'}}};
+const SN={5:S5,7:S7};
 const FOOD=[
  ['Trưa 25: sandwich mang theo',[['Bánh mì sandwich, 675 g',5.89,6],['Jambon Forêt-Noire, 150 g',8.29,3],['Chips, 200 g',4.00,3,'',1],['Nước ngọt, 2 L',2.40,3,'',1],['Clémentines, túi 3 lb',7.99,5]]],
  ['Tối 25: lẩu Noël',[['Bò thái lát cho lẩu, 300 g',9.99,2],['Nước lẩu, 1,1 L',5.99,2],['Bok choy nhỏ, 227 g',4.99,2],['Nấm thái lát, 227 g',3.49,2],['Cải thảo, 1 cây',5.71,4],['Đậu hũ, 400 g',3.99,4],['Bún gạo, 400 g',2.99,4],['Sốt hoisin, 355 mL',5.79,8],['Tôm, 340 g',10.99,4,'x'],['Bánh bûche de Noël, 600 g',15.99,6,'x']]],
@@ -318,46 +350,56 @@ const inc=(f,t)=>!(f=='x'&&t=='tk')&&!(f=='a'&&t!='tm');
 const food=t=>{let g=0;for(const[,it]of FOOD)for(const[,p,k,f,tx]of it)if(inc(f,t))g+=Math.ceil(N/k)*p*(tx?1.14975:1);return g};
 const money=v=>'$'+Math.round(v).toLocaleString('en-US');
 const cents=v=>'$'+v.toFixed(2);
-const cost=(p,t)=>{const s=S[p][t],c=CAR[t],gas=PL[p].gas*c[2],fd=food(t)/N;return{s,c,gas,stay:s.p/N,car:c[1]/N,gasp:gas/N,cho:fd,out:OUT[t],choi:PLAY[t],tot:Math.round((s.p+c[1]+gas)/N+fd+OUT[t]+PLAY[t])}};
+const cost=(p,t)=>{const s=SN[N][p][t],c=CARN[N][t],gas=PL[p].gas*c[2],fd=food(t)/N;return{s,c,gas,stay:s.p/N,car:c[1]/N,gasp:gas/N,cho:fd,out:OUT[t],choi:PLAY[t],tot:Math.round((s.p+c[1]+gas)/N+fd+OUT[t]+PLAY[t])}};
 const range=t=>{const v=Object.keys(PL).map(p=>cost(p,t).tot);return[Math.min(...v),Math.max(...v)]};
-{const a=range('tk'),b=range('v'),c=range('tm');
- $('h1').textContent=`Noël 25–26/12, 5 người, Linh lái: khoảng $${a[0]}–${a[1]} mỗi người`;
+function header(){const a=range('tk'),b=range('v'),c=range('tm');
+ $('h1').textContent=`Noël 25–26/12, ${N} người, Linh lái: khoảng $${a[0]}–${a[1]} mỗi người`;
  $('lead1').textContent=`Đó là mức tiết kiệm cho 1 đêm, đã gồm chỗ ở, xe thuê trong phố Montreal, xăng, đi chợ và tiền chơi. Mức vừa khoảng $${b[0]}–${b[1]}, mức thoải mái khoảng $${c[0]}–${c[1]}.`;
  const f=[food('tk'),food('tm')].map(g=>Math.round(g/N));$('fh2').textContent=`Tiền ăn: đi chợ khoảng $${f[0]}–${f[1]} mỗi người`;}
-let st={p:'ott',t:'tk'};
-try{const v=JSON.parse(localStorage.getItem('noel26-1n')||'{}');if(PL[v.p])st.p=v.p;if(TI[v.t])st.t=v.t}catch(e){}
+let st={p:'ott',t:'tk',n:5};
+try{const v=JSON.parse(localStorage.getItem('noel26-1n')||'{}');if(PL[v.p])st.p=v.p;if(TI[v.t])st.t=v.t;if(v.n==7)st.n=7}catch(e){}
+{const q=new URLSearchParams(location.search).get('n');if(q=='5'||q=='7')st.n=+q}
 const save=()=>{try{localStorage.setItem('noel26-1n',JSON.stringify(st))}catch(e){}};
 function matrix(){
  let h='<div class="hd hd0"></div>'+Object.values(TI).map(t=>`<div class="hd">${t}</div>`).join('');
  for(const p in PL){h+=`<div class="pl ${p}">${PL[p].n}<small>${PL[p].s} từ Montreal</small></div>`;
-  for(const t in TI){const x=cost(p,t);h+=`<button type="button" class="cell ${p}" data-p="${p}" data-t="${t}" aria-pressed="${st.p==p&&st.t==t}"><b>${money(x.tot)}</b><span>${x.s.n}${x.s.h?' · hot tub':''}</span></button>`}}
+  for(const t in TI){const x=cost(p,t);h+=`<button type="button" class="cell ${p}" data-p="${p}" data-t="${t}" aria-pressed="${st.p==p&&st.t==t}"><b>${money(x.tot)}</b><span>${x.s.n}${x.s.h?(x.s.h==2?' · hot tub chung':' · hot tub'):''}</span></button>`}}
  $('mx').innerHTML=h;
 }
 function detail(){
  const p=st.p,t=st.t,x=cost(p,t),s=x.s;
  const rows=[['Chỗ ở',x.stay],['Xe',x.car],['Xăng',x.gasp],['Đi chợ',x.cho],['Ăn ngoài',x.out],['Chơi',x.choi]];
- const url=`https://www.airbnb.ca/rooms/${s.id}?adults=5&check_in=2026-12-25&check_out=2026-12-26`;
+ const url=`https://www.airbnb.ca/rooms/${s.id}?adults=${N}&check_in=2026-12-25&check_out=2026-12-26`;
  $('det').style.setProperty('--pc',`var(${PL[p].c})`);
  $('det').innerHTML=`<div><h3 style="color:var(${PL[p].c})">${PL[p].n} · ${TI[t]}</h3><p class="big" style="color:var(${PL[p].c})">${money(x.tot)}<small> / người</small></p>`+
   rows.map(r=>`<div class="row"><span>${r[0]}</span><span class="tr"><i style="width:${(r[1]/x.tot*100).toFixed(1)}%"></i></span><b>${money(r[1])}</b></div>`).join('')+
   `<p class="alt" style="margin-top:10px">Cả nhóm: ${money(x.tot*N)}</p></div>`+
   `<div class="stay"><p class="lbl">Chỗ ở, đêm 25/12</p><a href="${url}">${s.n}</a><p>${s.w} · ${money(s.p)} cho 1 đêm · ★ ${s.r}</p><p>${s.x} · có máy báo CO</p>${s.a?`<p class="alt">${s.a}</p>`:''}`+
   `<p class="lbl" style="margin-top:14px">Xe</p><p>${x.c[0]}: tính ${money(x.c[1])}; xăng khoảng ${money(x.gas)}</p>`+
-  `<p class="lbl" style="margin-top:14px">Chơi</p><p>${DO[p].tk}${t!='tk'?'. '+DO[p].v:''}${t=='tm'?'. '+DO[p].tm:''}.</p></div>`;
+  `<p class="lbl" style="margin-top:14px">Chơi</p><p>${DOx(p,'tk')}${t!='tk'?'. '+DOx(p,'v'):''}${t=='tm'?'. '+DOx(p,'tm'):''}.</p></div>`;
 }
 const OUTD={tk:'không ăn ngoài',v:'trưa ngày 26 ở quán',tm:'trưa ngày 26, quán sang hơn'};
 function renderFood(){
  const t=st.t,g=food(t),per=g/N;
- $('fhead').textContent=`5 người, mức ${TI[t].toLowerCase()}: tiền ăn mỗi người`;
+ $('fhead').textContent=`${N} người, mức ${TI[t].toLowerCase()}: tiền ăn mỗi người`;
  $('fper').innerHTML=`${money(per+OUT[t])}<small> / người</small>`;
  $('frows').innerHTML=[['Đi chợ cả nhóm',money(g)],['Đi chợ, chia mỗi người',money(per)],['Ăn ngoài mỗi người ('+OUTD[t]+')',money(OUT[t])]].map(r=>`<div class="fi"><span>${r[0]}</span><span></span><span>${r[1]}</span></div>`).join('');
  const grp=([name,it])=>{let sub=0;const rows=it.map(([nm,p,k,f,tx])=>{const q=Math.ceil(N/k),c=q*p*(tx?1.14975:1),on=inc(f,t);if(on)sub+=c;return `<div class="fi${on?'':' off'}"><span>${nm}</span><span>×${q}</span><span>${cents(c)}</span></div>`}).join('');return `<div class="day"><h4>${name}</h4>${rows}<div class="fi tot"><span>Cộng</span><span></span><span>${cents(sub)}</span></div></div>`};
  $('flist').innerHTML=`<div>${FOOD.slice(0,2).map(grp).join('')}</div><div>${FOOD.slice(2).map(grp).join('')}</div>`;
 }
-function render(){matrix();detail();renderFood()}
+const CARS={5:[['Turo: sedan (Forte, Corolla, Jetta)',134,150,1],['Turo: SUV (CX-5, RAV4, Rogue)',169,188,1],['Avis trung tâm: Nissan Kicks, 24→26',214,214],['Avis trung tâm: Ford Escape, 24→26',252,252],['Turo: minivan 7 chỗ, 25→26',264,268,1]],
+ 7:[['Turo: Dodge Grand Caravan, 24→26',193,193,1],['Turo: minivan 7 chỗ khác, 24→26',246,381,1],['Turo: minivan 7 chỗ, 25→26',264,268,1],['Enterprise Métropolitain Est: Chrysler Pacifica, 24→26',457,457]]};
+function cars(){const L=CARS[N],mx=Math.max(...L.map(c=>c[2]));
+ $('cars').innerHTML=L.map(c=>`<div class="grp"><span class="lab">${c[0]}</span><div class="b"><i style="width:calc((100% - 10em)*${(c[2]/mx).toFixed(3)})"></i>${c[1]===c[2]?money(c[1]):money(c[1])+'–'+c[2]}${c[3]?' + bảo hiểm':''}</div></div>`).join('')}
+function render(){N=st.n;
+ for(const e of document.querySelectorAll('.n5'))e.hidden=N!=5;
+ for(const e of document.querySelectorAll('.n7'))e.hidden=N!=7;
+ for(const e of document.querySelectorAll('.nN'))e.textContent=N;
+ for(const e of document.querySelectorAll('.nK'))e.textContent=N-1;
+ for(const b of $('seg').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.n==N);
+ header();matrix();detail();renderFood();cars()}
 $('mx').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b)return;st.p=b.dataset.p;st.t=b.dataset.t;save();render();const nb=$('mx').querySelector(`[data-p="${st.p}"][data-t="${st.t}"]`);nb&&nb.focus({preventScroll:true})});
-const CARS=[['Turo: sedan (Forte, Corolla, Jetta)',134,150,1],['Turo: SUV (CX-5, RAV4, Rogue)',169,188,1],['Avis trung tâm: Nissan Kicks, 24→26',214,214],['Avis trung tâm: Ford Escape, 24→26',252,252],['Turo: minivan 7 chỗ',264,268,1]];
-$('cars').innerHTML=CARS.map(c=>`<div class="grp"><span class="lab">${c[0]}</span><div class="b"><i style="width:calc((100% - 10em)*${(c[2]/270).toFixed(3)})"></i>${c[1]===c[2]?money(c[1]):money(c[1])+'–'+c[2]}${c[3]?' + bảo hiểm':''}</div></div>`).join('');
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.n=+b.dataset.n;save();render()});
 render();
 
 const svg=$('map');

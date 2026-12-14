@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Noël 2026, bản ngắn</title>
-<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 25–26/12, 5 người, một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi với tiền mỗi người, lựa chọn gợi ý, lịch di chuyển giờ đi giờ về, và danh sách hạn chót có ô đánh dấu lưu trên máy, giống một tấm thẻ quyết định kèm checklist.">
+<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 25–26/12, 5 hoặc 7 người (nút chuyển; 7 người đi một minivan), một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi với tiền mỗi người, lựa chọn gợi ý, lịch di chuyển giờ đi giờ về, và danh sách hạn chót có ô đánh dấu lưu trên máy, giống một tấm thẻ quyết định kèm checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -55,13 +55,19 @@ h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 .chk input:checked~.d small{visibility:hidden}
 input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .prog{font-size:13.5px;color:var(--mute);margin:0 0 4px}
+.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:24px;overflow:hidden;margin:0 0 16px}
+.seg button{font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:9px 18px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
- <h1>Noël 25–26/12 · 5 người · Linh lái</h1>
+ <h1>Noël 25–26/12 · <span class="nN">5</span> người · Linh lái</h1>
  <p class="sub">1 đêm, đi sáng thứ Sáu 25, về chiều thứ Bảy 26. Số là tổng mỗi người, gồm chỗ ở, xe, xăng, đi chợ, ăn ngoài và chơi.</p>
- <div class="mx" role="table" aria-label="Tiền mỗi người theo nơi và mức">
+ <div class="seg" id="seg" role="group" aria-label="Số người"><button type="button" data-n="5" aria-pressed="true">5 người</button><button type="button" data-n="7" aria-pressed="false">7 người, vừa 1 minivan</button></div>
+ <div class="mx n5" role="table" aria-label="Tiền mỗi người theo nơi và mức, 5 người">
   <div class="h0" role="columnheader"></div><div class="hd" role="columnheader">Tiết kiệm</div><div class="hd" role="columnheader">Vừa</div><div class="hd" role="columnheader">Thoải mái</div>
   <div class="pl lau" role="rowheader">Laurentides<small>khoảng 1 giờ</small></div>
   <div class="c" role="cell"><b class="lau">$215</b><span>Chalet ven hồ</span></div>
@@ -76,11 +82,27 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
   <div class="c" role="cell"><b class="ott">$334</b><span>Căn trung tâm + trượt tuyết</span></div>
   <div class="c" role="cell"><b class="ott">$443</b><span>Cabin cạnh Nordik Spa</span></div>
  </div>
- <p class="note">Giá Airbnb, Kayak, Metro xem ngày 13/12/2026, chưa đặt gì. Xăng, ăn ngoài, chơi và bảo hiểm Turo là ước tính.</p>
+ <div class="mx n7" role="table" aria-label="Tiền mỗi người theo nơi và mức, 7 người" hidden>
+  <div class="h0" role="columnheader"></div><div class="hd" role="columnheader">Tiết kiệm</div><div class="hd" role="columnheader">Vừa</div><div class="hd" role="columnheader">Thoải mái</div>
+  <div class="pl lau" role="rowheader">Laurentides<small>khoảng 1 giờ</small></div>
+  <div class="c" role="cell"><b class="lau">$256</b><span>Chalet có hot tub</span></div>
+  <div class="c" role="cell"><b class="lau">$331</b><span>+ trượt tuyết</span></div>
+  <div class="c" role="cell"><b class="lau">$426</b><span>+ spa Strøm</span></div>
+  <div class="pl est" role="rowheader">Cantons-de-l'Est<small>khoảng 1 giờ 15</small></div>
+  <div class="c pick" role="cell"><b class="est">$215</b><span>Nhà 4 phòng ngủ ở Dunham</span></div>
+  <div class="c" role="cell"><b class="est">$291</b><span>+ trượt tuyết Bromont</span></div>
+  <div class="c" role="cell"><b class="est">$480</b><span>Condo Bromont, hot tub chung + spa</span></div>
+  <div class="pl ott" role="rowheader">Ottawa<small>khoảng 2 giờ</small></div>
+  <div class="c" role="cell"><b class="ott">$194</b><span>Căn tầng hầm ở Gatineau</span></div>
+  <div class="c" role="cell"><b class="ott">$305</b><span>Nhà ở Hull + trượt tuyết</span></div>
+  <div class="c" role="cell"><b class="ott">$400</b><span>Cabin cạnh Nordik Spa</span></div>
+ </div>
+ <p class="note">Giá Airbnb, Kayak, Metro xem ngày 13/12/2026, chưa đặt gì. Xăng, ăn ngoài, chơi và bảo hiểm Turo là ước tính.<span class="n7" hidden> 7 người đi một minivan 7 chỗ (Turo, hoặc Enterprise ở mức thoải mái).</span></p>
 
  <div class="rec">
-  <p><b>Gợi ý: Cantons-de-l'Est, tiết kiệm, $226.</b> Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12, 1 giờ lái. Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199.</p>
-  <p><a href="chi-tiet.html">Xem bản chi tiết</a></p>
+  <p class="n5"><b>Gợi ý: Cantons-de-l'Est, tiết kiệm, $226.</b> Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12, 1 giờ lái. Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199.</p>
+  <p class="n7" hidden><b>Gợi ý cho 7 người: Cantons-de-l'Est, tiết kiệm, $215.</b> Nhà ở Dunham có 4 phòng ngủ, 8 giường, 2 phòng tắm, 4,5 sao (10 đánh giá), hoàn một phần nếu hủy trước 18/12, không có hot tub. Rẻ nhất là Ottawa, $194, nhưng chỉ 1 phòng tắm và không hoàn tiền sau 24 giờ.</p>
+  <p><a id="chitiet" href="chi-tiet.html">Xem bản chi tiết</a></p>
  </div>
 
  <div class="two">
@@ -89,10 +111,10 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
    <div class="tt" role="table" aria-label="Giờ đi, giờ về theo từng nơi">
     <div class="th" role="columnheader"></div><div class="th lau" role="columnheader">Laurentides</div><div class="th est" role="columnheader">Cantons</div><div class="th ott" role="columnheader">Ottawa</div>
     <div class="rh" role="rowheader">Thứ Năm 24</div>
-    <div class="all" role="cell">Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel). Đi chợ trước <b>17:00</b>.</div>
+    <div class="all" role="cell"><span class="n5">Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel).</span><span class="n7" hidden>Linh nhận minivan 7 chỗ (Turo, hoặc Enterprise ở boul. Métropolitain Est).</span> Đi chợ trước <b>17:00</b>.</div>
     <div class="rh" role="rowheader">Thứ Sáu 25<small>rời Montreal</small></div>
     <div role="cell"><b>9:30</b> → 10:30</div>
-    <div role="cell"><b>9:30</b> → 10:30</div>
+    <div role="cell"><b>9:30</b> → <span class="n5">10:30</span><span class="n7" hidden>10:45</span></div>
     <div role="cell"><b>9:00</b> → 11:00</div>
     <div class="rh" role="rowheader">Nhận nhà</div>
     <div class="all" role="cell">Khoảng <b>16:00</b> (giờ chính xác ghi trên trang Airbnb khi đặt)</div>
@@ -103,7 +125,7 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
     <div role="cell"><b>15:00</b> → 16:00</div>
     <div role="cell"><b>14:00</b> → 16:00</div>
     <div class="rh" role="rowheader">Trả xe</div>
-    <div class="all" role="cell">Trước <b>17:00</b> ở Avis Metcalfe (thứ Bảy đóng lúc 17:00)</div>
+    <div class="all" role="cell">Trước <b>17:00</b> <span class="n5">ở Avis Metcalfe (thứ Bảy đóng lúc 17:00)</span><span class="n7" hidden>ở chỗ đã thuê (hỏi giờ ngày 26)</span></div>
    </div>
    <p class="note">Bạn Kingston: tới Montreal trước sáng 25, hoặc nếu đi Ottawa thì tự tới thẳng Ottawa (khoảng 2 giờ lái).</p>
   </section>
@@ -114,11 +136,12 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
    <ul class="chk" id="todo">
     <li><label><input type="checkbox" data-k="chot"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Chốt nơi và mức</span></label></li>
     <li><label><input type="checkbox" data-k="nha"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Đặt chỗ ở<small>Đêm 25 còn rất ít chỗ cho ở 1 đêm</small></span></label></li>
-    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Linh đặt xe Avis trung tâm<small>Nhận 24/12, trả trước 17:00 ngày 26</small></span></label></li>
+    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t"><span class="n5">Linh đặt xe Avis trung tâm</span><span class="n7" hidden>Linh đặt minivan 7 chỗ</span><small>Nhận 24/12, trả trước 17:00 ngày 26</small></span></label></li>
     <li><label><input type="checkbox" data-k="king"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Bạn Kingston chốt cách tới</span></label></li>
-    <li><label><input type="checkbox" data-k="h18"><span class="d" data-date="2026-12-18">T6 18/12<small></small></span><span class="t">Hạn hủy còn hoàn một phần<small>3 chỗ ở Ottawa. Chalet AuCalm không hoàn tiền sau 24 giờ</small></span></label></li>
-    <li><label><input type="checkbox" data-k="h20"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Lakefront Chalet, Porte de l'Estrie</small></span></label></li>
-    <li><label><input type="checkbox" data-k="avis"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Linh gọi Avis hỏi giờ ngày 24 và 26<small>(514) 866-2847</small></span></label></li>
+    <li><label><input type="checkbox" data-k="h18"><span class="d" data-date="2026-12-18">T6 18/12<small></small></span><span class="t">Hạn hủy còn hoàn một phần<small class="n5">3 chỗ ở Ottawa. Chalet AuCalm không hoàn tiền sau 24 giờ</small><small class="n7" hidden>Nhà ở Dunham, cabin cạnh Nordik. AuCalm, condo Bromont, căn ở Gatineau không hoàn tiền sau 24 giờ</small></span></label></li>
+    <li class="n5"><label><input type="checkbox" data-k="h20"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Lakefront Chalet, Porte de l'Estrie</small></span></label></li>
+    <li><label><input type="checkbox" data-k="avis"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t"><span class="n5">Linh gọi Avis hỏi giờ ngày 24 và 26</span><span class="n7" hidden>Linh hỏi chỗ thuê xe giờ nhận ngày 24, trả ngày 26</span><small class="n5">(514) 866-2847</small></span></label></li>
+    <li class="n7" hidden><label><input type="checkbox" data-k="h24"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Nhà ở Hull (Ottawa, mức vừa)</small></span></label></li>
     <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nhận xe, đi chợ và SAQ trước 17:00<small>Ngày 25 gần như mọi cửa hàng đều đóng</small></span></label></li>
     <li><label><input type="checkbox" data-k="tra"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Trả xe trước 17:00</span></label></li>
    </ul>
@@ -133,9 +156,16 @@ let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 const today=new Date();today.setHours(0,0,0,0);
 for(const d of box.querySelectorAll('.d')){const n=Math.round((new Date(d.dataset.date+'T00:00')-today)/864e5),s=d.querySelector('small');
  s.textContent=n>1?`còn ${n} ngày`:n==1?'ngày mai':n==0?'hôm nay':'đã qua';if(n<=1)s.classList.add('soon')}
-const prog=()=>{const all=box.querySelectorAll('input'),done=[...all].filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
+const prog=()=>{const all=[...box.querySelectorAll('li')].filter(l=>!l.hidden).map(l=>l.querySelector('input')),done=all.filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
 for(const i of box.querySelectorAll('input')){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()})}
-prog();
+const link=document.getElementById('chitiet'),base=link.getAttribute('href');
+let n=5;try{if(localStorage.getItem('noel26-n')=='7')n=7}catch(e){}
+const show=()=>{for(const e of document.querySelectorAll('.n5'))e.hidden=n!=5;for(const e of document.querySelectorAll('.n7'))e.hidden=n!=7;
+ for(const e of document.querySelectorAll('.nN'))e.textContent=n;
+ for(const b of document.querySelectorAll('#seg button'))b.setAttribute('aria-pressed',b.dataset.n==n);
+ link.href=base+(n==7?'?n=7':'');prog()};
+document.getElementById('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;n=+b.dataset.n;try{localStorage.setItem('noel26-n',n)}catch(e){}show()});
+show();
 }
 </script>
 </body>
