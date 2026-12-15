@@ -67,6 +67,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset
 @media(min-width:900px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
 h3.lau{color:var(--red)}h3.est{color:var(--blu)}h3.ott{color:var(--grn)}
 .day{margin:14px 0 18px}
+.alts{margin-top:24px;max-width:80ch;border-left:4px solid var(--blu);padding:2px 0 2px 16px}
 .d24{background:var(--bg);border-radius:12px;padding:14px 18px;margin-bottom:20px;max-width:80ch}
 ul{margin:0;padding-left:1.15em}
 li{margin:4px 0}
@@ -116,7 +117,16 @@ li{margin:4px 0}
   <p class="note">Bấm vào một ô để xem chi tiết. Số là tổng cả chuyến cho mỗi người, chia đều cho <span class="nN">5</span>.</p>
   <div class="mx" id="mx"></div>
   <div class="det" id="det"></div>
-  <p class="note" style="margin-top:14px">Đi chợ tính theo danh sách ở mục Tiền ăn (giá Metro). Ăn ngoài: tiết kiệm $0, vừa 1 bữa trưa ngày 26 ($25), thoải mái $40. Chơi: tiết kiệm $30; vừa và thoải mái thêm 1 lần spa (Strøm khoảng $81, Balnea $63, Nordik $123, đã gồm thuế). Trượt tuyết không tính vì năm nay có thể thiếu tuyết. Ăn ngoài, chơi, xăng và bảo hiểm Turo là ước tính. Giá chỗ ở là tổng Airbnb 1 đêm cho <span class="nN">5</span> người đã gồm phí, xem ngày 13/12/2026; chỗ nào cũng đã mở trang kiểm tra là đặt được đêm 25, có sưởi và có máy báo khí CO. Laurentides 5 người xem lại ngày 14/12. Nhiều chỗ khác hiện trong kết quả tìm nhưng không cho đặt riêng 1 đêm này.</p>
+  <p class="note" style="margin-top:14px">Đi chợ tính theo danh sách ở mục Tiền ăn (giá Metro). Ăn ngoài: tiết kiệm $0, vừa 1 bữa trưa ngày 26 ($25), thoải mái $40. Chơi: tiết kiệm $30; vừa và thoải mái thêm 1 lần spa (Strøm khoảng $81, Balnea $63, Nordik $123, đã gồm thuế). Trượt tuyết không tính vì năm nay có thể thiếu tuyết. Ăn ngoài, chơi, xăng và bảo hiểm Turo là ước tính. Giá chỗ ở là tổng Airbnb 1 đêm cho <span class="nN">5</span> người đã gồm phí, xem ngày 13/12/2026; chỗ nào cũng đã mở trang kiểm tra là đặt được đêm 25, có sưởi và có máy báo khí CO. Laurentides và Cantons 5 người xem lại ngày 14/12. Nhiều chỗ khác hiện trong kết quả tìm nhưng không cho đặt riêng 1 đêm này.</p>
+  <div class="alts n5" id="thaythe">
+   <h3 class="est">Chỗ ở khác ở Cantons, 5 người, đêm 25</h3>
+   <p class="note" style="margin:0 0 6px">Tìm trên Airbnb và Vrbo ngày 14/12. Porte de l'Estrie ($500) là chỗ duy nhất trong tầm giá vừa có hot tub riêng vừa có sauna. Các chỗ dưới đây còn trống nhưng kém hơn, và không có trong bảng giá ở trên.</p>
+   <ul>
+    <li><a href="https://www.vrbo.com/en-ca/pdp/lo/99049492">Quartier des Marinas, căn 301</a>, Magog (Vrbo): $465 đã gồm thuế và phí, ngủ 5 người (1 giường queen, 1 giường king), 2 hot tub dùng chung trên sân thượng, không có sauna, 9,6/10 (518 đánh giá), hủy miễn phí trước 20/12. Là căn hộ trong khách sạn, không phải nhà riêng; khoảng 1 giờ 20–30 lái.</li>
+    <li><a href="https://www.airbnb.ca/rooms/23622733">Condo #14</a> hoặc <a href="https://www.airbnb.ca/rooms/32211822">#15</a>, Sutton (Airbnb): $641, hot tub dùng chung mở quanh năm, không có sauna, 2 phòng ngủ, 2 giường, 1 phòng tắm, hoàn một phần nếu hủy trước 18/12. Cạnh đồi trượt Sutton.</li>
+    <li><a href="https://www.airbnb.ca/rooms/48848990">Chalet ở Orford</a> (Airbnb): $339, hot tub riêng, 4,93 sao (342 đánh giá), nhưng đêm 25 đã hết chỗ.</li>
+   </ul>
+  </div>
  </div>
 </section>
 
@@ -152,11 +162,14 @@ li{margin:4px 0}
     <div class="day"><h4>Thứ Sáu 25/12</h4><ul>
      <li><b>9:30</b> rời Montreal tới <span class="n5">Granby (khoảng 1 giờ)</span><span class="n7" hidden>Dunham, hoặc Bromont ở mức thoải mái (khoảng 1 giờ 15)</span>. Trưa ăn sandwich mang theo.</li>
      <li><b>Trưa</b> đi bộ đường mòn ở Bromont hoặc quanh hồ Boivin, Granby (miễn phí). Nếu có tuyết, ai muốn trượt tuyết thì Bromont đã mở từ 11/12 bằng tuyết nhân tạo, thường 8:30–15:30 (giờ ngày 25 cần kiểm tra; vé nửa ngày khoảng $79 theo OnTheSnow, chưa gồm thuê đồ; không tính vào giá).</li>
+     <li>Hoặc Parc national de la Yamaska, Granby: đường đi bộ mùa đông dễ (La Forestière 5,5 km, khoảng 1 giờ 30); có tuyết thì thêm đi giày tuyết, fat bike, trượt dốc. Phí vào khoảng $10 mỗi người lớn (giá cũ), mua trước trên sepaq.com vì giới hạn số người mỗi ngày; giờ ngày 25 gọi (450) 776-7182.</li>
      <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël<span class="n5">, rồi hot tub và sauna ở nhà.</span><span class="n7" hidden>. Nhà ở Dunham không có hot tub; condo ở Bromont (mức thoải mái) có hot tub dùng chung.</span></li>
     </ul></div>
     <div class="day"><h4>Thứ Bảy 26/12</h4><ul>
      <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
      <li>Mức vừa và thoải mái: Balnea, Bromont. Ngày 26 có gói 11:00–13:00 giá $55 cộng thuế, khoảng $63 (cả ngày $100), ngày 25 đóng cửa. Trả nhà sớm một chút để tới kịp 11:00.</li>
+     <li>Thay cho spa, hoặc thêm cho mức tiết kiệm: Zoo de Granby, <span class="n5">cách nhà khoảng 10 phút</span><span class="n7" hidden>khoảng 35 phút từ Dunham</span>. Ngày 26 là ngày đầu mùa đông, mở 11:00–16:00: hổ Amur, báo tuyết, gấu trúc đỏ, khoảng chục nhà có sưởi, làng bánh gừng. Vé $34,99 mỗi người, gói 5 người $140, chưa gồm thuế (gói 5 người khoảng $32 mỗi người cả thuế; không tính vào giá). Chọn ngày khi mua, mưa hay tuyết đều không hoàn tiền.</li>
+     <li>Trời mưa: bowling ở Quillorama, laser tag và mini-golf ở Lasertag Invasion, phòng thoát hiểm Amédaka Évasion (đều ở Granby), hoặc Musée du chocolat ở Bromont (thường 9:00–17:00, dịp nghỉ học cần đặt trước). Giờ ngày 26 cần gọi hỏi.</li>
      <li>Mức vừa và thoải mái: trưa ở Granby hoặc Bromont.</li>
      <li><b>14:30</b> lên đường về (khoảng 1 giờ). <b>Trước 17:00</b> trả xe.</li>
     </ul></div>
@@ -317,6 +330,14 @@ li{margin:4px 0}
    <a href="https://www.stromspa.com/en/strom-saint-sauveur/">Strøm Saint-Sauveur</a> ·
    <a href="https://www.narcity.com/fr/strom-spa-saint-sauveur-ouvert-nouveautes">Narcity, Strøm spa</a> ·
    <a href="https://www.balnea.ca/tarifs/">Balnea, giá và giờ lễ</a> ·
+   <a href="https://www.zoodegranby.com/en/animal-park/winter">Zoo de Granby, mùa đông</a> ·
+   <a href="https://zoodegranby.com/en/rates">Zoo de Granby, giá vé</a> ·
+   <a href="https://www.zoodegranby.com/en/schedule">Zoo de Granby, giờ mở</a> ·
+   <a href="https://www.sepaq.com/en/destinations/national-parks/yamaska/activities?type=Hiver">Sépaq, Yamaska mùa đông</a> ·
+   <a href="https://www.quebec.ca/nouvelles/actualites/details/journees-dacces-gratuit-dans-les-parcs-nationaux-quebecois-cet-hiver-44901">Québec.ca, phí vào công viên Sépaq</a> ·
+   <a href="https://musee-du-chocolat.com/en/18-opening-hours">Musée du chocolat, giờ mở</a> ·
+   <a href="https://www.bonjourquebec.com/en-us/listing/to-see-and-do/lasertag-invasion/0nim">Lasertag Invasion</a> ·
+   <a href="https://www.vrbo.com/en-ca/pdp/lo/99049492">Vrbo, Quartier des Marinas</a> ·
    <a href="https://www.bromontmontagne.com/en/ski-snowboard/">Bromont</a> ·
    <a href="https://www.onthesnow.com/quebec/ski-bromont/lift-tickets.html">OnTheSnow, Bromont</a> ·
    <a href="https://www.onthesnow.com/quebec/camp-fortune/lift-tickets.html">OnTheSnow, Camp Fortune</a> ·
@@ -331,7 +352,7 @@ li{margin:4px 0}
    <a href="https://help.turo.com/en_us/summary-and-cost-of-protection-plans-or-canada-guests-rknlSEeNq.md">Turo, bảo hiểm Canada</a> ·
    <a href="https://www.groupon.com/coupons/blog/turo-insurance-protection-plans-explained">Groupon, giá gói Turo</a> ·
    <a href="https://www.metro.ca/epicerie-en-ligne">Metro</a> ·
-   Airbnb, Kayak và Metro, xem ngày 13/12/2026; phần mùa đông xem ngày 14/12/2026.</p>
+   Airbnb, Kayak và Metro, xem ngày 13/12/2026; phần mùa đông, chỗ ở khác và hoạt động ở Cantons xem ngày 14/12/2026.</p>
  </div>
 </section>
 
@@ -355,14 +376,14 @@ const DOx=(p,k)=>(N==7&&DO7[p]&&DO7[p][k])||DO[p][k];
 const CHANT={n:'Le Chantelois (Chalet Club)',w:'Chertsey, bên hồ Lac Désert, khoảng 1 giờ 15 từ Montreal',id:'46352827',p:531,r:'4.7 (132)',x:'Hot tub và sauna riêng, lò sưởi · 2 phòng ngủ, 3 giường · 2 phòng tắm · tối đa 5 khách · hủy miễn phí trước 24/12',h:1};
 const AUCALM={n:'Chalet AuCalm',w:'Chertsey (Lanaudière, cạnh Laurentides), khoảng 1 giờ 15',id:'999570024986467830',p:1003,r:'4.83 (54)',x:'Spa (hot tub), lò sưởi, ra được hồ · 3 phòng ngủ, 6 giường · 2 phòng tắm · không hoàn tiền sau 24 giờ',h:1};
 const CABIN={n:'Cabin ven sông cạnh Nordik Spa',w:'Chelsea, khoảng 17 phút tới Ottawa',id:'13784480',p:769,r:'4.52 (62)',x:'Lò sưởi củi · 5 phòng ngủ, 6 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12 · không có hot tub'};
-const PORTE={n:"Porte de l'Estrie",w:'Granby, gần Bromont, khoảng 1 giờ từ Montreal',id:'1650148960514640327',p:523,r:'4.91 (22)',x:'Hot tub và sauna · 2 phòng ngủ, 3 giường · 2 phòng tắm · hủy miễn phí trước 20/12',h:1};
+const PORTE={n:"Porte de l'Estrie",w:'Granby, gần Bromont, khoảng 1 giờ từ Montreal',id:'1650148960514640327',p:500,r:'4.91 (22)',x:'Hot tub và sauna · 2 phòng ngủ, 3 giường · 2 phòng tắm · hủy miễn phí trước 20/12',h:1};
 const S5={
 lau:{tk:{...CHANT,a:'Lakefront Chalet ở Brownsburg-Chatham rẻ hơn ($481), nhưng trang Airbnb ghi không có sưởi và nước nóng, không hợp mùa đông.'},
  v:{...CHANT,a:'Cùng chỗ với mức tiết kiệm, thêm spa Strøm.'},
  tm:{...AUCALM,p:928,a:'Rộng hơn: 3 phòng ngủ, 6 giường. Giá cho 5 người xem lại ngày 14/12.'}},
-est:{tk:{...PORTE,a:'Chỗ có hot tub này lại rẻ nhất trong các chỗ có máy báo CO. Rẻ hơn nhưng trang không ghi máy báo CO: Abercorn $394, Waterloo $325.'},
+est:{tk:{...PORTE,a:'Xem lại ngày 14/12: còn trống đêm 25, giá giảm từ $523 còn $500. Trên Airbnb và Vrbo, đây là chỗ duy nhất trong tầm giá vừa có hot tub riêng vừa có sauna. Chỗ thay thế xem mục <a href="#thaythe">Chỗ ở khác ở Cantons</a>.'},
  v:{...PORTE,a:'Nhà rộng hơn: Dunham Wine Route $570, 4 phòng ngủ, 2 phòng tắm, ★4.5 (10), không có hot tub.'},
- tm:{...PORTE,a:'Gần đồi trượt Sutton: condo #14 ở Sutton $641, có hot tub, ★4.46 (13).'}},
+ tm:{...PORTE,a:'Gần đồi trượt Sutton: condo #14 hoặc #15 ở Sutton $641, hot tub dùng chung, không có sauna.'}},
 ott:{tk:{n:'Căn 3 phòng ngủ gần bệnh viện Ottawa General',w:'Ottawa, khoảng 10 phút lái tới trung tâm',id:'1412078110322473314',p:365,r:'4.56 (95)',x:'5 khách · 3 phòng ngủ, 3 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12',a:'Hoặc căn tầng hầm 3 phòng ngủ ở Ottawa $384, ★4.76 (103), không hoàn tiền sau 24 giờ.'},
  v:{n:'Căn 3 phòng ngủ mới sửa, có chỗ đậu xe',w:'Trung tâm Ottawa, gần ByWard Market',id:'1137622854528008870',p:618,r:'4.59 (128)',x:'3 phòng ngủ, 3 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12',a:'Muốn ở trong rừng: chalet trên khu đất 33 mẫu ở Val-des-Monts $607, ★4.91 (136), 2 phòng tắm, khoảng 35 phút tới Ottawa.'},
  tm:{...CABIN,a:'Hai chỗ có hot tub gần Ottawa (cabin Edelweiss, nhà ở Chelsea) không cho đặt 1 đêm 25/12.'}}};
