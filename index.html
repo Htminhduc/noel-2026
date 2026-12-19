@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Noël 2026, bản ngắn</title>
-<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 26–27/12/2026, 6 người, Quân lái xe nhà, không thuê xe: tiền mỗi người cho condo Cozyvibe ở Orford (chỗ chính, hot tub dùng chung) và nhà Porte de l'Estrie ở Granby (dự phòng), các khoản thêm, lịch giờ đi giờ về, hạn chót có ô đánh dấu lưu trên máy và lưu ý mùa đông.">
+<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 26–27/12/2026, 6 người, Quân lái xe nhà: đã đặt condo Cozyvibe ở Orford (2240 Chemin du Parc, hot tub dùng chung), lịch giờ đi giờ về, hạn chót (việc đã xong gạch sẵn cho cả nhóm), chỗ chơi gần nhà, lưu ý mùa đông, tiền ước tính chia sau chuyến đi, và các chỗ khác đã xem được lưu lại.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -23,14 +23,16 @@ h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 .h{border:2px solid var(--line);border-radius:12px;padding:14px 16px}
 .h.main{border-color:var(--blu);border-width:3px}
 .h .tag{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 2px}
-.h.main .tag{color:var(--blu)}
+.h.main .tag{color:var(--grn)}
 .h h2{margin:0}
 .h h2 a{color:var(--ink)}
 .h .p{font-size:clamp(30px,5vw,40px);font-weight:800;line-height:1.05;margin:6px 0 2px}
-.h.main .p{color:var(--blu)}
 .h .p small{font-size:15px;font-weight:600;color:var(--mute)}
 .h ul{margin:8px 0 0;padding-left:1.1em;font-size:14.5px}
+.h.main ul{font-size:15.5px}
 .h li{margin:0 0 3px}
+.h.main a{color:var(--blu);text-underline-offset:3px}
+.h.main h2 a{color:var(--ink)}
 .bad{color:var(--red);font-weight:600}
 .note{font-size:13.5px;color:var(--mute);margin:10px 0 0}
 .rec{background:var(--pine);color:var(--snow);border-radius:12px;padding:16px 18px;margin-top:20px}
@@ -54,75 +56,51 @@ h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 .chk .t small{display:block;color:var(--mute);font-size:13px}
 .chk input:checked~.t{color:var(--mute);text-decoration:line-through}
 .chk input:checked~.d small{visibility:hidden}
-input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.chk li.done label,.chk li.done input{cursor:default}
+.chk li.done .d small{visibility:visible;color:var(--grn)}
+input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .prog{font-size:13.5px;color:var(--mute);margin:0 0 4px}
 .alts{margin-top:14px;border-left:4px solid var(--blu);padding:2px 0 2px 14px}.alts .ah{font-weight:700;margin:0 0 4px}.alts ul{margin:0;padding-left:1.1em}.alts li{margin:0 0 4px}.alts b{color:var(--blu)}
-.play{margin-top:30px}.play .g{display:grid;gap:14px 28px}.play h3{font-size:16px;margin:0 0 6px;color:var(--blu)}.play ul{margin:0;padding-left:1.1em}.play li{margin:0 0 6px}
-@media(min-width:760px){.play .g{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.win{margin-top:30px;border-top:2px solid var(--ink);padding-top:16px}
+.play{margin-top:30px}.play ul{margin:0;padding-left:1.1em;columns:2 300px;column-gap:32px}.play li{margin:0 0 6px;break-inside:avoid}
+.win,.money{margin-top:30px;border-top:2px solid var(--ink);padding-top:16px}
 .win ul{margin:0;padding-left:1.2em}.win li{margin:0 0 6px}
+.money p{margin:0 0 10px}
+.rows{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;max-width:540px;font-size:15px}
+.rows>span{padding:6px 0;border-bottom:1px solid var(--line)}
+.rows>span:nth-child(even){text-align:end;font-weight:800;white-space:nowrap}
+.rows>.tot{font-weight:800;border-bottom:0}
+.arch{margin-top:30px;border-top:2px solid var(--line);padding-top:10px}
+.arch summary{cursor:pointer;font-size:20px;font-weight:800;line-height:1.25;padding:6px 0;min-height:44px}
+.arch summary small{display:block;font-size:13.5px;font-weight:600;color:var(--mute)}
+.arch .hs{margin-top:10px}
 </style>
 </head>
 <body>
 <main>
  <h1>Noël 26–27/12 · 6 người · Quân lái</h1>
- <p class="sub">1 đêm, đi sáng thứ Bảy 26, về chiều chủ nhật 27. Không thuê xe: Quân chở 5 người, người thứ 6 tự đi; xăng chia đều cả 6 (ước tính, làm tròn lên để tính cả hao mòn xe). Số là tổng mỗi người, gồm chỗ ở, xăng, đi chợ và vé Zoo de Granby.</p>
+ <p class="sub">1 đêm, đi sáng thứ Bảy 26, về chiều chủ nhật 27. Không thuê xe: Quân chở 5 người, người thứ 6 tự đi.</p>
 
- <div class="hs">
-  <div class="h main">
-   <p class="tag">Đã đặt</p>
-   <h2><a href="https://www.airbnb.ca/rooms/25182038?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Cozyvibe, Orford</a></h2>
-   <p class="p">$142 <small>/ người</small></p>
-   <ul>
-    <li>Nhà $339,48 cả nhóm, đã đặt ($57 mỗi người), xăng khoảng $15, đi chợ $36, zoo $34</li>
-    <li><b>Hot tub dùng chung</b>, mở 9:00–22:00 (Vincent xác nhận)</li>
-    <li>2 người ngủ phòng ngủ, 4 người ở phòng khách (2 giường queen, 2 sofa bed); 1 phòng tắm cho 6</li>
-    <li>5 phút tới Mont-Orford, 1 giờ 15 từ Montreal, 4,81 sao (402)</li>
-   </ul>
-  </div>
-  <div class="h">
-   <p class="tag">Dự phòng</p>
-   <h2><a href="https://www.airbnb.ca/rooms/1650148960514640327?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Porte de l'Estrie, Granby</a></h2>
-   <p class="p">$179 <small>/ người</small></p>
-   <ul>
-    <li>Nhà $592 cả nhóm ($99 mỗi người), xăng khoảng $10, đi chợ $36, zoo $34</li>
-    <li class="bad">Không có hot tub mùa đông (chỉ mở 15/4–15/11)</li>
-    <li>2 phòng ngủ, 3 giường (2 người một giường), 2 phòng tắm, lò sưởi củi, 2 TV lớn</li>
-    <li>10 phút tới Zoo de Granby, 1 giờ từ Montreal, 4,91 sao (22)</li>
-   </ul>
-  </div>
- </div>
- <p class="note">Thêm nếu muốn, mỗi người: Balnea spa chủ nhật 27 (10:00–13:00) khoảng $75 · trưa ở quán khoảng $25 · phí vào công viên Sépaq khoảng $10 · tôm, bánh bûche, siro khoảng $8 · bia, vang khoảng $13. Giá Airbnb xem ngày 18/12/2026, đã gồm thuế; xăng là ước tính. Đã đặt Cozyvibe ngày 19/12.</p>
-
- <div class="alts pierre">
-  <p class="ah">Dự phòng có hot tub riêng, ngoài Cantons</p>
+ <div class="h main">
+  <p class="tag">Đã đặt · Airbnb đã xác nhận</p>
+  <h2><a href="https://www.airbnb.ca/rooms/25182038">Cozyvibe, Orford</a></h2>
   <ul>
-   <li><b>$78</b> <a href="https://www.airbnb.ca/rooms/1387169297520461251?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet ở Pierreville</a>: $468, tổng khoảng $166 mỗi người. Hot tub riêng dùng được mùa đông, 3 phòng ngủ, 7 giường, 1 phòng tắm, 5,0 sao. Hủy miễn phí trước 21/12. Từ zoo đi 103 km (tới Orford 56 km).</li>
+   <li><b>Thứ Bảy 26 → chủ nhật 27/12</b>, 1 đêm, 6 người lớn</li>
+   <li>Địa chỉ: <a href="https://www.google.com/maps/search/?api=1&amp;query=2240+Chemin+du+Parc%2C+Orford%2C+QC">2240 Chemin du Parc, Orford</a>; 2 chỗ đậu xe miễn phí</li>
+   <li>Vào nhà từ <b>15:00</b> ngày 26 (Vincent cho; Airbnb ghi 16:00), tự nhận phòng bằng mã; trả nhà <b>11:00</b> ngày 27</li>
+   <li><b>Hot tub dùng chung</b> mở 9:00–22:00, khu spa đã sửa xong (Vincent xác nhận)</li>
+   <li>2 người ngủ phòng ngủ, 4 người ở phòng khách (2 giường queen, 2 sofa bed), đã xin đội dọn trải sẵn hết giường; 1 phòng tắm cho 6</li>
+   <li>Hủy miễn phí trước 21/12, sau đó không hoàn tiền</li>
   </ul>
- </div>
- <div class="alts">
-  <p class="ah">Chỗ khác ở Cantons-de-l'Est, đêm 26, 6 người</p>
-  <ul>
-   <li><b>$55</b> <a href="https://www.airbnb.ca/rooms/1372565093305294155?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Căn gần hồ Waterloo</a>: $331, 3 phòng ngủ, 1 phòng tắm, 20 phút tới Granby.</li>
-   <li><b>$80</b> <a href="https://www.airbnb.ca/rooms/1534064424412515768?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà ở Dunham</a>: $482, 4 phòng ngủ, ai cũng có giường riêng, 2 phòng tắm.</li>
-   <li><b>$81</b> <a href="https://www.airbnb.ca/rooms/1284761170588960157?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo 104, Magog</a>: $484, 2 phòng ngủ + sofa bed, sát hồ, 4,95 sao.</li>
-   <li><b>$89</b> <a href="https://www.airbnb.ca/rooms/12046005?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet Le Nymphéa, Eastman</a>: $535, 3 phòng ngủ, 2 phòng tắm, bên hồ Orford.</li>
-   <li><b>$91</b> <a href="https://www.airbnb.ca/rooms/50299172?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà ở Stanstead</a>: $543, 3 giường queen, hủy miễn phí trước 21/12, nhưng xa (1 giờ 45).</li>
-   <li><b>$110</b> <a href="https://www.airbnb.ca/rooms/23622733?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo #14 ở Sutton</a> (hoặc <a href="https://www.airbnb.ca/rooms/32211822?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">#15</a>): $659, hot tub dùng chung.</li>
-  </ul>
-  <p class="note" style="margin-top:4px">Số đậm là tiền nhà mỗi người; cộng thêm khoảng $85 (xăng, đi chợ, zoo) là tổng. Trừ Stanstead, các chỗ này chỉ hủy miễn phí trong 24 giờ sau khi đặt.</p>
  </div>
 
  <div class="rec">
-  <p><b>Đã đặt Cozyvibe (19/12):</b> 26→27/12, 6 người lớn, $339,48. Airbnb đã xác nhận. Địa chỉ: <a href="https://www.google.com/maps/search/?api=1&amp;query=2240+Chemin+du+Parc%2C+Orford%2C+QC">2240 Chemin du Parc, Orford</a>. Hủy miễn phí trước 21/12, sau đó không hoàn tiền.</p>
-  <p>Vincent xác nhận: hot tub mở 9:00–22:00, khu spa đã sửa xong, ngày 26 cho vào nhà từ 15:00 (Airbnb ghi 16:00), trả nhà 11:00. Khi tới chỉ giường chính được trải sẵn; xin thì đội dọn trải hết. Granby và Pierreville chỉ còn để dự phòng.</p>
   <p>Zoo de Granby mở ngày 26, 11:00–16:00: 6 người mua gói 5 người $140 và 1 vé lẻ $34,99, chưa gồm thuế, không hoàn tiền khi mưa hay tuyết. Zoo đang có tranh chấp lao động nên một số phần có thể bị ảnh hưởng.</p>
   <p><a id="chitiet" href="chi-tiet.html">Xem bản chi tiết</a></p>
  </div>
 
  <div class="two">
   <section aria-labelledby="h-lich">
-   <h2 id="h-lich">Lịch di chuyển (Cozyvibe)</h2>
+   <h2 id="h-lich">Lịch di chuyển</h2>
    <div class="tt" role="table" aria-label="Lịch đi về">
     <div class="d" role="rowheader">T5 24</div><div role="cell"><b>trước 17:00</b></div><div role="cell">Đi chợ và SAQ cho cả chuyến</div>
     <div class="d" role="rowheader">T6 25</div><div role="cell">cả ngày</div><div role="cell">Bạn Kingston tới Montreal, ngủ lại. Quân đổ đầy xăng</div>
@@ -133,66 +111,40 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
     <div class="d" role="rowheader">CN 27</div><div role="cell"><b>11:00</b></div><div role="cell">Trả nhà; đi bộ Mont-Orford hoặc trượt băng trên hồ, trưa ở Magog</div>
     <div role="cell"></div><div role="cell"><b>14:30</b></div><div role="cell">Lên đường về, tới Montreal khoảng 15:45</div>
    </div>
-   <p class="note">Đi spa thì trả nhà lúc 9:15, Balnea ở Bromont 10:00–13:00 (trên đường về), 14:30 về; hoặc Spa Nordic Station ở Magog, 9 phút, không cần đặt. Trời xấu: bảo tàng thiên nhiên ở Sherbrooke, 30 phút. Ở Granby thì nhà cách zoo 10 phút, về Montreal khoảng 1 giờ. Trời tối khoảng 16:15; có tuyết thì đường chậm thêm 30–60 phút.</p>
+   <p class="note">Đi spa thì trả nhà lúc 9:15, Balnea ở Bromont 10:00–13:00 (trên đường về), 14:30 về; hoặc Spa Nordic Station ở Magog, 9 phút, không cần đặt. Trời xấu: bảo tàng thiên nhiên ở Sherbrooke, 30 phút. Trời tối khoảng 16:15; có tuyết thì đường chậm thêm 30–60 phút.</p>
   </section>
 
   <section aria-labelledby="h-han">
    <h2 id="h-han">Hạn chót</h2>
    <p class="prog" id="prog"></p>
    <ul class="chk" id="todo">
-    <li><label><input type="checkbox" data-k="vinr" checked><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Trả lời Vincent<small>Đã nhắn 19/12: xin trải sẵn hết giường cho 6 người, nhận nhà 15:00</small></span></label></li>
-    <li><label><input type="checkbox" data-k="dat" checked><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Đặt Cozyvibe<small>Đã đặt, Airbnb đã xác nhận: 6 người lớn, $339,48</small></span></label></li>
-    <li><label><input type="checkbox" data-k="chia"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Chia tiền<small>Mỗi người chuyển khoảng $57 tiền nhà cho người đã đặt; góp xăng cho Quân</small></span></label></li>
+    <li class="done"><label><input type="checkbox" checked disabled><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Đặt Cozyvibe<small>Airbnb đã xác nhận: 6 người lớn, $339,48</small></span></label></li>
+    <li class="done"><label><input type="checkbox" checked disabled><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Trả lời Vincent<small>Đã nhắn: xin trải sẵn hết giường cho 6 người, nhận nhà 15:00</small></span></label></li>
     <li><label><input type="checkbox" data-k="huy"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Ngày cuối hủy miễn phí<small>Ai rút thì báo trước ngày này; từ 21/12 Cozyvibe không hoàn tiền</small></span></label></li>
     <li><label><input type="checkbox" data-k="zoo"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Mua vé zoo ngày 26<small>Gói 5 người và 1 vé lẻ. Xem tin tranh chấp lao động trên trang zoo</small></span></label></li>
     <li><label><input type="checkbox" data-k="spa"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Nếu đi Balnea: đặt trước<small>Chủ nhật 27, 10:00–13:00. Spa Nordic Station ở Magog không cần đặt</small></span></label></li>
-    <li><label><input type="checkbox" data-k="duoc"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nếu ở Cozyvibe: mua vé đi dạo đường đuốc<small>Marais de la Rivière-aux-Cerises, $10 mỗi người, bán trước tới hết 25/12; dùng một tối 26–30/12</small></span></label></li>
-    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Đi chợ và SAQ trước 17:00<small>Ngày 25 đóng; ngày 26 nhiều chỗ chỉ mở từ 13:00</small></span></label></li>
+    <li><label><input type="checkbox" data-k="duoc"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nếu muốn: mua vé đi dạo đường đuốc<small>Marais de la Rivière-aux-Cerises, $10 mỗi người, bán trước tới hết 25/12; dùng một tối 26–30/12</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Đi chợ và SAQ trước 17:00<small>Ngày 25 đóng; ngày 26 nhiều chỗ chỉ mở từ 13:00. Giữ hóa đơn</small></span></label></li>
     <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Quân kiểm tra xe<small>Lốp mùa đông, chổi tuyết, nước rửa kính mùa đông</small></span></label></li>
     <li><label><input type="checkbox" data-k="troi"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Xem dự báo thời tiết<small>Có cảnh báo bão tuyết hay mưa băng thì bàn lại</small></span></label></li>
     <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Xem Québec 511 trước khi đi</span></label></li>
+    <li><label><input type="checkbox" data-k="chia"><span class="d" data-date="2026-12-28">T2 28/12<small></small></span><span class="t">Chia tiền sau chuyến đi<small>Cộng hóa đơn: nhà, xăng cho Quân, đi chợ, vé zoo; chia đều 6, mỗi người chuyển một lần</small></span></label></li>
    </ul>
-   <p class="note">Dấu tích chỉ lưu trên trình duyệt của người đang xem.</p>
+   <p class="note">Việc đã xong được gạch sẵn cho cả nhóm. Các ô còn lại chỉ lưu trên trình duyệt của người đang xem.</p>
   </section>
  </div>
 
  <section class="play" aria-labelledby="h-play">
-  <h2 id="h-play">Chơi gần nhà</h2>
-  <div class="g">
-   <div>
-    <h3>Cozyvibe, Orford</h3>
-    <ul>
-     <li><b>Marais de la Rivière-aux-Cerises</b>, 5 phút: đường gỗ qua đầm, miễn phí. Tối 26–30/12, 17:00–21:00 đi dạo giữa khoảng trăm ngọn đuốc, có sô-cô-la nóng, $10.</li>
-     <li><b>Mont-Orford</b>, 5 phút: vòng La Sittelle 3,5 km gần như phẳng, hoặc thuê raquette ($19,50).</li>
-     <li><b>Hồ Memphrémagog</b> ở Magog, 10 phút; làng <b>North Hatley</b> bên hồ Massawippi, 20 phút.</li>
-     <li><b>Gorge de Coaticook</b>, 45 phút: hẻm núi, 7,5 km đường mòn, $10,75; cầu treo đóng mùa đông.</li>
-     <li><b>Spa Nordic Station</b>, Magog, 9 phút: bồn nóng, sauna, xông hơi; 26–30/12 mở 10:00–22:00, $74 cộng thuế, không cần đặt.</li>
-     <li><b>Trượt băng trên hồ</b> ở Magog, 7 phút: 2,8 km, có đèn tới 21:45, miễn phí, tự mang giày; mở tùy băng (17/12 còn đóng, mưa ấm ngày 24 nên khó kịp).</li>
-     <li><b>Trời xấu:</b> bảo tàng thiên nhiên ở Sherbrooke, 30 phút, $17,25; quán bia La Memphré ở Magog.</li>
-    </ul>
-   </div>
-   <div>
-    <h3>Nhà Granby</h3>
-    <ul>
-     <li><b>Yamaska</b>, 20 phút: đường La Rivière 2,5 km hoặc La Forestière 5,5 km, đều dễ; mở 9:00–16:00.</li>
-     <li><b>Hồ Boivin</b>, 7 phút: đường mòn quanh hồ và đầm, miễn phí.</li>
-     <li><b>Parc des Sommets</b>, Bromont, 20 phút: đi raquette, có phí vào.</li>
-    </ul>
-   </div>
-   <div>
-    <h3>Pierreville</h3>
-    <ul>
-     <li><b>Hồ Saint-Pierre</b>, 10 phút đi bộ từ nhà; tối có hot tub riêng và lửa trại.</li>
-     <li><b>Đường mòn Tolba</b>, Odanak, 10 phút: 2,2 km rừng ven sông, miễn phí.</li>
-     <li><b>Promenade Rivia</b>, Drummondville, 45 phút: 4,5 km dọc sông.</li>
-     <li><b>Parc écologique Godefroy</b>, Bécancour, 45 phút: rừng và đầm, đường 1–3 km.</li>
-     <li><b>Village illuminé</b>, Drummondville, 45 phút: làng xưa thắp đèn Noël, chợ Noël, xe ngựa; tối 26 mở 17:00–22:00, $38.</li>
-     <li><b>Domaine Enchanteur</b>, khoảng 1 giờ: trượt băng xuyên rừng, $27,40, thuê giày $15; dự kiến mở 22/12.</li>
-     <li><b>Bảo tàng ở Nicolet</b>, 30 phút: chỉ mở chủ nhật 27, 13:00–17:00, $12.</li>
-    </ul>
-    <p class="note" style="margin:6px 0 0">Gợi ý: 26 zoo rồi Village illuminé buổi tối; 27 trượt băng rồi về theo A40. Thêm khoảng $75 mỗi người.</p>
-   </div>
-  </div>
+  <h2 id="h-play">Chơi gần nhà (Orford, Magog)</h2>
+  <ul>
+   <li><b>Marais de la Rivière-aux-Cerises</b>, 5 phút: đường gỗ qua đầm, miễn phí. Tối 26–30/12, 17:00–21:00 đi dạo giữa khoảng trăm ngọn đuốc, có sô-cô-la nóng, $10.</li>
+   <li><b>Mont-Orford</b>, 5 phút: vòng La Sittelle 3,5 km gần như phẳng, hoặc thuê raquette ($19,50).</li>
+   <li><b>Hồ Memphrémagog</b> ở Magog, 10 phút; làng <b>North Hatley</b> bên hồ Massawippi, 20 phút.</li>
+   <li><b>Gorge de Coaticook</b>, 45 phút: hẻm núi, 7,5 km đường mòn, $10,75; cầu treo đóng mùa đông.</li>
+   <li><b>Spa Nordic Station</b>, Magog, 9 phút: bồn nóng, sauna, xông hơi; 26–30/12 mở 10:00–22:00, $74 cộng thuế, không cần đặt.</li>
+   <li><b>Trượt băng trên hồ</b> ở Magog, 7 phút: 2,8 km, có đèn tới 21:45, miễn phí, tự mang giày; mở tùy băng (17/12 còn đóng, mưa ấm ngày 24 nên khó kịp).</li>
+   <li><b>Trời xấu:</b> bảo tàng thiên nhiên ở Sherbrooke, 30 phút, $17,25; quán bia La Memphré ở Magog.</li>
+  </ul>
   <p class="note">Thời gian là lái xe từ nhà, ước tính. Giờ và phí xem ngày 19/12; đường mòn mùa đông tùy tuyết. Chi tiết và link trong bản chi tiết, mục Chơi gần đó.</p>
  </section>
 
@@ -204,16 +156,72 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
    <li>Không đi lên mặt băng hồ, sông. Mang giày đi tuyết, áo nhiều lớp, găng, mũ, đinh bám giày, đồ bơi và dép cho hot tub.</li>
   </ul>
  </section>
+
+ <section class="money" aria-labelledby="h-tien">
+  <h2 id="h-tien">Tiền: tính sau chuyến đi</h2>
+  <p>Chưa ai cần chuyển tiền bây giờ. Ai trả khoản chung nào thì giữ hóa đơn; về rồi cộng lại hết, chia đều 6 người, mỗi người chuyển một lần.</p>
+  <div class="rows">
+   <span>Nhà (cả nhóm $339,48, đã trả lúc đặt)</span><span>$57</span>
+   <span>Xăng góp cho Quân (ước tính)</span><span>khoảng $15</span>
+   <span>Đi chợ</span><span>khoảng $36</span>
+   <span>Vé zoo</span><span>khoảng $34</span>
+   <span class="tot">Mỗi người, ước tính</span><span class="tot">khoảng $142</span>
+  </div>
+  <p class="note">Xăng tính khoảng $0,35 mỗi km, làm tròn lên để tính cả hao mòn xe. Thêm nếu muốn, mỗi người: Balnea spa khoảng $75 hoặc Spa Nordic Station khoảng $85 · trưa ở quán khoảng $25 · phí vào công viên Sépaq khoảng $10 · tôm, bánh bûche, siro khoảng $8 · bia, vang khoảng $13.</p>
+ </section>
+
+ <details class="arch">
+  <summary>Các chỗ khác đã xem<small>Lưu lại, không dùng nữa. Xem ngày 15–19/12, giá và chỗ trống có thể đã đổi.</small></summary>
+  <div class="hs">
+   <div class="h">
+    <p class="tag">Đã xem</p>
+    <h2><a href="https://www.airbnb.ca/rooms/1650148960514640327?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Porte de l'Estrie, Granby</a></h2>
+    <p class="p">$179 <small>/ người</small></p>
+    <ul>
+     <li>Nhà $592 cả nhóm ($99 mỗi người), xăng khoảng $10, đi chợ $36, zoo $34</li>
+     <li class="bad">Không có hot tub mùa đông (chỉ mở 15/4–15/11)</li>
+     <li>2 phòng ngủ, 3 giường (2 người một giường), 2 phòng tắm, lò sưởi củi, 2 TV lớn</li>
+     <li>10 phút tới Zoo de Granby, 1 giờ từ Montreal, 4,91 sao (22)</li>
+     <li>Chơi gần đó: Yamaska (20 phút), hồ Boivin (7 phút), Parc des Sommets ở Bromont (20 phút)</li>
+    </ul>
+   </div>
+   <div class="h">
+    <p class="tag">Đã xem</p>
+    <h2><a href="https://www.airbnb.ca/rooms/1387169297520461251?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet ở Pierreville</a></h2>
+    <p class="p">$166 <small>/ người</small></p>
+    <ul>
+     <li>Nhà $468 cả nhóm ($78 mỗi người), xăng khoảng $18, đi chợ $36, zoo $34</li>
+     <li>Hot tub riêng dùng được mùa đông, 3 phòng ngủ, 7 giường, 1 phòng tắm, 5,0 sao</li>
+     <li>Ngoài Cantons, bên hồ Saint-Pierre; từ zoo đi 103 km (tới Orford 56 km)</li>
+     <li>Chơi gần đó: hồ Saint-Pierre, đường mòn Tolba ở Odanak, Village illuminé ở Drummondville (tối 26, $38), trượt băng xuyên rừng ở Domaine Enchanteur ($27,40), bảo tàng ở Nicolet (chủ nhật 27)</li>
+    </ul>
+   </div>
+  </div>
+  <div class="alts">
+   <p class="ah">Chỗ khác ở Cantons-de-l'Est, đêm 26, 6 người</p>
+   <ul>
+    <li><b>$55</b> <a href="https://www.airbnb.ca/rooms/1372565093305294155?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Căn gần hồ Waterloo</a>: $331, 3 phòng ngủ, 1 phòng tắm, 20 phút tới Granby.</li>
+    <li><b>$80</b> <a href="https://www.airbnb.ca/rooms/1534064424412515768?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà ở Dunham</a>: $482, 4 phòng ngủ, ai cũng có giường riêng, 2 phòng tắm.</li>
+    <li><b>$81</b> <a href="https://www.airbnb.ca/rooms/1284761170588960157?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo 104, Magog</a>: $484, 2 phòng ngủ + sofa bed, sát hồ, 4,95 sao.</li>
+    <li><b>$89</b> <a href="https://www.airbnb.ca/rooms/12046005?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet Le Nymphéa, Eastman</a>: $535, 3 phòng ngủ, 2 phòng tắm, bên hồ Orford.</li>
+    <li><b>$91</b> <a href="https://www.airbnb.ca/rooms/50299172?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà ở Stanstead</a>: $543, 3 giường queen, nhưng xa (1 giờ 45).</li>
+    <li><b>$110</b> <a href="https://www.airbnb.ca/rooms/23622733?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo #14 ở Sutton</a> (hoặc <a href="https://www.airbnb.ca/rooms/32211822?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">#15</a>): $659, hot tub dùng chung.</li>
+   </ul>
+   <p class="note" style="margin-top:4px">Số đậm là tiền nhà mỗi người; cộng thêm khoảng $85 (xăng, đi chợ, zoo) là tổng.</p>
+  </div>
+ </details>
 </main>
 <script>
 {
 const K='noel26-han3',box=document.getElementById('todo');
 let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 const today=new Date();today.setHours(0,0,0,0);
-for(const d of box.querySelectorAll('.d')){const n=Math.round((new Date(d.dataset.date+'T00:00')-today)/864e5),s=d.querySelector('small');
+for(const d of box.querySelectorAll('.d')){const s=d.querySelector('small');
+ if(d.closest('.done')){s.textContent='xong';continue}
+ const n=Math.round((new Date(d.dataset.date+'T00:00')-today)/864e5);
  s.textContent=n>1?`còn ${n} ngày`:n==1?'ngày mai':n==0?'hôm nay':'đã qua';if(n<=1)s.classList.add('soon')}
 const prog=()=>{const all=[...box.querySelectorAll('input')],done=all.filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
-for(const i of box.querySelectorAll('input')){i.checked=(i.dataset.k in st)?!!st[i.dataset.k]:i.defaultChecked;i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()})}
+for(const i of box.querySelectorAll('input:not([disabled])')){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()})}
 prog();
 }
 </script>

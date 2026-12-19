@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Kế hoạch Noël 2026</title>
-<meta name="claude:search" content="Kế hoạch chi tiết chuyến Noël 1 đêm thứ Bảy 26 tới chủ nhật 27/12/2026 cho 6 người ở Cantons-de-l'Est, Quân lái xe nhà, không thuê xe: ở condo Cozyvibe (Orford, hot tub dùng chung), dự phòng nhà Porte de l'Estrie (Granby). Tiền mỗi người với các khoản thêm bấm chọn được, so sánh hai nhà, lịch từng ngày (Zoo de Granby, Mont-Orford, Magog), chỗ chơi, danh sách đi chợ có giá, thời tiết và lưu ý mùa đông.">
+<meta name="claude:search" content="Kế hoạch chi tiết chuyến Noël 1 đêm thứ Bảy 26 tới chủ nhật 27/12/2026 cho 6 người ở Cantons-de-l'Est, Quân lái xe nhà, không thuê xe: đã đặt condo Cozyvibe (2240 Chemin du Parc, Orford, hot tub dùng chung). Lịch từng ngày (Zoo de Granby, Mont-Orford, Magog), chỗ chơi, thời tiết và lưu ý mùa đông, danh sách đi chợ có giá, tiền ước tính chia sau chuyến đi, và các chỗ khác đã xem được lưu lại.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -35,9 +35,11 @@ p{margin:0 0 12px}
 .dark .note{color:#bcd8cb}
 .lbl{font-weight:600;color:var(--mute);margin:0 0 6px;font-size:14px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:24px;overflow:hidden;margin:0 0 16px}
-.seg button{font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:9px 18px;min-height:44px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.card.solo{max-width:900px}
+.tint .det,.tint .fsum{background:var(--bg)}
+.arch summary{cursor:pointer;font-size:clamp(22px,2.8vw,29px);font-weight:800;line-height:1.2;padding:6px 0;min-height:44px}
+.arch summary small{display:block;font-size:14px;font-weight:600;color:var(--mute);margin-top:4px}
+summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 [hidden]{display:none!important}
 .det{display:grid;gap:20px 44px;background:var(--tint);border-radius:14px;padding:clamp(16px,2.5vw,28px)}
 @media(min-width:820px){.det{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -101,46 +103,18 @@ li{margin:4px 0}
  <div class="in">
   <h1 id="h1">Noël 26–27/12 · 6 người · Quân lái</h1>
   <p class="lead" id="lead1"></p>
-  <div class="todo"><b>Đã đặt Cozyvibe (19/12):</b> 1 đêm 26→27/12, 6 người lớn, tổng $339,48 (khoảng $57 mỗi người). Airbnb đã xác nhận. Địa chỉ: <a href="https://www.google.com/maps/search/?api=1&amp;query=2240+Chemin+du+Parc%2C+Orford%2C+QC">2240 Chemin du Parc, Orford</a>. Airbnb ghi nhận nhà 16:00, nhưng Vincent đã cho vào từ 15:00; trả nhà 11:00 ngày 27. <b>Hủy miễn phí trước 21/12</b>, sau đó không hoàn tiền. Hot tub mở 9:00–22:00 (Vincent xác nhận). Nhà ở Granby và <a href="#pierre">chalet ở Pierreville</a> chỉ còn để dự phòng.</div>
+  <div class="todo"><b>Đã đặt Cozyvibe (19/12):</b> 1 đêm 26→27/12, 6 người lớn, tổng $339,48 (khoảng $57 mỗi người, chia sau chuyến đi). Airbnb đã xác nhận; đã nhắn Vincent xin trải sẵn hết giường. Địa chỉ: <a href="https://www.google.com/maps/search/?api=1&amp;query=2240+Chemin+du+Parc%2C+Orford%2C+QC">2240 Chemin du Parc, Orford</a>. Airbnb ghi nhận nhà 16:00, nhưng Vincent đã cho vào từ 15:00; trả nhà 11:00 ngày 27. <b>Hủy miễn phí trước 21/12</b>, sau đó không hoàn tiền. Hot tub mở 9:00–22:00 (Vincent xác nhận). Các chỗ khác đã xem được lưu ở <a href="#daxem">cuối trang</a>.</div>
   <nav class="scroll" aria-label="Mục">
-   <a href="#tien">Tiền mỗi người</a><a href="#nha">Chỗ ở</a><a href="#lich">Lịch</a><a href="#choi">Chơi gần đó</a><a href="#tienan">Đi chợ</a><a href="#muadong">Mùa đông</a><a href="#luuy">Lưu ý lễ</a>
+   <a href="#nha">Chỗ ở</a><a href="#lich">Lịch</a><a href="#choi">Chơi gần đó</a><a href="#muadong">Mùa đông</a><a href="#tienan">Đi chợ</a><a href="#tien">Tiền</a><a href="#luuy">Lưu ý lễ</a><a href="#daxem">Chỗ đã xem</a>
   </nav>
  </div>
 </header>
 
-<section class="band" id="tien">
+<section class="band" id="nha">
  <div class="in">
-  <h2>Mỗi người trả bao nhiêu</h2>
-  <div class="seg" id="seg" role="group" aria-label="Chọn nhà"><button type="button" data-h="coz" aria-pressed="true">Cozyvibe, Orford</button><button type="button" data-h="gra" aria-pressed="false">Dự phòng: Granby</button></div>
-  <div class="det">
-   <div>
-    <p class="lbl" id="thead"></p>
-    <p class="big" id="tot"></p>
-    <div id="rows"></div>
-    <p class="alt" id="grp" style="margin-top:10px"></p>
-   </div>
-   <div>
-    <p class="lbl">Bấm để thêm hoặc bỏ</p>
-    <ul class="add" id="add">
-     <li><label><input type="checkbox" data-k="zoo" checked><span><b>Zoo de Granby</b>, thứ Bảy 26<small>6 người: gói 5 người $140 và 1 vé lẻ $34,99, cộng thuế. Đã tính sẵn.</small></span><span class="v" data-v="zoo"></span></label></li>
-     <li><label><input type="checkbox" data-k="park"><span><b>Phí vào công viên Sépaq</b>, chủ nhật 27<small>Mont-Orford (hoặc Yamaska nếu ở Granby), khoảng $10 mỗi người, giá cũ.</small></span><span class="v" data-v="park"></span></label></li>
-     <li><label><input type="checkbox" data-k="spa"><span><b>Balnea spa</b>, Bromont, chủ nhật 27, 10:00–13:00<small>$65 cộng thuế mỗi người. Đặt trước trên balnea.ca.</small></span><span class="v" data-v="spa"></span></label></li>
-     <li><label><input type="checkbox" data-k="out"><span><b>Ăn trưa ở quán</b>, chủ nhật 27<small>Ước tính, ở Magog hoặc Bromont.</small></span><span class="v" data-v="out"></span></label></li>
-     <li><label><input type="checkbox" data-k="them"><span><b>Món thêm</b>: tôm cho lẩu, bánh bûche, siro phong<small>Giá Metro, xem danh sách đi chợ bên dưới.</small></span><span class="v" data-v="them"></span></label></li>
-     <li><label><input type="checkbox" data-k="bia"><span><b>Bia, vang</b><small>1 thùng bia 24 lon, 3 chai vang SAQ.</small></span><span class="v" data-v="bia"></span></label></li>
-    </ul>
-    <p class="note" style="margin-top:12px">Chia đều cho 6, kể cả xăng. Không thuê xe: cả nhóm góp tiền xăng cho Quân. Đây là số ước tính: khoảng $0,35 mỗi km theo quãng đường đi về và đi chơi, làm tròn lên để tính cả xăng mùa đông hao hơn và hao mòn xe. Giá nhà là tổng Airbnb đã gồm thuế, xem ngày 18/12/2026. Xăng, ăn ngoài và phí công viên là ước tính.</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="band tint" id="nha">
- <div class="in">
-  <h2>Chỗ ở đêm 26/12: hai nhà chính và các chỗ khác ở Cantons</h2>
-  <div class="two">
-   <div class="card main">
-    <span class="tag">Đã đặt</span>
+  <h2>Chỗ ở: Cozyvibe, Orford (đã đặt)</h2>
+   <div class="card main solo">
+    <span class="tag">Đã đặt · Airbnb đã xác nhận</span>
     <h3><a href="https://www.airbnb.ca/rooms/25182038?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Cozyvibe, Orford</a></h3>
     <p class="price">$339,48 <small>cả nhóm, đã trả · khoảng $57 mỗi người</small></p>
     <ul>
@@ -153,54 +127,13 @@ li{margin:4px 0}
      <li>4,81 sao (402 đánh giá), chủ nhà Vincent là Superhost 8 năm. Hủy miễn phí trước 21/12.</li>
      <li class="warn">Vài đánh giá cũ gặp hot tub hỏng hoặc bảo trì kém. Vincent nói việc sửa khu spa đã xong.</li>
     </ul>
-    <p class="note" style="margin-top:10px">Vincent trả lời ngày 19/12: hot tub mở 9:00–22:00; khu spa đã sửa xong; chỉ giường chính trải sẵn, các giường khác đội dọn trải nếu mình xin; ngày 26 cho vào nhà sớm nhất 15:00. Tin nhắn hỏi ghi 5 người; nhà nhận 6 khách, khi đặt chọn 6.</p>
+    <p class="note" style="margin-top:10px">Vincent trả lời ngày 19/12: hot tub mở 9:00–22:00; khu spa đã sửa xong; chỉ giường chính trải sẵn, các giường khác đội dọn trải nếu mình xin; ngày 26 cho vào nhà sớm nhất 15:00. Đã đặt cho 6 khách; chiều 19/12 đã nhắn xin trải sẵn hết giường và xác nhận nhận nhà 15:00.</p>
    </div>
-   <div class="card">
-    <span class="tag fb">Dự phòng</span>
-    <h3><a href="https://www.airbnb.ca/rooms/1650148960514640327?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Porte de l'Estrie, Granby</a></h3>
-    <p class="price">$592 <small>cả nhóm · khoảng $99 mỗi người</small></p>
-    <ul>
-     <li class="warn">Không có hot tub mùa đông: hot tub trong gazebo chỉ mở 15/4–15/11. Trang không ghi có sauna.</li>
-     <li>Nhà 2 tầng, rộng: 2 phòng ngủ (phòng chính giường king), 3 giường, <b>2 phòng tắm</b>, tối đa 6 khách: 6 người là 2 người một giường.</li>
-     <li>Bếp lớn, <b>lò sưởi củi</b>, 2 TV lớn (mỗi tầng một cái), phòng gia đình có máy tập, hiên riêng nhỏ. Sân sau dùng chung với người thuê lâu dài.</li>
-     <li>Đậu xe miễn phí. Khoảng 1 giờ từ Montreal, 10 phút tới Zoo de Granby, 20 phút tới Yamaska, 25 phút tới Bromont.</li>
-     <li>4,91 sao (22 đánh giá). Hủy miễn phí trước 21/12. Giá đêm 26 cao hơn đêm 25 ($500).</li>
-    </ul>
-   </div>
-  </div>
-  <div class="alts pierre" id="pierre">
-   <h3>Dự phòng có hot tub riêng: <a href="https://www.airbnb.ca/rooms/1387169297520461251?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">chalet ở Pierreville</a></h3>
-   <p class="note" style="margin:0 0 8px">Ngoài Cantons-de-l'Est, bên hồ Saint-Pierre. Xem ngày 19/12, đây là nhà có hot tub riêng duy nhất còn trống đêm 26 cho 6 người, giá dưới $700, trong vùng đã tìm; các chalet có hot tub ở Cantons chỉ còn trống đêm 27. Hợp nếu hot tub chung ở Cozyvibe không chắc mở.</p>
-   <ul>
-    <li><b>$468 cả nhóm ($78 mỗi người).</b> Tổng khoảng $166 mỗi người: xăng khoảng $18 (ước tính; đường dài hơn khoảng 40 km), đi chợ $36, zoo $34. Đắt hơn Cozyvibe khoảng $24, rẻ hơn Granby khoảng $13.</li>
-    <li><b>Hot tub riêng</b> cho tối đa 7 người; chủ nhà ghi mùa đông vẫn dùng. Lò sưởi gas, có sẵn bộ fondue và raclette, sách và board game.</li>
-    <li>3 phòng ngủ, 7 giường, 1 phòng tắm. 5,0 sao (38); chủ nhà Esther là Superhost.</li>
-    <li><b>Hủy miễn phí trước 21/12</b>, như Cozyvibe và Granby.</li>
-    <li>Đường đi: Montreal tới zoo 81 km, zoo tới Pierreville 103 km (tới Orford chỉ 56 km), Pierreville về Montreal 116 km. Gần đó không có Balnea hay Mont-Orford cho ngày 27.</li>
-   </ul>
-  </div>
-  <div class="alts">
-   <h3>Chỗ khác ở Cantons-de-l'Est, đêm 26, cho 6 người</h3>
-   <p class="note" style="margin:0 0 10px">Đều còn trống đêm 26→27 cho 6 khách (xem trên Airbnb và Vrbo ngày 18/12). Tổng mỗi người là tiền nhà mỗi người cộng khoảng $85 (xăng, đi chợ, zoo). <b>Phần lớn chỉ hủy miễn phí trong 24 giờ sau khi đặt</b>, vì đã gần ngày.</p>
-   <div class="tw"><table>
-    <thead><tr><th>Chỗ</th><th>Cả nhóm</th><th>Mỗi người</th><th>Phòng</th><th>Ghi chú</th></tr></thead>
-    <tbody>
-     <tr><td><a href="https://www.airbnb.ca/rooms/1372565093305294155?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Căn gần hồ Waterloo</a><small>Waterloo, khoảng 20 phút tới Granby</small></td><td>$331</td><td>$55</td><td>3 phòng ngủ, 3 giường, 1 phòng tắm</td><td>Rẻ nhất. 4,47 sao (66). Không hoàn tiền sau 24 giờ.</td></tr>
-     <tr><td><a href="https://www.airbnb.ca/rooms/1534064424412515768?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà ở Dunham</a><small>Đường rượu vang, khoảng 35 phút tới Granby</small></td><td>$482</td><td>$80</td><td>4 phòng ngủ (king, đôi, queen, 3 giường đơn) + giường đôi và sofa bed ở phòng khách, 2 phòng tắm</td><td>Rộng nhất, ai cũng có giường riêng. Phòng 3 giường đơn chỉ ngăn bằng rèm. Đi bộ tới Brasserie Dunham. 4,5 sao (10). Không hoàn tiền sau 24 giờ.</td></tr>
-     <tr><td><a href="https://www.airbnb.ca/rooms/1284761170588960157?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo 104, Le Memphré</a><small>Trung tâm Magog</small></td><td>$484</td><td>$81</td><td>2 phòng ngủ (queen; đôi + đơn) + sofa bed, 1 phòng tắm</td><td>Sát hồ Memphrémagog, đi bộ tới quán ăn và cửa hàng. 4,95 sao (91). Không hoàn tiền sau 24 giờ.</td></tr>
-     <tr><td><a href="https://www.airbnb.ca/rooms/12046005?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet Le Nymphéa</a><small>Eastman, bên hồ Orford</small></td><td>$535</td><td>$89</td><td>3 phòng ngủ (queen, đôi, đôi), 2 phòng tắm</td><td>Nhà riêng bên hồ, tiệm bánh cách 2 phút đi bộ. Đánh giá nói nhà hơi cũ. 4,56 sao (95). Không hoàn tiền sau 24 giờ.</td></tr>
-     <tr><td><a href="https://www.airbnb.ca/rooms/50299172?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà cổ sửa mới ở Stanstead</a><small>Sát biên giới Mỹ, khoảng 1 giờ 45 từ Montreal</small></td><td>$543</td><td>$91</td><td>3 phòng ngủ, 3 giường queen, 1 phòng tắm</td><td>4,92 sao (144). <b>Hủy miễn phí trước 21/12.</b> Xa: khoảng 25 phút tới Magog, 1 giờ tới Granby.</td></tr>
-     <tr><td><a href="https://www.airbnb.ca/rooms/23622733?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo #14</a> hoặc <a href="https://www.airbnb.ca/rooms/32211822?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">#15</a><small>Le Montagnard, 264 rue Maple, Sutton</small></td><td>$659</td><td>$110</td><td>2 phòng ngủ giường đôi + sofa bed đôi, 1 phòng tắm</td><td>Hot tub và hồ bơi nước nóng dùng chung. Cạnh đồi trượt Sutton. #14: 4,46 sao (13); #15 có lò sưởi, ít đánh giá. Không hoàn tiền sau 24 giờ.</td></tr>
-     <tr><td><a href="https://www.airbnb.ca/rooms/1567750446673665722?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Le Loup</a><small>Magog</small></td><td>$885</td><td>$148</td><td>3 phòng ngủ, 5 giường, 2,5 phòng tắm</td><td>Đắt nhất, quảng cáo có hồ bơi và hot tub (chưa xem hot tub có mở mùa đông không). 5,0 sao (6).</td></tr>
-    </tbody>
-   </table></div>
-   <p class="note" style="margin-top:8px">Hết chỗ đêm 26: chalet ở Orford (hot tub riêng). Quartier des Marinas ở Magog không còn căn cho 6 người.</p>
-  </div>
-  <p class="note" style="margin-top:14px">Airbnb chỉ gửi địa chỉ chính xác sau khi đặt. Giá và chỗ trống xem ngày 18/12/2026.</p>
+  <p class="note" style="margin-top:14px">Đặt trên Airbnb ngày 19/12/2026. Các chỗ khác đã xem được lưu ở <a href="#daxem">cuối trang</a>.</p>
  </div>
 </section>
 
-<section class="band" id="lich">
+<section class="band tint" id="lich">
  <div class="in">
   <h2>Lịch: đi sáng thứ Bảy 26, về chiều chủ nhật 27</h2>
   <div class="three">
@@ -216,15 +149,15 @@ li{margin:4px 0}
     <ul>
      <li><b>9:30</b> Quân đón 5 người, rời Montreal theo xa lộ A10. Người thứ 6 tự đi, gặp ở zoo lúc 11:00. Khoảng 1 giờ tới Granby; có tuyết thì chậm hơn.</li>
      <li><b>11:00–15:00</b> Zoo de Granby, ngày đầu mùa đông (mở 11:00–16:00). Trưa ăn sandwich mang theo.</li>
-     <li><b>15:00</b> <span class="h-coz">lái khoảng 40 phút tiếp theo A10 tới Orford. <b>15:40</b> nhận nhà (Vincent cho vào từ 15:00).</span><span class="h-gra" hidden>lái 10 phút về nhà. <b>16:00</b> nhận nhà.</span></li>
-     <li><b>Tối</b> lẩu Noël<span class="h-coz">, hot tub (mở tới 22:00); ai muốn thì 17:00 đi dạo đường đuốc ở Marais de la Rivière-aux-Cerises, 5 phút từ nhà ($10)</span><span class="h-gra" hidden>, đốt lò sưởi củi</span>. <b>19:00</b> Canadiens gặp Leafs trên TV.</li>
-     <li class="h-coz"><b>Thay vì ở nhà tối 26:</b> <a href="#nordic">Spa Nordic Station</a> ở Magog, 9 phút, mở tới 22:00, $74 cộng thuế, không cần đặt; hoặc trượt băng trên <a href="#sentier">đường băng thắp đèn</a> ở hồ Memphrémagog, 7 phút, miễn phí, mở tới 21:45 nếu băng đủ dày.</li>
+     <li><b>15:00</b> lái khoảng 40 phút tiếp theo A10 tới Orford. <b>15:40</b> nhận nhà ở 2240 Chemin du Parc (Vincent cho vào từ 15:00).</li>
+     <li><b>Tối</b> lẩu Noël, hot tub (mở tới 22:00); ai muốn thì 17:00 đi dạo đường đuốc ở Marais de la Rivière-aux-Cerises, 5 phút từ nhà ($10). <b>19:00</b> Canadiens gặp Leafs trên TV.</li>
+     <li><b>Thay vì ở nhà tối 26:</b> <a href="#nordic">Spa Nordic Station</a> ở Magog, 9 phút, mở tới 22:00, $74 cộng thuế, không cần đặt; hoặc trượt băng trên <a href="#sentier">đường băng thắp đèn</a> ở hồ Memphrémagog, 7 phút, miễn phí, mở tới 21:45 nếu băng đủ dày.</li>
      <li>Trời xấu thì bỏ zoo: bowling, laser tag, phòng thoát hiểm hoặc rạp phim ở Granby (xem <a href="#choi">chơi gần đó</a>).</li>
     </ul>
    </div>
    <div>
     <h3>Chủ nhật 27</h3>
-    <ul class="h-coz">
+    <ul>
      <li><b>Sáng</b> hot tub mở từ 9:00, brunch tự nấu. <b>11:00</b> trả nhà.</li>
      <li><b>11:15</b> đi bộ ở Mont-Orford, 5 phút từ nhà: vòng La Sittelle 3,5 km, gần như phẳng, khoảng 1 giờ, xuất phát ở cổng Le Cerisier; hoặc thuê raquette đi Le Coyote (3,2 km). Hoặc dạo bờ hồ Memphrémagog ở Magog, hay trượt băng trên hồ nếu đường băng đã mở (xem <a href="#choi">chơi gần đó</a>).</li>
      <li><b>13:00</b> ăn trưa ở rue Principale, Magog (có quán bia La Memphré), hoặc ăn nốt đồ còn lại.</li>
@@ -232,26 +165,19 @@ li{margin:4px 0}
      <li><b>Nếu đi spa:</b> trả nhà lúc 9:15, Balnea ở Bromont 10:00–13:00 (khoảng 30–35 phút, trên đường về), trưa ở Vieux-Bromont, 14:30 về (khoảng 1 giờ). Gần hơn và không cần đặt: Spa Nordic Station ở Magog, 9 phút, 10:00–13:00 rồi trưa ở Magog.</li>
      <li><b>Trời xấu:</b> Musée de la nature et des sciences ở Sherbrooke, khoảng 30 phút, chủ nhật mở 9:00–17:00; hoặc Spa Nordic Station.</li>
     </ul>
-    <ul class="h-gra" hidden>
-     <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
-     <li><b>11:15</b> đi bộ ở hồ Boivin (10 phút, miễn phí) hoặc Yamaska (20 phút, có phí vào). Hoặc đi Galeries de Granby.</li>
-     <li><b>13:00</b> ăn trưa ở Granby hoặc Bromont.</li>
-     <li><b>14:30</b> lên đường về (khoảng 1 giờ), tới Montreal khoảng 15:30.</li>
-     <li><b>Nếu đi spa:</b> trả nhà lúc 9:30, Balnea ở Bromont 10:00–13:00 (khoảng 25 phút), trưa ở Vieux-Bromont, 14:30 về.</li>
-    </ul>
    </div>
   </div>
   <p class="note" style="margin-top:16px">Không có xe thuê nên không có giờ trả xe; chỉ cần về trước khi trời tối. Trời tối khoảng 16:15.</p>
  </div>
 </section>
 
-<section class="band tint" id="choi">
+<section class="band" id="choi">
  <div class="in">
   <h2>Chơi gần đó</h2>
-  <p class="note" style="margin:0 0 16px">Ưu tiên thiên nhiên, mỗi nhà một cột. Thời gian là lái xe từ nhà, ước tính. Giờ và phí xem ngày 19/12; đường mòn mùa đông tùy tuyết, nên xem lại trước khi đi.</p>
-  <div class="three">
+  <p class="note" style="margin:0 0 16px">Quanh Cozyvibe, ưu tiên thiên nhiên. Thời gian là lái xe từ nhà, ước tính. Giờ và phí xem ngày 19/12; đường mòn mùa đông tùy tuyết, nên xem lại trước khi đi.</p>
+  <div class="two">
    <div>
-    <h3>Ở Cozyvibe (Orford, Magog)</h3>
+    <h3>Thiên nhiên quanh Orford, Magog</h3>
     <ul>
      <li><a href="https://maraisauxcerises.com/"><b>Marais de la Rivière-aux-Cerises</b></a>, khoảng 5 phút: đầm lầy có 1,2 km đường gỗ trên cọc; mùa đông 6,2 km đường mòn, mở 7:00–23:00, vào cửa miễn phí, đậu xe $3 một giờ. <b>Tối 26–30/12, 17:00–21:00:</b> <a href="https://www.zeffy.com/fr-CA/ticketing/prevente-promenade-aux-flambeaux-de-noel--2026">đi dạo 2 km giữa khoảng một trăm ngọn đuốc</a>, có sô-cô-la nóng, đậu xe miễn phí. Vé người lớn $10, bán trước tới hết 25/12, dùng được một tối bất kỳ.</li>
      <li><a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/activites/randonnee-hivernale"><b>Parc national du Mont-Orford</b></a>, khoảng 5 phút; cổng Le Cerisier mở 8:00–17:00 mỗi ngày. Đi bộ: vòng La Sittelle 3,5 km, gần như phẳng, khoảng 1 giờ. Thuê raquette ($19,50) thì đi <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/activites/raquette">Le Coyote</a> (3,2 km, dễ) hoặc La Chouette (3 km, leo 120 m). Thuê đinh bám giày $8,25. Phí vào khoảng $10 mỗi người (giá cũ). Đường Étang-Fer-de-Lance mùa đông phải đi bộ thêm khoảng 7 km mới tới, nên bỏ.</li>
@@ -261,7 +187,9 @@ li{margin:4px 0}
      <li><a href="https://www.bonjourquebec.com/en/listing/to-see-and-do/abbaye-de-saint-benoit-du-lac/0odb"><b>Tu viện Saint-Benoît-du-Lac</b></a>, khoảng 30 phút: tu viện trên bờ hồ Memphrémagog, có cửa hàng phô mai. Giờ dịp lễ gọi 819 843-4080.</li>
      <li><b>Đồi trượt Mont-Orford</b>, 5 phút: nếu có tuyết và đồi mở, ai muốn thì trượt, tự trả.</li>
     </ul>
-    <h4>Việc khác quanh đó</h4>
+   </div>
+   <div>
+    <h3>Việc khác quanh đó</h3>
     <ul>
      <li id="nordic"><a href="https://spanordicstation.com/fr/forfaits-tarifs"><b>Spa Nordic Station</b></a>, Magog, khoảng 9 phút: spa trong rừng với bồn nước nóng, sauna khô, phòng xông hơi khuynh diệp, banya kiểu Nga, thác nước lạnh, khu nghỉ có lò sưởi. <b>26–30/12 mở 10:00–22:00</b> (25/12 đóng). Dịp lễ $74 cộng thuế mỗi người, không cần đặt trước. Phải mặc đồ bơi và đi dép; áo choàng thì thuê thêm. Gần nhà hơn Balnea nhiều, đi được cả tối 26.</li>
      <li id="sentier"><a href="https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/"><b>Sentier glacé</b></a>, Magog, khoảng 7 phút: đường trượt băng khoảng 2,8 km trên mặt hồ Memphrémagog, hai vòng Merry và Cabana, mỗi đầu có nhà sưởi để thay giày. Mở 8:00–21:45, tối có đèn và đồ trang trí. Miễn phí; trang của thành phố không nói có cho thuê giày, nên tự mang. Mở hay không tùy băng: ngày 17/12 vẫn đóng, và với mưa ấm ngày 24 thì khó kịp mở ngày 26; xem trang này trước khi đi.</li>
@@ -270,41 +198,8 @@ li{margin:4px 0}
      <li><a href="https://mns2.ca/horaire-et-tarifs/"><b>Musée de la nature et des sciences</b></a>, Sherbrooke, khoảng 30 phút: bảo tàng thiên nhiên và khoa học, hợp khi trời xấu. Ngày 26 mở 10:00–17:00, chủ nhật 9:00–17:00. Người lớn $17,25 cộng thuế.</li>
     </ul>
    </div>
-   <div>
-    <h3>Ở nhà Granby (Porte de l'Estrie)</h3>
-    <ul>
-     <li><a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/activites/randonnee-hivernale"><b>Parc national de la Yamaska</b></a>, khoảng 20 phút; trung tâm Le Maxime mở 9:00–16:00 mỗi ngày. Đi bộ: La Rivière (2,5 km, 45 phút) hoặc La Forestière (5,5 km, 1 giờ 30), đều dễ, có thể gặp hươu đuôi trắng. Có thuê raquette: <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/activites/raquette">La Digue</a> (5,8 km) hoặc La Baie (3,8 km). Le Grand Tour và La Pinède đang đóng. Phí vào khoảng $10 mỗi người (giá cũ).</li>
-     <li><a href="https://www.bonjourquebec.com/en/listing/to-see-and-do/centre-d-interpretation-de-la-nature-du-lac-boivin-cinlb/0q5s"><b>Hồ Boivin</b></a>, khoảng 7 phút, 700 rue Drummond: trung tâm thiên nhiên, mấy đường mòn 1–6 km quanh hồ và đầm, miễn phí, mở quanh năm. Giờ gọi 450 375-3861.</li>
-     <li><a href="https://tourismebrome-missisquoi.ca/en/attractions/reseau-de-sentiers-recreatifs-de-bromont"><b>Parc des Sommets</b></a>, Bromont, khoảng 20 phút: hơn 140 km đường mòn, mùa đông đi raquette; vòng C1 quanh núi Brome dài 15 km. Người không ở Bromont phải trả phí vào.</li>
-     <li>Zoo de Granby cách nhà khoảng 5 phút; Balnea khoảng 25 phút.</li>
-    </ul>
-   </div>
-   <div>
-    <h3>Ở Pierreville</h3>
-    <ul>
-     <li><b>Hồ Saint-Pierre</b>, khoảng 10 phút đi bộ từ nhà (theo chủ nhà): hồ nằm trong khu dự trữ sinh quyển UNESCO; phòng khách nhà có tường kính nhìn ra nước. Không đi lên mặt băng.</li>
-     <li><a href="https://caodanak.com/en/?p=35596"><b>Đường mòn Tolba</b></a>, Odanak, khoảng 10 phút: 2,2 km trong rừng ven sông Saint-François, có bảng giới thiệu cây cỏ và cây thuốc, miễn phí, mở quanh năm. Xuất phát ở <a href="https://museeabenakis.ca/planifiez-votre-visite/">Musée des Abénakis</a>, bảo tàng của người Abénakis; bảo tàng đóng từ 24/12 tới 2/1, đường mòn vẫn mở. Mặc màu sáng vì có người đi săn.</li>
-     <li><a href="https://www.bonjourquebec.com/fr/repertoire/quoi-faire/promenade-rivia/3dmu"><b>Promenade Rivia và Parc des Voltigeurs</b></a>, Drummondville, khoảng 45 phút: đường dạo 4,5 km dọc sông Saint-François, miễn phí, đi được mùa đông.</li>
-     <li><a href="https://www.bonjourquebec.com/en-ca/listing/to-see-and-do/parc-ecologique-godefroy/0p6o"><b>Parc écologique Godefroy</b></a>, Bécancour, khoảng 45 phút: 3 đường mòn 1–3 km qua rừng và đầm, đi bộ hoặc raquette, đậu xe miễn phí. Tình trạng đường gọi 819 222-5665.</li>
-     <li>Ở nhà: hot tub riêng, lửa trại (chủ nhà để sẵn củi), fondue và raclette, board game.</li>
-    </ul>
-    <h4>Việc khác quanh đó</h4>
-    <ul>
-     <li><a href="https://villagequebecois.com/en/visit/winter/illuminated-village/"><b>Village illuminé Desjardins</b></a>, Village Québécois d'Antan, Drummondville, khoảng 45 phút: làng xưa với hơn 2 km phố phủ tuyết thắp đèn Noël, chợ Noël, cầu trượt trước nhà thờ, lò sưởi ngoài trời, nhạc dân gian ở nhà gỗ 17:30–21:15. Có súp, cà phê có rượu, sô-cô-la nóng, bánh doughnut siro phong. <b>Tối 26 mở 17:00–22:00</b> (quầy vé đóng 21:00). Vé người lớn $38, nên mua trước trên mạng; đi xe ngựa trong rừng trả thêm, mua vé tại chỗ.</li>
-     <li><a href="https://domaineenchanteur.com/tarifs-et-horaire/"><b>Domaine Enchanteur</b></a> (Domaine de la Forêt Perdue), Notre-Dame-du-Mont-Carmel, khoảng 1 giờ 05 qua cầu Laviolette: trượt băng trên đường băng xuyên rừng. Mùa đông dự kiến mở 22/12, tùy trời lạnh. Thứ Bảy 9:00–22:00, chủ nhật 9:00–21:00. Vé từ 13 tuổi $27,40, đã gồm thuế; mua trên mạng và chọn giờ đến. Thuê giày trượt $15, không đặt trước được, cỡ tới 12; thuê raquette $10. Từ đây về Montreal theo A40, khoảng 1 giờ 50.</li>
-     <li><a href="https://museedescultures.com/musee/horaire-tarifs-et-acces/"><b>Musée des cultures du monde</b></a>, Nicolet, khoảng 30 phút: bảo tàng văn hóa các nước. Đóng ngày 26; chủ nhật 27 mở 13:00–17:00. Người lớn $12.</li>
-     <li><b>Vieux-Trois-Rivières</b>, khoảng 50 phút: phố cổ quanh rue des Forges, nhiều quán ăn và cà phê, dạo ven sông Saint-Laurent.</li>
-     <li>Đóng dịp lễ: Musée des Abénakis (24/12–2/1), Biophare ở Sorel-Tracy (20/12–4/1).</li>
-    </ul>
-    <h4>Gợi ý lịch nếu ở Pierreville</h4>
-    <ul>
-     <li><b>Thứ Bảy 26:</b> zoo 11:00–15:00; lái khoảng 1 giờ tới Drummondville; Village illuminé 17:00–19:00; lái khoảng 40 phút về nhà, tối hot tub và fondue. Trận Canadiens gặp Leafs lúc 19:00 thì nghe trên đường.</li>
-     <li><b>Chủ nhật 27:</b> sáng hot tub, brunch, trả nhà; trượt băng ở Domaine Enchanteur; về Montreal theo A40: rời đó khoảng 14:00 thì tới Montreal khoảng 15:50, vừa lúc trời bắt đầu tối.</li>
-     <li>Lộ trình này khoảng 430 km thay vì 300 km, xăng thêm khoảng $8 mỗi người. Cộng vé, mỗi người thêm khoảng $73 ($38 Village, $27 trượt băng, chưa tính thuê giày).</li>
-    </ul>
-   </div>
   </div>
-  <h3 style="margin-top:28px">Cho cả ba nhà: ngày 26 trên đường, và khi trời xấu</h3>
+  <h3 style="margin-top:28px">Ngày 26 trên đường, và khi trời xấu</h3>
   <div class="two">
    <div>
     <ul>
@@ -319,19 +214,6 @@ li{margin:4px 0}
     </ul>
    </div>
   </div>
- </div>
-</section>
-
-<section class="band" id="tienan">
- <div class="in">
-  <h2 id="fh2">Đi chợ</h2>
-  <div class="fsum">
-   <div><p class="lbl">6 người, tự nấu 3 bữa</p><p class="big2" id="fper"></p></div>
-   <div id="frows"></div>
-  </div>
-  <p class="note">Thực đơn: trưa 26 sandwich mang theo, tối 26 lẩu Noël, sáng 27 brunch tự nấu (trứng, bacon, crêpe). Món gạch ngang chỉ mua khi chọn "Món thêm" hoặc "Bia, vang" ở phần tiền.</p>
-  <div class="two" id="flist"></div>
-  <p class="note">Giá Metro (một chi nhánh ở Montréal), xem ngày 13/12/2026. Super C và Maxi thường rẻ hơn một chút. Thực phẩm cơ bản không bị thuế; chips và nước ngọt đã cộng thuế khoảng 15%.</p>
  </div>
 </section>
 
@@ -363,6 +245,127 @@ li{margin:4px 0}
  </div>
 </section>
 
+<section class="band" id="tienan">
+ <div class="in">
+  <h2 id="fh2">Đi chợ</h2>
+  <div class="fsum">
+   <div><p class="lbl">6 người, tự nấu 3 bữa</p><p class="big2" id="fper"></p></div>
+   <div id="frows"></div>
+  </div>
+  <p class="note">Thực đơn: trưa 26 sandwich mang theo, tối 26 lẩu Noël, sáng 27 brunch tự nấu (trứng, bacon, crêpe). Món gạch ngang chỉ mua khi chọn "Món thêm" hoặc "Bia, vang" ở phần tiền.</p>
+  <div class="two" id="flist"></div>
+  <p class="note">Giá Metro (một chi nhánh ở Montréal), xem ngày 13/12/2026. Super C và Maxi thường rẻ hơn một chút. Thực phẩm cơ bản không bị thuế; chips và nước ngọt đã cộng thuế khoảng 15%.</p>
+ </div>
+</section>
+
+<section class="band tint" id="tien">
+ <div class="in">
+  <h2>Tiền: tính và chia sau chuyến đi</h2>
+  <p style="max-width:70ch">Chưa ai cần chuyển tiền bây giờ. Tiền nhà $339,48 đã trả lúc đặt; xăng, đi chợ, vé zoo và các khoản chung khác: ai trả thì giữ hóa đơn. Về rồi cộng lại hết, chia đều 6 người, mỗi người chuyển một lần. Số dưới đây là ước tính để biết trước.</p>
+  <div class="det">
+   <div>
+    <p class="lbl" id="thead"></p>
+    <p class="big" id="tot"></p>
+    <div id="rows"></div>
+    <p class="alt" id="grp" style="margin-top:10px"></p>
+   </div>
+   <div>
+    <p class="lbl">Bấm để thêm hoặc bỏ</p>
+    <ul class="add" id="add">
+     <li><label><input type="checkbox" data-k="zoo" checked><span><b>Zoo de Granby</b>, thứ Bảy 26<small>6 người: gói 5 người $140 và 1 vé lẻ $34,99, cộng thuế. Đã tính sẵn.</small></span><span class="v" data-v="zoo"></span></label></li>
+     <li><label><input type="checkbox" data-k="park"><span><b>Phí vào công viên Sépaq</b>, chủ nhật 27<small>Mont-Orford, khoảng $10 mỗi người, giá cũ.</small></span><span class="v" data-v="park"></span></label></li>
+     <li><label><input type="checkbox" data-k="spa"><span><b>Balnea spa</b>, Bromont, chủ nhật 27, 10:00–13:00<small>$65 cộng thuế mỗi người. Đặt trước trên balnea.ca.</small></span><span class="v" data-v="spa"></span></label></li>
+     <li><label><input type="checkbox" data-k="out"><span><b>Ăn trưa ở quán</b>, chủ nhật 27<small>Ước tính, ở Magog hoặc Bromont.</small></span><span class="v" data-v="out"></span></label></li>
+     <li><label><input type="checkbox" data-k="them"><span><b>Món thêm</b>: tôm cho lẩu, bánh bûche, siro phong<small>Giá Metro, xem danh sách đi chợ bên dưới.</small></span><span class="v" data-v="them"></span></label></li>
+     <li><label><input type="checkbox" data-k="bia"><span><b>Bia, vang</b><small>1 thùng bia 24 lon, 3 chai vang SAQ.</small></span><span class="v" data-v="bia"></span></label></li>
+    </ul>
+    <p class="note" style="margin-top:12px">Chia đều cho 6, kể cả xăng. Không thuê xe: cả nhóm góp tiền xăng cho Quân. Đây là số ước tính: khoảng $0,35 mỗi km theo quãng đường đi về và đi chơi, làm tròn lên để tính cả xăng mùa đông hao hơn và hao mòn xe. Giá nhà là tổng Airbnb đã gồm thuế, xem ngày 18/12/2026. Xăng, ăn ngoài và phí công viên là ước tính.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="daxem">
+ <div class="in">
+  <details class="arch">
+   <summary>Các chỗ khác đã xem<small>Lưu lại, không dùng nữa. Xem ngày 15–19/12/2026, trước khi đặt Cozyvibe; giá và chỗ trống có thể đã đổi. Bấm để mở.</small></summary>
+   <div class="two" style="margin-top:14px">
+   <div class="card">
+    <span class="tag fb">Đã xem</span>
+    <h3><a href="https://www.airbnb.ca/rooms/1650148960514640327?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Porte de l'Estrie, Granby</a></h3>
+    <p class="price">$592 <small>cả nhóm · khoảng $99 mỗi người</small></p>
+    <ul>
+     <li class="warn">Không có hot tub mùa đông: hot tub trong gazebo chỉ mở 15/4–15/11. Trang không ghi có sauna.</li>
+     <li>Nhà 2 tầng, rộng: 2 phòng ngủ (phòng chính giường king), 3 giường, <b>2 phòng tắm</b>, tối đa 6 khách: 6 người là 2 người một giường.</li>
+     <li>Bếp lớn, <b>lò sưởi củi</b>, 2 TV lớn (mỗi tầng một cái), phòng gia đình có máy tập, hiên riêng nhỏ. Sân sau dùng chung với người thuê lâu dài.</li>
+     <li>Đậu xe miễn phí. Khoảng 1 giờ từ Montreal, 10 phút tới Zoo de Granby, 20 phút tới Yamaska, 25 phút tới Bromont.</li>
+     <li>4,91 sao (22 đánh giá). Hủy miễn phí trước 21/12. Giá đêm 26 cao hơn đêm 25 ($500).</li>
+    </ul>
+   </div>
+    <div>
+     <h3>Chơi quanh nhà Granby</h3>
+    <ul>
+     <li><a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/activites/randonnee-hivernale"><b>Parc national de la Yamaska</b></a>, khoảng 20 phút; trung tâm Le Maxime mở 9:00–16:00 mỗi ngày. Đi bộ: La Rivière (2,5 km, 45 phút) hoặc La Forestière (5,5 km, 1 giờ 30), đều dễ, có thể gặp hươu đuôi trắng. Có thuê raquette: <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/activites/raquette">La Digue</a> (5,8 km) hoặc La Baie (3,8 km). Le Grand Tour và La Pinède đang đóng. Phí vào khoảng $10 mỗi người (giá cũ).</li>
+     <li><a href="https://www.bonjourquebec.com/en/listing/to-see-and-do/centre-d-interpretation-de-la-nature-du-lac-boivin-cinlb/0q5s"><b>Hồ Boivin</b></a>, khoảng 7 phút, 700 rue Drummond: trung tâm thiên nhiên, mấy đường mòn 1–6 km quanh hồ và đầm, miễn phí, mở quanh năm. Giờ gọi 450 375-3861.</li>
+     <li><a href="https://tourismebrome-missisquoi.ca/en/attractions/reseau-de-sentiers-recreatifs-de-bromont"><b>Parc des Sommets</b></a>, Bromont, khoảng 20 phút: hơn 140 km đường mòn, mùa đông đi raquette; vòng C1 quanh núi Brome dài 15 km. Người không ở Bromont phải trả phí vào.</li>
+     <li>Zoo de Granby cách nhà khoảng 5 phút; Balnea khoảng 25 phút.</li>
+    </ul>
+    </div>
+   </div>
+  <div class="alts pierre" id="pierre">
+   <h3>Có hot tub riêng: <a href="https://www.airbnb.ca/rooms/1387169297520461251?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">chalet ở Pierreville</a></h3>
+   <p class="note" style="margin:0 0 8px">Ngoài Cantons-de-l'Est, bên hồ Saint-Pierre. Xem ngày 19/12, đây là nhà có hot tub riêng duy nhất còn trống đêm 26 cho 6 người, giá dưới $700, trong vùng đã tìm; các chalet có hot tub ở Cantons chỉ còn trống đêm 27. Hợp nếu hot tub chung ở Cozyvibe không chắc mở.</p>
+   <ul>
+    <li><b>$468 cả nhóm ($78 mỗi người).</b> Tổng khoảng $166 mỗi người: xăng khoảng $18 (ước tính; đường dài hơn khoảng 40 km), đi chợ $36, zoo $34. Đắt hơn Cozyvibe khoảng $24, rẻ hơn Granby khoảng $13.</li>
+    <li><b>Hot tub riêng</b> cho tối đa 7 người; chủ nhà ghi mùa đông vẫn dùng. Lò sưởi gas, có sẵn bộ fondue và raclette, sách và board game.</li>
+    <li>3 phòng ngủ, 7 giường, 1 phòng tắm. 5,0 sao (38); chủ nhà Esther là Superhost.</li>
+    <li><b>Hủy miễn phí trước 21/12</b>, như Cozyvibe và Granby.</li>
+    <li>Đường đi: Montreal tới zoo 81 km, zoo tới Pierreville 103 km (tới Orford chỉ 56 km), Pierreville về Montreal 116 km. Gần đó không có Balnea hay Mont-Orford cho ngày 27.</li>
+   </ul>
+    <h4>Chơi quanh đó</h4>
+    <ul>
+     <li><b>Hồ Saint-Pierre</b>, khoảng 10 phút đi bộ từ nhà (theo chủ nhà): hồ nằm trong khu dự trữ sinh quyển UNESCO; phòng khách nhà có tường kính nhìn ra nước. Không đi lên mặt băng.</li>
+     <li><a href="https://caodanak.com/en/?p=35596"><b>Đường mòn Tolba</b></a>, Odanak, khoảng 10 phút: 2,2 km trong rừng ven sông Saint-François, có bảng giới thiệu cây cỏ và cây thuốc, miễn phí, mở quanh năm. Xuất phát ở <a href="https://museeabenakis.ca/planifiez-votre-visite/">Musée des Abénakis</a>, bảo tàng của người Abénakis; bảo tàng đóng từ 24/12 tới 2/1, đường mòn vẫn mở. Mặc màu sáng vì có người đi săn.</li>
+     <li><a href="https://www.bonjourquebec.com/fr/repertoire/quoi-faire/promenade-rivia/3dmu"><b>Promenade Rivia và Parc des Voltigeurs</b></a>, Drummondville, khoảng 45 phút: đường dạo 4,5 km dọc sông Saint-François, miễn phí, đi được mùa đông.</li>
+     <li><a href="https://www.bonjourquebec.com/en-ca/listing/to-see-and-do/parc-ecologique-godefroy/0p6o"><b>Parc écologique Godefroy</b></a>, Bécancour, khoảng 45 phút: 3 đường mòn 1–3 km qua rừng và đầm, đi bộ hoặc raquette, đậu xe miễn phí. Tình trạng đường gọi 819 222-5665.</li>
+     <li>Ở nhà: hot tub riêng, lửa trại (chủ nhà để sẵn củi), fondue và raclette, board game.</li>
+    </ul>
+    <h4>Việc khác quanh đó</h4>
+    <ul>
+     <li><a href="https://villagequebecois.com/en/visit/winter/illuminated-village/"><b>Village illuminé Desjardins</b></a>, Village Québécois d'Antan, Drummondville, khoảng 45 phút: làng xưa với hơn 2 km phố phủ tuyết thắp đèn Noël, chợ Noël, cầu trượt trước nhà thờ, lò sưởi ngoài trời, nhạc dân gian ở nhà gỗ 17:30–21:15. Có súp, cà phê có rượu, sô-cô-la nóng, bánh doughnut siro phong. <b>Tối 26 mở 17:00–22:00</b> (quầy vé đóng 21:00). Vé người lớn $38, nên mua trước trên mạng; đi xe ngựa trong rừng trả thêm, mua vé tại chỗ.</li>
+     <li><a href="https://domaineenchanteur.com/tarifs-et-horaire/"><b>Domaine Enchanteur</b></a> (Domaine de la Forêt Perdue), Notre-Dame-du-Mont-Carmel, khoảng 1 giờ 05 qua cầu Laviolette: trượt băng trên đường băng xuyên rừng. Mùa đông dự kiến mở 22/12, tùy trời lạnh. Thứ Bảy 9:00–22:00, chủ nhật 9:00–21:00. Vé từ 13 tuổi $27,40, đã gồm thuế; mua trên mạng và chọn giờ đến. Thuê giày trượt $15, không đặt trước được, cỡ tới 12; thuê raquette $10. Từ đây về Montreal theo A40, khoảng 1 giờ 50.</li>
+     <li><a href="https://museedescultures.com/musee/horaire-tarifs-et-acces/"><b>Musée des cultures du monde</b></a>, Nicolet, khoảng 30 phút: bảo tàng văn hóa các nước. Đóng ngày 26; chủ nhật 27 mở 13:00–17:00. Người lớn $12.</li>
+     <li><b>Vieux-Trois-Rivières</b>, khoảng 50 phút: phố cổ quanh rue des Forges, nhiều quán ăn và cà phê, dạo ven sông Saint-Laurent.</li>
+     <li>Đóng dịp lễ: Musée des Abénakis (24/12–2/1), Biophare ở Sorel-Tracy (20/12–4/1).</li>
+    </ul>
+    <h4>Gợi ý lịch nếu ở Pierreville</h4>
+    <ul>
+     <li><b>Thứ Bảy 26:</b> zoo 11:00–15:00; lái khoảng 1 giờ tới Drummondville; Village illuminé 17:00–19:00; lái khoảng 40 phút về nhà, tối hot tub và fondue. Trận Canadiens gặp Leafs lúc 19:00 thì nghe trên đường.</li>
+     <li><b>Chủ nhật 27:</b> sáng hot tub, brunch, trả nhà; trượt băng ở Domaine Enchanteur; về Montreal theo A40: rời đó khoảng 14:00 thì tới Montreal khoảng 15:50, vừa lúc trời bắt đầu tối.</li>
+     <li>Lộ trình này khoảng 430 km thay vì 300 km, xăng thêm khoảng $8 mỗi người. Cộng vé, mỗi người thêm khoảng $73 ($38 Village, $27 trượt băng, chưa tính thuê giày).</li>
+    </ul>
+  </div>
+  <div class="alts">
+   <h3>Chỗ khác ở Cantons-de-l'Est, đêm 26, cho 6 người</h3>
+   <p class="note" style="margin:0 0 10px">Đều còn trống đêm 26→27 cho 6 khách (xem trên Airbnb và Vrbo ngày 18/12). Tổng mỗi người là tiền nhà mỗi người cộng khoảng $85 (xăng, đi chợ, zoo). <b>Phần lớn chỉ hủy miễn phí trong 24 giờ sau khi đặt</b>, vì đã gần ngày.</p>
+   <div class="tw"><table>
+    <thead><tr><th>Chỗ</th><th>Cả nhóm</th><th>Mỗi người</th><th>Phòng</th><th>Ghi chú</th></tr></thead>
+    <tbody>
+     <tr><td><a href="https://www.airbnb.ca/rooms/1372565093305294155?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Căn gần hồ Waterloo</a><small>Waterloo, khoảng 20 phút tới Granby</small></td><td>$331</td><td>$55</td><td>3 phòng ngủ, 3 giường, 1 phòng tắm</td><td>Rẻ nhất. 4,47 sao (66). Không hoàn tiền sau 24 giờ.</td></tr>
+     <tr><td><a href="https://www.airbnb.ca/rooms/1534064424412515768?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà ở Dunham</a><small>Đường rượu vang, khoảng 35 phút tới Granby</small></td><td>$482</td><td>$80</td><td>4 phòng ngủ (king, đôi, queen, 3 giường đơn) + giường đôi và sofa bed ở phòng khách, 2 phòng tắm</td><td>Rộng nhất, ai cũng có giường riêng. Phòng 3 giường đơn chỉ ngăn bằng rèm. Đi bộ tới Brasserie Dunham. 4,5 sao (10). Không hoàn tiền sau 24 giờ.</td></tr>
+     <tr><td><a href="https://www.airbnb.ca/rooms/1284761170588960157?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo 104, Le Memphré</a><small>Trung tâm Magog</small></td><td>$484</td><td>$81</td><td>2 phòng ngủ (queen; đôi + đơn) + sofa bed, 1 phòng tắm</td><td>Sát hồ Memphrémagog, đi bộ tới quán ăn và cửa hàng. 4,95 sao (91). Không hoàn tiền sau 24 giờ.</td></tr>
+     <tr><td><a href="https://www.airbnb.ca/rooms/12046005?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet Le Nymphéa</a><small>Eastman, bên hồ Orford</small></td><td>$535</td><td>$89</td><td>3 phòng ngủ (queen, đôi, đôi), 2 phòng tắm</td><td>Nhà riêng bên hồ, tiệm bánh cách 2 phút đi bộ. Đánh giá nói nhà hơi cũ. 4,56 sao (95). Không hoàn tiền sau 24 giờ.</td></tr>
+     <tr><td><a href="https://www.airbnb.ca/rooms/50299172?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Nhà cổ sửa mới ở Stanstead</a><small>Sát biên giới Mỹ, khoảng 1 giờ 45 từ Montreal</small></td><td>$543</td><td>$91</td><td>3 phòng ngủ, 3 giường queen, 1 phòng tắm</td><td>4,92 sao (144). <b>Hủy miễn phí trước 21/12.</b> Xa: khoảng 25 phút tới Magog, 1 giờ tới Granby.</td></tr>
+     <tr><td><a href="https://www.airbnb.ca/rooms/23622733?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Condo #14</a> hoặc <a href="https://www.airbnb.ca/rooms/32211822?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">#15</a><small>Le Montagnard, 264 rue Maple, Sutton</small></td><td>$659</td><td>$110</td><td>2 phòng ngủ giường đôi + sofa bed đôi, 1 phòng tắm</td><td>Hot tub và hồ bơi nước nóng dùng chung. Cạnh đồi trượt Sutton. #14: 4,46 sao (13); #15 có lò sưởi, ít đánh giá. Không hoàn tiền sau 24 giờ.</td></tr>
+     <tr><td><a href="https://www.airbnb.ca/rooms/1567750446673665722?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Le Loup</a><small>Magog</small></td><td>$885</td><td>$148</td><td>3 phòng ngủ, 5 giường, 2,5 phòng tắm</td><td>Đắt nhất, quảng cáo có hồ bơi và hot tub (chưa xem hot tub có mở mùa đông không). 5,0 sao (6).</td></tr>
+    </tbody>
+   </table></div>
+   <p class="note" style="margin-top:8px">Hết chỗ đêm 26: chalet ở Orford (hot tub riêng). Quartier des Marinas ở Magog không còn căn cho 6 người.</p>
+  </div>
+  </details>
+ </div>
+</section>
+
 <section class="band dark" id="luuy">
  <div class="in">
   <h2>Lưu ý dịp lễ</h2>
@@ -381,7 +384,7 @@ li{margin:4px 0}
     <h3>Cần chốt</h3>
     <ul>
      <li><s>Đặt Cozyvibe</s>: đã đặt 19/12, Airbnb đã xác nhận; <s>nhắn Vincent xin trải sẵn hết giường cho 6 người</s>: đã nhắn 19/12</li>
-     <li>Mỗi người chuyển khoảng $57 tiền nhà cho người đã đặt; góp xăng cho Quân</li>
+     <li>Tiền để sau chuyến đi: ai trả gì thì giữ hóa đơn, về rồi cộng lại (gồm tiền nhà $339,48 đã trả và xăng góp cho Quân), chia đều 6</li>
      <li>Có đi spa không: Balnea chủ nhật 27 (đặt trước), hay Spa Nordic Station ở Magog tối 26 hoặc sáng 27 (không cần đặt)</li>
     </ul>
    </div>
@@ -412,7 +415,7 @@ li{margin:4px 0}
 <script>
 {
 const $=id=>document.getElementById(id),N=6;
-const H={coz:{n:'Cozyvibe, Orford',stay:340,gas:90},gra:{n:"Porte de l'Estrie, Granby",stay:592,gas:60}};
+const H={coz:{n:'Cozyvibe, Orford',stay:339.48,gas:90}};
 const FOOD=[
  ['Trưa 26: sandwich mang theo',[['Bánh mì sandwich, 675 g',5.89,6],['Jambon Forêt-Noire, 150 g',8.29,3],['Chips, 200 g',4.00,3,'',1],['Nước ngọt, 2 L',2.40,3,'',1],['Clémentines, túi 3 lb',7.99,5]]],
  ['Tối 26: lẩu Noël',[['Bò thái lát cho lẩu, 300 g',9.99,2],['Nước lẩu, 1,1 L',5.99,2],['Bok choy nhỏ, 227 g',4.99,2],['Nấm thái lát, 227 g',3.49,2],['Cải thảo, 1 cây',5.71,4],['Đậu hũ, 400 g',3.99,4],['Bún gạo, 400 g',2.99,4],['Sốt hoisin, 355 mL',5.79,8],['Tôm, 340 g',10.99,4,'them'],['Bánh bûche de Noël, 600 g',15.99,6,'them']]],
@@ -428,21 +431,16 @@ try{const v=JSON.parse(localStorage.getItem('noel26-v3')||'{}');if(H[v.h])st.h=v
 const save=()=>{try{localStorage.setItem('noel26-v3',JSON.stringify(st))}catch(e){}};
 const total=h=>{let t=(H[h].stay+H[h].gas+BASEF)/N;for(const k in ADD)if(st.on[k])t+=ADD[k];return t};
 function render(){
- const h=H[st.h],rows=[['Chỗ ở',h.stay/N],['Xăng góp cho Quân (ước tính)',h.gas/N],['Đi chợ',BASEF/N]];
+ const h=H.coz,rows=[['Chỗ ở (đã trả)',h.stay/N],['Xăng góp cho Quân (ước tính)',h.gas/N],['Đi chợ',BASEF/N]];
  for(const k in ADD)if(st.on[k])rows.push([NAME[k],ADD[k]]);
- const t=total(st.h),o=st.h=='coz'?'gra':'coz',d=total(o)-t;
- $('thead').textContent=`${h.n}: mỗi người`;
+ const t=total('coz');
+ $('thead').textContent=`${h.n}: mỗi người, ước tính`;
  $('tot').innerHTML=`${money(t)}<small> / người</small>`;
  $('rows').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><span class="tr"><i style="width:${(r[1]/t*100).toFixed(1)}%"></i></span><b>${money(r[1])}</b></div>`).join('');
- $('grp').textContent=`Cả nhóm: ${money(t*N)}. ${H[o].n}: ${money(total(o))} mỗi người (${d>0?'đắt hơn':'rẻ hơn'} ${money(Math.abs(d))}).`;
+ $('grp').textContent=`Cả nhóm khoảng ${money(t*N)}. Sau chuyến đi tính theo hóa đơn thật.`;
  for(const i of $('add').querySelectorAll('input'))i.checked=!!st.on[i.dataset.k];
  for(const s of $('add').querySelectorAll('.v'))s.textContent='+'+money(ADD[s.dataset.v]);
- for(const b of $('seg').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.h==st.h);
- for(const e of document.querySelectorAll('.h-coz'))e.hidden=st.h!='coz';
- for(const e of document.querySelectorAll('.h-gra'))e.hidden=st.h!='gra';
- const c=total('coz'),g=total('gra');
- $('h1').textContent=`Noël 26–27/12 · 6 người · Quân lái · khoảng ${money(c)} mỗi người`;
- $('lead1').textContent=`Một đêm ở condo Cozyvibe, Orford (Cantons-de-l'Est), có hot tub dùng chung. Ngày 26 ghé Zoo de Granby trên đường đi; ngày 27 đi bộ ở Mont-Orford, ăn trưa ở Magog. Quân lái xe nhà, không thuê xe. Dự phòng: nhà Porte de l'Estrie ở Granby, khoảng ${money(g)} mỗi người, không có hot tub mùa đông.`;
+ $('lead1').textContent=`Một đêm ở condo Cozyvibe, Orford (Cantons-de-l'Est), có hot tub dùng chung. Ngày 26 ghé Zoo de Granby trên đường đi; ngày 27 đi bộ ở Mont-Orford, ăn trưa ở Magog. Quân lái xe nhà, không thuê xe. Tiền tính sau chuyến đi, mỗi người khoảng ${money(t)}.`;
  renderFood()}
 function renderFood(){
  const on=f=>!f||st.on[f];let g=0;for(const[,it]of FOOD)for(const x of it)if(on(x[3]))g+=cost(x);
@@ -452,7 +450,6 @@ function renderFood(){
  const grp=([name,it])=>{let sub=0;const rows=it.map(x=>{const c=cost(x),q=Math.ceil(N/x[2]),ok=on(x[3]);if(ok)sub+=c;return `<div class="fi${ok?'':' off'}"><span>${x[0]}</span><span>×${q}</span><span>${cents(c)}</span></div>`}).join('');return `<div class="day"><h4>${name}</h4>${rows}<div class="fi tot"><span>Cộng</span><span></span><span>${cents(sub)}</span></div></div>`};
  $('flist').innerHTML=`<div>${FOOD.slice(0,2).map(grp).join('')}</div><div>${FOOD.slice(2).map(grp).join('')}</div>`}
 $('add').addEventListener('change',e=>{const i=e.target.closest('input');if(!i)return;st.on[i.dataset.k]=i.checked?1:0;save();render()});
-$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.h=b.dataset.h;save();render()});
 render();
 }
 </script>
