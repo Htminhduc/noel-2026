@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Noël 2026, bản ngắn</title>
-<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 25–26/12, 5 hoặc 7 người (nút chuyển; 7 người đi một minivan), một người lái: bảng 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa) × 3 mức chi với tiền mỗi người, lựa chọn gợi ý, lịch di chuyển giờ đi giờ về, lưu ý mùa đông, và danh sách hạn chót có ô đánh dấu lưu trên máy, giống một tấm thẻ quyết định kèm checklist.">
+<meta name="claude:search" content="Bản tóm tắt chuyến Noël 1 đêm 26–27/12/2026, 6 người, Quân lái xe nhà, không thuê xe: tiền mỗi người cho condo Cozyvibe ở Orford (chỗ chính, hot tub dùng chung) và nhà Porte de l'Estrie ở Granby (dự phòng), các khoản thêm, lịch giờ đi giờ về, hạn chót có ô đánh dấu lưu trên máy và lưu ý mùa đông.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -18,30 +18,31 @@ main{max-width:920px;margin:0 auto;padding:clamp(20px,4vw,44px) max(16px,4vw,env
 h1{font-size:clamp(28px,4.5vw,42px);line-height:1.1;font-weight:800;margin:0 0 6px}
 h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 .sub{color:var(--mute);margin:0 0 22px}
-.mx{display:grid;grid-template-columns:minmax(7em,.9fr) repeat(3,minmax(0,1fr));gap:6px}
-.hd{font-weight:800;font-size:14px;padding:0 4px 2px;align-self:end}
-.pl{font-weight:800;align-self:center;line-height:1.2}
-.pl small{display:block;font-weight:400;color:var(--mute);font-size:13px}
-.c{background:var(--tint);border-radius:10px;padding:8px 10px;border:3px solid transparent}
-.c b{display:block;font-size:clamp(20px,3vw,26px);line-height:1.1}
-.c span{display:block;font-size:12.5px;color:var(--mute);line-height:1.3;margin-top:2px}
-.c.pick{border-color:var(--ink);background:var(--bg)}
-.lau{color:var(--red)}.est{color:var(--blu)}.ott{color:var(--grn)}
-@media(max-width:540px){.mx{grid-template-columns:repeat(3,minmax(0,1fr))}.pl{grid-column:1/-1;margin-top:6px}.h0{display:none}}
+.hs{display:grid;gap:12px}
+@media(min-width:620px){.hs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.h{border:2px solid var(--line);border-radius:12px;padding:14px 16px}
+.h.main{border-color:var(--blu);border-width:3px}
+.h .tag{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 2px}
+.h.main .tag{color:var(--blu)}
+.h h2{margin:0}
+.h h2 a{color:var(--ink)}
+.h .p{font-size:clamp(30px,5vw,40px);font-weight:800;line-height:1.05;margin:6px 0 2px}
+.h.main .p{color:var(--blu)}
+.h .p small{font-size:15px;font-weight:600;color:var(--mute)}
+.h ul{margin:8px 0 0;padding-left:1.1em;font-size:14.5px}
+.h li{margin:0 0 3px}
+.bad{color:var(--red);font-weight:600}
 .note{font-size:13.5px;color:var(--mute);margin:10px 0 0}
 .rec{background:var(--pine);color:var(--snow);border-radius:12px;padding:16px 18px;margin-top:20px}
 .rec p{margin:0 0 6px}.rec p:last-child{margin:0}
 .rec a{color:var(--snow);text-underline-offset:3px}
 .two{display:grid;gap:28px 36px;margin-top:30px}
 @media(min-width:780px){.two{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
-.tt{display:grid;grid-template-columns:minmax(5.6em,auto) repeat(3,minmax(0,1fr));font-size:14.5px;line-height:1.35}
+.tt{display:grid;grid-template-columns:minmax(4.2em,auto) minmax(5.6em,auto) minmax(0,1fr);font-size:14.5px;line-height:1.35}
 .tt>div{padding:8px 6px;border-bottom:1px solid var(--line)}
-.tt .th{font-weight:800;font-size:13.5px;border-bottom:2px solid var(--ink)}
-.tt .rh{font-weight:600}
-.tt .rh small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
-.tt .all{grid-column:span 3}
-@media(max-width:480px){.tt{grid-template-columns:minmax(4.6em,auto) repeat(3,minmax(0,1fr));font-size:14px}.tt>div{padding:8px 4px}.tt .th{font-size:12px}}
+.tt .d{font-weight:800}
 .tt b{font-weight:800}
+@media(max-width:480px){.tt{font-size:14px}.tt>div{padding:8px 4px}}
 .chk{list-style:none;margin:0;padding:0}
 .chk li{border-bottom:1px solid var(--line)}
 .chk label{display:grid;grid-template-columns:22px 5.2em minmax(0,1fr);gap:4px 10px;align-items:start;padding:10px 2px;min-height:44px;cursor:pointer}
@@ -55,121 +56,76 @@ h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 .chk input:checked~.d small{visibility:hidden}
 input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .prog{font-size:13.5px;color:var(--mute);margin:0 0 4px}
-.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:24px;overflow:hidden;margin:0 0 16px}
-.seg button{font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:9px 18px;min-height:44px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.alts{margin-top:12px;border-left:4px solid var(--blu);padding:2px 0 2px 14px}.alts .ah{font-weight:700;margin:0 0 4px}.alts ul{margin:0;padding-left:1.1em}.alts li{margin:0 0 4px}.alts b.est{color:var(--blu)}
 .win{margin-top:30px;border-top:2px solid var(--ink);padding-top:16px}
 .win ul{margin:0;padding-left:1.2em}.win li{margin:0 0 6px}
-[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
- <h1>Noël 25–26/12 · <span class="nN">5</span> người · Linh lái</h1>
- <p class="sub">1 đêm, đi sáng thứ Sáu 25, về chiều thứ Bảy 26. Số là tổng mỗi người, gồm chỗ ở, xe, xăng, đi chợ, ăn ngoài và chơi.</p>
- <div class="seg" id="seg" role="group" aria-label="Số người"><button type="button" data-n="5" aria-pressed="true">5 người</button><button type="button" data-n="7" aria-pressed="false">7 người, vừa 1 minivan</button></div>
- <div class="mx n5" role="table" aria-label="Tiền mỗi người theo nơi và mức, 5 người">
-  <div class="h0" role="columnheader"></div><div class="hd" role="columnheader">Tiết kiệm</div><div class="hd" role="columnheader">Vừa</div><div class="hd" role="columnheader">Thoải mái</div>
-  <div class="pl lau" role="rowheader">Laurentides<small>Chertsey, 1 giờ 15</small></div>
-  <div class="c" role="cell"><b class="lau">$225</b><span>Chalet có hot tub + sauna</span></div>
-  <div class="c" role="cell"><b class="lau">$349</b><span>+ spa Strøm</span></div>
-  <div class="c" role="cell"><b class="lau">$476</b><span>Chalet lớn hơn + spa</span></div>
-  <div class="pl est" role="rowheader">Cantons-de-l'Est<small>khoảng 1 giờ</small></div>
-  <div class="c pick" role="cell"><b class="est">$222</b><span>Nhà có hot tub + sauna</span></div>
-  <div class="c" role="cell"><b class="est">$328</b><span>+ spa Balnea</span></div>
-  <div class="c" role="cell"><b class="est">$377</b><span>+ spa Balnea, minivan</span></div>
-  <div class="pl ott" role="rowheader">Ottawa<small>khoảng 2 giờ</small></div>
-  <div class="c" role="cell"><b class="ott">$199</b><span>Căn 3 phòng ngủ</span></div>
-  <div class="c" role="cell"><b class="ott">$417</b><span>Căn trung tâm + Nordik Spa</span></div>
-  <div class="c" role="cell"><b class="ott">$496</b><span>Cabin cạnh Nordik + spa</span></div>
+ <h1>Noël 26–27/12 · 6 người · Quân lái</h1>
+ <p class="sub">1 đêm, đi sáng thứ Bảy 26, về chiều chủ nhật 27. Không thuê xe: Quân chở 5 người, người thứ 6 tự đi; xăng chia đều cả 6. Số là tổng mỗi người, gồm chỗ ở, xăng, đi chợ và vé Zoo de Granby.</p>
+
+ <div class="hs">
+  <div class="h main">
+   <p class="tag">Chỗ chính</p>
+   <h2><a href="https://www.airbnb.ca/rooms/25182038?adults=5&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Cozyvibe, Orford</a></h2>
+   <p class="p">$136 <small>/ người</small></p>
+   <ul>
+    <li>Nhà $340 cả nhóm ($57 mỗi người), xăng $9, đi chợ $36, zoo $34</li>
+    <li><b>Hot tub dùng chung</b>, mở quanh năm theo giờ</li>
+    <li>2 người ngủ phòng ngủ, 4 người ở phòng khách (2 giường queen, 2 sofa bed); 1 phòng tắm cho 6</li>
+    <li>5 phút tới Mont-Orford, 1 giờ 15 từ Montreal, 4,81 sao (402)</li>
+   </ul>
+  </div>
+  <div class="h">
+   <p class="tag">Dự phòng</p>
+   <h2><a href="https://www.airbnb.ca/rooms/1650148960514640327?adults=5&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Porte de l'Estrie, Granby</a></h2>
+   <p class="p">$175 <small>/ người</small></p>
+   <ul>
+    <li>Nhà $592 cả nhóm ($99 mỗi người), xăng $6, đi chợ $36, zoo $34</li>
+    <li class="bad">Không có hot tub mùa đông (chỉ mở 15/4–15/11)</li>
+    <li>2 phòng ngủ, 3 giường (2 người một giường), 2 phòng tắm, lò sưởi củi, 2 TV lớn</li>
+    <li>10 phút tới Zoo de Granby, 1 giờ từ Montreal, 4,91 sao (22)</li>
+   </ul>
+  </div>
  </div>
- <div class="mx n7" role="table" aria-label="Tiền mỗi người theo nơi và mức, 7 người" hidden>
-  <div class="h0" role="columnheader"></div><div class="hd" role="columnheader">Tiết kiệm</div><div class="hd" role="columnheader">Vừa</div><div class="hd" role="columnheader">Thoải mái</div>
-  <div class="pl lau" role="rowheader">Laurentides<small>Chertsey, 1 giờ 15</small></div>
-  <div class="c" role="cell"><b class="lau">$256</b><span>Chalet có hot tub</span></div>
-  <div class="c" role="cell"><b class="lau">$372</b><span>+ spa Strøm</span></div>
-  <div class="c" role="cell"><b class="lau">$437</b><span>+ spa, xe Enterprise</span></div>
-  <div class="pl est" role="rowheader">Cantons-de-l'Est<small>khoảng 1 giờ 15</small></div>
-  <div class="c pick" role="cell"><b class="est">$215</b><span>Nhà 4 phòng ngủ ở Dunham</span></div>
-  <div class="c" role="cell"><b class="est">$314</b><span>+ spa Balnea</span></div>
-  <div class="c" role="cell"><b class="est">$473</b><span>Condo Bromont, hot tub chung + spa</span></div>
-  <div class="pl ott" role="rowheader">Ottawa<small>khoảng 2 giờ</small></div>
-  <div class="c" role="cell"><b class="ott">$194</b><span>Căn tầng hầm ở Gatineau</span></div>
-  <div class="c" role="cell"><b class="ott">$388</b><span>Nhà ở Hull + Nordik Spa</span></div>
-  <div class="c" role="cell"><b class="ott">$453</b><span>Cabin cạnh Nordik + spa</span></div>
- </div>
- <div class="alts n5">
-  <p class="ah">Cantons, 5 người: chỗ chính và các chỗ khác cho đêm 25</p>
-  <ul>
-   <li><b class="est">$222</b> <a href="https://www.airbnb.ca/rooms/1650148960514640327">Porte de l'Estrie</a>, Granby (đang chọn): $500 cả nhóm, hot tub riêng + sauna.</li>
-   <li><b class="est">$215</b> <a href="https://www.vrbo.com/en-ca/pdp/lo/99049492">Quartier des Marinas, căn 301</a>, 482 rue Principale Ouest, Magog: $465, hot tub chung, không sauna.</li>
-   <li><b class="est">$250</b> <a href="https://www.airbnb.ca/rooms/23622733">Condo #14</a> hoặc <a href="https://www.airbnb.ca/rooms/32211822">#15</a>, Le Montagnard, 264 rue Maple, Sutton: $641, hot tub chung, không sauna.</li>
-   <li><a href="https://www.airbnb.ca/rooms/48848990">Chalet ở Orford</a>: $339, hot tub riêng, nhưng đêm 25 đã hết chỗ.</li>
-  </ul>
-  <p class="note" style="margin-top:4px">Số đậm là mỗi người, tính như mức tiết kiệm. Airbnb chỉ gửi địa chỉ chính xác sau khi đặt.</p>
- </div>
- <p class="note">Giá Airbnb, Kayak, Metro xem ngày 13/12/2026 (Laurentides và Cantons 5 người xem lại 14/12), chưa đặt gì. Xăng, ăn ngoài, chơi (spa) và bảo hiểm Turo là ước tính.<span class="n7" hidden> 7 người đi một minivan 7 chỗ (Turo, hoặc Enterprise ở mức thoải mái).</span></p>
+ <p class="note">Thêm nếu muốn, mỗi người: Balnea spa chủ nhật 27 (10:00–13:00) khoảng $75 · trưa ở quán khoảng $25 · phí vào công viên Sépaq khoảng $10 · tôm, bánh bûche, siro khoảng $8 · bia, vang khoảng $13. Giá Airbnb xem ngày 18/12/2026, đã gồm thuế; xăng là ước tính. Chưa đặt gì.</p>
 
  <div class="rec">
-  <p class="n5"><b>Gợi ý: Cantons-de-l'Est, tiết kiệm, $222.</b> Nhà ở Granby có hot tub và sauna, 2 phòng tắm, 4,91 sao, hủy miễn phí trước 20/12, 1 giờ lái. Nếu bạn Kingston muốn gặp giữa đường: Ottawa, $199. Muốn hủy được muộn khi thời tiết xấu: Laurentides, $225, chalet có hot tub và sauna, hủy miễn phí tới 24/12.</p>
-  <p class="n7" hidden><b>Gợi ý cho 7 người: Cantons-de-l'Est, tiết kiệm, $215.</b> Nhà ở Dunham có 4 phòng ngủ, 8 giường, 2 phòng tắm, 4,5 sao (10 đánh giá), hoàn một phần nếu hủy trước 18/12, không có hot tub. Rẻ nhất là Ottawa, $194, nhưng chỉ 1 phòng tắm và không hoàn tiền sau 24 giờ.</p>
-  <p>Ngày 26 có thể đi <a href="https://www.zoodegranby.com/en/animal-park/winter">Zoo de Granby</a> thay cho spa: mở 11:00–16:00, vé $34,99 mỗi người (gói 5 người $140), chưa gồm thuế.</p>
+  <p><b>Đang chờ chủ nhà Vincent trả lời.</b> Tối 18/12 đã nhắn hỏi hot tub có mở tối 26 không và mấy giờ (vài đánh giá gặp hot tub hỏng, khu nhà đang sửa). Hot tub mở thì đặt Cozyvibe; không thì đặt nhà ở Granby. Cả hai nhận 6 khách, giá không đổi, hủy miễn phí trước 21/12. Tin nhắn ghi 5 người; khi đặt chọn 6 khách.</p>
+  <p>Zoo de Granby mở ngày 26, 11:00–16:00: 6 người mua gói 5 người $140 và 1 vé lẻ $34,99, chưa gồm thuế, không hoàn tiền khi mưa hay tuyết. Zoo đang có tranh chấp lao động nên một số phần có thể bị ảnh hưởng.</p>
   <p><a id="chitiet" href="chi-tiet.html">Xem bản chi tiết</a></p>
  </div>
 
- <section class="win" aria-labelledby="h-gan">
-  <h2 id="h-gan">Gần nhà ở Granby</h2>
-  <p class="note" style="margin:0 0 8px">Tính từ nhà Porte de l'Estrie<span class="n7" hidden>; từ nhà ở Dunham thêm khoảng 30 phút</span>. Ngày 25 hầu hết cửa hàng đóng; ngày 26 được mở 6:00–21:00, tùy chỗ.</p>
-  <ul>
-   <li><b>Chơi:</b> <a href="https://www.zoodegranby.com/en/animal-park/winter">Zoo de Granby</a> (10 phút, chỉ mở ngày 26, 11:00–16:00) · rạp <a href="https://www.cinemaclock.com/cinemas/cinema-elysee">Cinéma Élysée</a> (10 phút) · đi bộ quanh hồ Boivin (10 phút, miễn phí) · Yamaska (20 phút) · <a href="https://www.balnea.ca/en/opening-hours/">Balnea spa</a> ở Bromont (25 phút, chỉ mở ngày 26) · bowling, laser tag, phòng thoát hiểm trong Granby.</li>
-   <li><b>Ngắm cảnh, đi dạo (mở cả ngày 25):</b> <a href="https://parcs.canada.ca/lhn-nhs/qc/fortchambly/visit/heures-hours">Fort Chambly</a>, pháo đài cổ bên sông Richelieu, ngay trên đường đi (miễn phí) · rừng, cầu gỗ và tháp quan sát ở hồ Boivin (10 phút) · rừng ở Yamaska (20 phút, 9:00–16:00) · vòng 3,5 km tới chòi ngắm ở Mont-Orford (45 phút) · làng cổ Knowlton bên hồ Brome (30 phút) · tu viện Saint-Benoît-du-Lac bên hồ Memphrémagog (55 phút). Bảo tàng để ngày 26.</li>
-   <li><b>Mua sắm:</b> <a href="https://www.galeriesdegranby.com/">Galeries de Granby</a> (10 phút; giờ ngày 26 chưa công bố) · rue Principale, trung tâm Granby · Vieux-Bromont và Musée du chocolat (20–25 phút).</li>
-  </ul>
- </section>
-
  <div class="two">
   <section aria-labelledby="h-lich">
-   <h2 id="h-lich">Lịch di chuyển</h2>
-   <div class="tt" role="table" aria-label="Giờ đi, giờ về theo từng nơi">
-    <div class="th" role="columnheader"></div><div class="th lau" role="columnheader">Laurentides</div><div class="th est" role="columnheader">Cantons</div><div class="th ott" role="columnheader">Ottawa</div>
-    <div class="rh" role="rowheader">Thứ Năm 24</div>
-    <div class="all" role="cell"><span class="n5">Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel).</span><span class="n7" hidden>Linh nhận minivan 7 chỗ (Turo, hoặc Enterprise ở boul. Métropolitain Est).</span> Đi chợ trước <b>17:00</b>.</div>
-    <div class="rh" role="rowheader">Thứ Sáu 25<small>rời Montreal</small></div>
-    <div role="cell"><b>9:30</b> → 10:30</div>
-    <div role="cell"><b>9:30</b> → <span class="n5">10:30</span><span class="n7" hidden>10:45</span></div>
-    <div role="cell"><b>9:00</b> → 11:00</div>
-    <div class="rh" role="rowheader">Nhận nhà</div>
-    <div class="all" role="cell">Khoảng <b>16:00</b> (giờ chính xác ghi trên trang Airbnb khi đặt)</div>
-    <div class="rh" role="rowheader">Thứ Bảy 26<small>trả nhà</small></div>
-    <div class="all" role="cell"><b>11:00</b>, rồi ăn trưa, chơi gần đó</div>
-    <div class="rh" role="rowheader">Lên đường về<small>tới Montreal</small></div>
-    <div role="cell"><b>14:30</b> → 15:45</div>
-    <div role="cell"><b>14:30</b> → <span class="n5">15:30</span><span class="n7" hidden>15:45</span></div>
-    <div role="cell"><b>13:00</b> → 15:00</div>
-    <div class="rh" role="rowheader">Trả xe</div>
-    <div class="all" role="cell">Trước <b>17:00</b> <span class="n5">ở Avis Metcalfe (thứ Bảy đóng lúc 17:00)</span><span class="n7" hidden>ở chỗ đã thuê (hỏi giờ ngày 26)</span></div>
+   <h2 id="h-lich">Lịch di chuyển (Cozyvibe)</h2>
+   <div class="tt" role="table" aria-label="Lịch đi về">
+    <div class="d" role="rowheader">T5 24</div><div role="cell"><b>trước 17:00</b></div><div role="cell">Đi chợ và SAQ cho cả chuyến</div>
+    <div class="d" role="rowheader">T6 25</div><div role="cell">cả ngày</div><div role="cell">Bạn Kingston tới Montreal, ngủ lại. Quân đổ đầy xăng</div>
+    <div class="d" role="rowheader">T7 26</div><div role="cell"><b>9:30</b></div><div role="cell">Quân đón 5 người, rời Montreal theo A10 (khoảng 1 giờ). Người thứ 6 tự tới, gặp ở zoo</div>
+    <div role="cell"></div><div role="cell"><b>11:00–15:00</b></div><div role="cell">Zoo de Granby, trưa ăn sandwich mang theo</div>
+    <div role="cell"></div><div role="cell"><b>16:00</b></div><div role="cell">Nhận nhà ở Orford (40 phút từ zoo). Tối lẩu, hot tub, 19:00 xem Canadiens gặp Leafs</div>
+    <div class="d" role="rowheader">CN 27</div><div role="cell"><b>11:00</b></div><div role="cell">Trả nhà; đi bộ Mont-Orford, trưa ở Magog</div>
+    <div role="cell"></div><div role="cell"><b>14:30</b></div><div role="cell">Lên đường về, tới Montreal khoảng 15:45</div>
    </div>
-   <p class="note">Trời tối khoảng 16:15. Có tuyết thì đường chậm thêm 30–60 phút, nên giờ về đã để dư trước giờ trả xe. Bạn Kingston: tới Montreal trước sáng 25, hoặc nếu đi Ottawa thì tự tới thẳng Ottawa (khoảng 2 giờ lái).</p>
+   <p class="note">Đi spa thì trả nhà lúc 9:15, Balnea ở Bromont 10:00–13:00 (trên đường về), 14:30 về. Ở Granby thì nhà cách zoo 10 phút, về Montreal khoảng 1 giờ. Trời tối khoảng 16:15; có tuyết thì đường chậm thêm 30–60 phút.</p>
   </section>
 
   <section aria-labelledby="h-han">
    <h2 id="h-han">Hạn chót</h2>
    <p class="prog" id="prog"></p>
    <ul class="chk" id="todo">
-    <li><label><input type="checkbox" data-k="chot"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Chốt nơi và mức</span></label></li>
-    <li><label><input type="checkbox" data-k="nha"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Đặt chỗ ở<small>Đêm 25 còn rất ít chỗ cho ở 1 đêm</small></span></label></li>
-    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t"><span class="n5">Linh đặt xe Avis trung tâm</span><span class="n7" hidden>Linh đặt minivan 7 chỗ</span><small>Nhận 24/12, trả trước 17:00 ngày 26</small></span></label></li>
-    <li><label><input type="checkbox" data-k="king"><span class="d" data-date="2026-12-16">T4 16/12<small></small></span><span class="t">Bạn Kingston chốt cách tới</span></label></li>
-    <li><label><input type="checkbox" data-k="h18"><span class="d" data-date="2026-12-18">T6 18/12<small></small></span><span class="t">Hạn hủy còn hoàn một phần<small class="n5">3 chỗ ở Ottawa. Chalet AuCalm không hoàn tiền sau 24 giờ</small><small class="n7" hidden>Nhà ở Dunham, cabin cạnh Nordik. AuCalm, condo Bromont, căn ở Gatineau không hoàn tiền sau 24 giờ</small></span></label></li>
-    <li class="n5"><label><input type="checkbox" data-k="h20"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Hạn hủy miễn phí<small>Porte de l'Estrie (Cantons)</small></span></label></li>
-    <li><label><input type="checkbox" data-k="avis"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t"><span class="n5">Linh gọi Avis hỏi giờ ngày 24 và 26</span><span class="n7" hidden>Linh hỏi chỗ thuê xe giờ nhận ngày 24, trả ngày 26</span><small class="n5">(514) 866-2847</small></span></label></li>
-    <li><label><input type="checkbox" data-k="troi"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Xem dự báo thời tiết<small>Có cảnh báo bão tuyết hay mưa băng thì bàn lại</small></span></label></li>
-    <li><label><input type="checkbox" data-k="h24"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Hạn hủy miễn phí<small class="n5">Le Chantelois (Laurentides)</small><small class="n7" hidden>Nhà ở Hull (Ottawa, mức vừa)</small></span></label></li>
-    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nhận xe, đi chợ và SAQ trước 17:00<small>Ngày 25 gần như mọi cửa hàng đều đóng. Đêm 24 đậu xe tránh biển dọn tuyết</small></span></label></li>
-    <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-25">T6 25/12<small></small></span><span class="t">Xem Québec 511 trước khi đi<small>Thêm Ontario 511 nếu đi Ottawa</small></span></label></li>
-    <li><label><input type="checkbox" data-k="tra"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Trả xe trước 17:00</span></label></li>
+    <li><label><input type="checkbox" data-k="vin"><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Đọc trả lời của Vincent<small>Hot tub tối 26, việc sửa chữa, sofa bed</small></span></label></li>
+    <li><label><input type="checkbox" data-k="dat"><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Chốt nhà và đặt<small>Cozyvibe, hoặc Granby nếu hot tub không mở. Chọn 6 khách. Chốt cách chia tiền, góp xăng cho Quân</small></span></label></li>
+    <li><label><input type="checkbox" data-k="king"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Bạn Kingston chốt cách tới Montreal<small>Tới trước sáng 26</small></span></label></li>
+    <li><label><input type="checkbox" data-k="huy"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Ngày cuối hủy miễn phí<small>Cả hai nhà: hủy trước 21/12</small></span></label></li>
+    <li><label><input type="checkbox" data-k="zoo"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Mua vé zoo ngày 26<small>Gói 5 người và 1 vé lẻ. Xem tin tranh chấp lao động trên trang zoo</small></span></label></li>
+    <li><label><input type="checkbox" data-k="spa"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Nếu đi spa: đặt Balnea<small>Chủ nhật 27, 10:00–13:00</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Đi chợ và SAQ trước 17:00<small>Ngày 25 đóng; ngày 26 nhiều chỗ chỉ mở từ 13:00</small></span></label></li>
+    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Quân kiểm tra xe<small>Lốp mùa đông, chổi tuyết, nước rửa kính mùa đông</small></span></label></li>
+    <li><label><input type="checkbox" data-k="troi"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Xem dự báo thời tiết<small>Có cảnh báo bão tuyết hay mưa băng thì bàn lại</small></span></label></li>
+    <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Xem Québec 511 trước khi đi</span></label></li>
    </ul>
    <p class="note">Dấu tích chỉ lưu trên trình duyệt của người đang xem.</p>
   </section>
@@ -178,31 +134,22 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
  <section class="win" aria-labelledby="h-win">
   <h2 id="h-win">Mùa đông</h2>
   <ul>
-   <li>Năm nay ấm (El Niño): Noël có thể không có tuyết, có khi mưa hoặc mưa băng. Bảng không tính trượt tuyết: mức vừa dùng spa thay vào. Trượt phao cũng tùy thời tiết.</li>
-   <li><b>Dự báo ngày 15/12</b> (còn 10 ngày, chưa chắc): 24/12 ấm và mưa; 25/12 khoảng 6°C, có thể mưa, gió; 26/12 khoảng −1°C, khô hơn. Nhiều khả năng không có tuyết; sáng 26 đường có thể đóng băng.</li>
-   <li>Trời tối khoảng 16:15. Có tuyết thì đường chậm thêm 30–60 phút, nên giờ về đã dời sớm.</li>
-   <li>Đêm 24 ở Montreal: đậu xe tránh biển cấm đậu khi dọn tuyết, kẻo bị kéo xe.</li>
-   <li>Không đi lên mặt băng hồ, sông. Mang giày đi tuyết, áo nhiều lớp, áo mưa, đinh bám giày, đồ bơi cho hot tub.</li>
+   <li><b>Dự báo ngày 18/12</b> (còn hơn 1 tuần, chưa chắc): 25/12 ấm, có mưa; 26/12 khoảng −2 tới 0°C, có thể có tuyết (Orford khoảng 5–8 cm); 27/12 khoảng −9 tới −1°C, khô. Sáng 26 đường có thể trơn.</li>
+   <li>Lốp mùa đông bắt buộc ở Québec từ 1/12. Đổ xăng khi còn nửa bình.</li>
+   <li>Không đi lên mặt băng hồ, sông. Mang giày đi tuyết, áo nhiều lớp, găng, mũ, đinh bám giày, đồ bơi và dép cho hot tub.</li>
   </ul>
  </section>
 </main>
 <script>
 {
-const K='noel26-han',box=document.getElementById('todo');
+const K='noel26-han3',box=document.getElementById('todo');
 let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 const today=new Date();today.setHours(0,0,0,0);
 for(const d of box.querySelectorAll('.d')){const n=Math.round((new Date(d.dataset.date+'T00:00')-today)/864e5),s=d.querySelector('small');
  s.textContent=n>1?`còn ${n} ngày`:n==1?'ngày mai':n==0?'hôm nay':'đã qua';if(n<=1)s.classList.add('soon')}
-const prog=()=>{const all=[...box.querySelectorAll('li')].filter(l=>!l.hidden).map(l=>l.querySelector('input')),done=all.filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
+const prog=()=>{const all=[...box.querySelectorAll('input')],done=all.filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
 for(const i of box.querySelectorAll('input')){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()})}
-const link=document.getElementById('chitiet'),base=link.getAttribute('href');
-let n=5;try{if(localStorage.getItem('noel26-n')=='7')n=7}catch(e){}
-const show=()=>{for(const e of document.querySelectorAll('.n5'))e.hidden=n!=5;for(const e of document.querySelectorAll('.n7'))e.hidden=n!=7;
- for(const e of document.querySelectorAll('.nN'))e.textContent=n;
- for(const b of document.querySelectorAll('#seg button'))b.setAttribute('aria-pressed',b.dataset.n==n);
- link.href=base+(n==7?'?n=7':'');prog()};
-document.getElementById('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;n=+b.dataset.n;try{localStorage.setItem('noel26-n',n)}catch(e){}show()});
-show();
+prog();
 }
 </script>
 </body>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Kế hoạch Noël 2026</title>
-<meta name="claude:search" content="Kế hoạch chi tiết chuyến đi Noël 1 đêm 25–26/12 cho 5 hoặc 7 người (nút chuyển số người; 7 người đi một minivan), một người lái xe thuê. So sánh 3 nơi (Laurentides, Cantons-de-l'Est, Ottawa–Gatineau) ở 3 mức chi trong bảng 3×3, bấm vào ô để xem chỗ ở, xe, xăng, đi chợ, ăn ngoài, chơi. Có lịch từng ngày, danh sách đi chợ có giá, chỗ ăn, giá thuê xe ngày lễ, hạn hủy và lưu ý mùa đông (thời tiết, đường, an toàn), giống một bảng so sánh ngân sách du lịch.">
+<meta name="claude:search" content="Kế hoạch chi tiết chuyến Noël 1 đêm thứ Bảy 26 tới chủ nhật 27/12/2026 cho 6 người ở Cantons-de-l'Est, Quân lái xe nhà, không thuê xe: ở condo Cozyvibe (Orford, hot tub dùng chung), dự phòng nhà Porte de l'Estrie (Granby). Tiền mỗi người với các khoản thêm bấm chọn được, so sánh hai nhà, lịch từng ngày (Zoo de Granby, Mont-Orford, Magog), chỗ chơi, danh sách đi chợ có giá, thời tiết và lưu ý mùa đông.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -15,78 +15,70 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
 .tint{background:var(--tint)}
 .dark{background:var(--pine);color:var(--snow)}
 .dark a{color:var(--snow)}
-.hero{display:grid;gap:24px 44px;align-items:center}
-@media(min-width:860px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
-h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 16px}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:800;margin:0 0 18px;max-width:32ch}
-h3{font-size:20px;line-height:1.2;margin:0 0 4px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:800;margin:0 0 14px;max-width:24ch}
+h2{font-size:clamp(23px,3vw,31px);line-height:1.15;font-weight:800;margin:0 0 16px;max-width:34ch}
+h3{font-size:20px;line-height:1.2;margin:0 0 6px}
 h4{font-size:16px;margin:0 0 6px}
 p{margin:0 0 12px}
-.lead{max-width:60ch;color:#d4e9df}
-.todo{background:var(--snow);color:#0c2a20;padding:14px 18px;border-radius:12px;margin-top:20px;max-width:60ch}
+.lead{max-width:62ch;color:#d4e9df}
+.todo{background:var(--snow);color:#0c2a20;padding:14px 18px;border-radius:12px;margin-top:18px;max-width:64ch}
 .todo b{color:#b3261b}
-#map{width:100%;display:block}
-.scroll{display:flex;gap:22px;overflow-x:auto;margin-top:26px;padding-bottom:4px;white-space:nowrap}
+.scroll{display:flex;gap:22px;overflow-x:auto;margin-top:24px;padding-bottom:4px;white-space:nowrap}
 .scroll a{flex:none;font-weight:600;color:var(--snow);text-underline-offset:4px}
 .note{color:var(--mute);font-size:14px;max-width:80ch}
+.dark .note{color:#bcd8cb}
 .lbl{font-weight:600;color:var(--mute);margin:0 0 6px;font-size:14px}
-.mx{display:grid;grid-template-columns:minmax(6.5em,.8fr) repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
-.mx .hd{font-weight:800;font-size:15px;align-self:end;padding:0 4px 4px}
-.mx .pl{font-weight:800;align-self:center;font-size:16px;line-height:1.2}
-.mx .pl small{display:block;font-weight:400;color:var(--mute);font-size:13px}
-.cell{font:inherit;color:var(--ink);text-align:start;background:var(--tint);border:3px solid transparent;border-radius:12px;padding:10px 12px;min-height:44px;cursor:pointer}
-.cell b{display:block;font-size:clamp(22px,3vw,30px);line-height:1.05}
-.cell span{display:block;font-size:13px;color:var(--mute);line-height:1.3;margin-top:4px}
-.cell[aria-pressed=true]{border-color:var(--ink);background:var(--bg)}
-.cell.lau b,.pl.lau{color:var(--red)}.cell.est b,.pl.est{color:var(--blu)}.cell.ott b,.pl.ott{color:var(--grn)}
-button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:24px;overflow:hidden;margin:0 0 14px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:24px;overflow:hidden;margin:0 0 16px}
 .seg button{font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:9px 18px;min-height:44px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 [hidden]{display:none!important}
-@media(max-width:560px){.mx{grid-template-columns:repeat(3,minmax(0,1fr))}.mx .pl{grid-column:1/-1;margin-top:8px}.mx .hd0{display:none}.cell{padding:8px}}
-.det{display:grid;gap:16px 40px;margin-top:22px;background:var(--tint);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
-@media(min-width:800px){.det{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
-.big{font-size:clamp(38px,5vw,52px);font-weight:800;line-height:1;margin:8px 0 18px}
+.det{display:grid;gap:20px 44px;background:var(--tint);border-radius:14px;padding:clamp(16px,2.5vw,28px)}
+@media(min-width:820px){.det{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.big{font-size:clamp(40px,6vw,56px);font-weight:800;line-height:1;margin:6px 0 18px;color:var(--blu)}
 .big small{font-size:16px;font-weight:600;color:var(--mute)}
-.row{display:grid;grid-template-columns:5em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:15px;margin:5px 0}
+.row{display:grid;grid-template-columns:minmax(6.5em,9em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:15px;margin:6px 0}
 .tr{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
-.tr i{display:block;height:100%;background:var(--pc)}
+.tr i{display:block;height:100%;background:var(--blu)}
 .row b{text-align:end}
-.stay a{font-weight:800;font-size:19px;color:var(--ink)}
-.stay p{margin:4px 0;font-size:15px}
 .alt{color:var(--mute)}
-.two{display:grid;gap:12px 40px}
-@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.three{display:grid;gap:12px 36px}
+.add{list-style:none;margin:0;padding:0}
+.add li{border-bottom:1px solid var(--line)}
+.add label{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:4px 10px;align-items:start;padding:10px 2px;min-height:44px;cursor:pointer}
+.add input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--blu);cursor:pointer}
+.add small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+.add .v{font-weight:800;white-space:nowrap}
+.two{display:grid;gap:18px 44px}
+@media(min-width:780px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.three{display:grid;gap:18px 36px}
 @media(min-width:900px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
-h3.lau{color:var(--red)}h3.est{color:var(--blu)}h3.ott{color:var(--grn)}
-.day{margin:14px 0 18px}
-.alts{margin-top:24px;max-width:80ch;border-left:4px solid var(--blu);padding:2px 0 2px 16px}
-.d24{background:var(--bg);border-radius:12px;padding:14px 18px;margin-bottom:20px;max-width:80ch}
+.card{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:clamp(16px,2.2vw,24px)}
+.card.main{border-color:var(--blu)}
+.card .tag{display:inline-block;font-size:13px;font-weight:800;border-radius:12px;padding:2px 10px;margin-bottom:8px;background:var(--blu);color:var(--bg)}
+.card .tag.fb{background:var(--mute)}
+.card h3 a{color:var(--ink)}
+.price{font-size:26px;font-weight:800;margin:4px 0 8px}
+.price small{font-size:15px;font-weight:600;color:var(--mute)}
+.warn{color:var(--red);font-weight:600}
 ul{margin:0;padding-left:1.15em}
 li{margin:4px 0}
+.day{margin:0 0 6px}
 .fsum{display:grid;gap:10px 40px;align-items:center;border-radius:14px;padding:clamp(16px,2.5vw,26px);margin-bottom:18px;background:var(--tint)}
 @media(min-width:760px){.fsum{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
-.big2{font-size:clamp(38px,5vw,52px);font-weight:800;line-height:1;margin:0;color:var(--red)}
+.big2{font-size:clamp(36px,5vw,50px);font-weight:800;line-height:1;margin:0;color:var(--red)}
 .big2 small{font-size:16px;font-weight:600;color:var(--mute)}
-.fi{display:grid;grid-template-columns:minmax(0,1fr) 2.4em 4.4em;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}
+.fi{display:grid;grid-template-columns:minmax(0,1fr) 2.4em 4.6em;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}
 .fi span:nth-child(n+2){text-align:end}
 .fi.off{color:var(--mute);text-decoration:line-through}
 .fi.tot{font-weight:800;border:0}
-.grp{display:grid;grid-template-columns:minmax(8em,17em) minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.grp .lab{font-weight:600;font-size:15px}
-.b{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
-.b i{display:block;height:18px;border-radius:4px;flex:none;background:var(--ink)}
-.cols{display:grid;gap:8px 40px}
-@media(min-width:760px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}}
+.cols{display:grid;gap:10px 40px}
+@media(min-width:760px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .dark h3{color:var(--snow)}
-.dark .note{color:#bcd8cb}
 @media(prefers-reduced-motion:no-preference){.tr i{transition:width .25s}}
 </style>
 </head>
@@ -94,144 +86,145 @@ li{margin:4px 0}
 
 <header class="band dark">
  <div class="in">
-  <div class="hero">
-   <div>
-    <h1 id="h1">Noël 25–26/12, 5 người, Linh lái</h1>
-    <p class="lead" id="lead1"></p>
-    <p class="lead n5">Ottawa rẻ nhất ở mức tiết kiệm và tiện cho bạn từ Kingston. Cantons-de-l'Est và Laurentides đều có hot tub và sauna ngay ở mức tiết kiệm; Laurentides nhiều trò nhất.</p>
-    <p class="lead n7" hidden>7 người vừa đủ một minivan 7 chỗ, nên tiền xe mỗi người rẻ hơn. Ottawa vẫn rẻ nhất. Ở Laurentides, đêm 25 chỉ còn Chalet AuCalm (có hot tub) đủ chỗ cho 7 người.</p>
-    <div class="todo"><b>Chốt trước thứ Tư 16/12:</b> đi nơi nào, mức nào. Đêm 25 còn rất ít chỗ cho ở 1 đêm. Ngày 25 các hãng xe trong phố đóng cửa, nên Linh nhận xe từ thứ Năm 24.</div>
-   </div>
-   <svg id="map" role="img" aria-label="Sơ đồ: Montreal, Kingston, Ottawa–Gatineau, Laurentides và Cantons-de-l'Est, với thời gian lái xe"></svg>
-  </div>
+  <h1 id="h1">Noël 26–27/12 · 6 người · Quân lái</h1>
+  <p class="lead" id="lead1"></p>
+  <div class="todo"><b>Đang chờ chủ nhà trả lời.</b> Tối 18/12 đã nhắn Vincent (chủ Cozyvibe) hỏi giờ hot tub tối 26. Hot tub mở thì đặt Cozyvibe; không mở thì đặt nhà ở Granby. Cả hai nhà <b>hủy miễn phí trước 21/12</b>. Chưa đặt gì.</div>
   <nav class="scroll" aria-label="Mục">
-   <a href="#chon">Bảng 3 × 3</a><a href="#lich">Lịch</a><a href="#tienan">Tiền ăn</a><a href="#an">Ăn ở đâu</a><a href="#xe">Xe</a><a href="#muadong">Mùa đông</a><a href="#luuy">Lưu ý lễ</a>
+   <a href="#tien">Tiền mỗi người</a><a href="#nha">Hai nhà</a><a href="#lich">Lịch</a><a href="#choi">Chơi gần đó</a><a href="#tienan">Đi chợ</a><a href="#muadong">Mùa đông</a><a href="#luuy">Lưu ý lễ</a>
   </nav>
  </div>
 </header>
 
-<section class="band" id="chon">
+<section class="band" id="tien">
  <div class="in">
-  <h2>Mỗi người trả bao nhiêu: 3 nơi × 3 mức</h2>
-  <div class="seg" id="seg" role="group" aria-label="Số người"><button type="button" data-n="5" aria-pressed="true">5 người</button><button type="button" data-n="7" aria-pressed="false">7 người, vừa 1 minivan</button></div>
-  <p class="note">Bấm vào một ô để xem chi tiết. Số là tổng cả chuyến cho mỗi người, chia đều cho <span class="nN">5</span>.</p>
-  <div class="mx" id="mx"></div>
-  <div class="det" id="det"></div>
-  <div class="alts n5" id="thaythe">
-   <h3 class="est">Cantons, 5 người: chỗ chính và các chỗ khác cho đêm 25</h3>
-   <p class="note" style="margin:0 0 6px">Xem trên Airbnb và Vrbo ngày 14/12. Porte de l'Estrie là chỗ duy nhất trong tầm giá vừa có hot tub riêng vừa có sauna. Giá mỗi người tính như mức tiết kiệm (chỗ ở, xe, xăng, đi chợ, chơi). Airbnb chỉ gửi địa chỉ chính xác sau khi đặt.</p>
-   <ul>
-    <li><a href="https://www.airbnb.ca/rooms/1650148960514640327"><b>Porte de l'Estrie</b></a> (đang chọn, Airbnb): Granby, gần đường xe đạp Estriade, khoảng 10 phút tới Zoo de Granby. <b>$500</b> cả nhóm, khoảng <b>$222</b> mỗi người. Hot tub riêng và sauna, 2 phòng ngủ, 2 phòng tắm, 4,91 sao (22 đánh giá), hủy miễn phí trước 20/12.</li>
-    <li><a href="https://www.vrbo.com/en-ca/pdp/lo/99049492"><b>Quartier des Marinas, căn 301</b></a> (Vrbo): 482 rue Principale Ouest, Magog. <b>$465</b> cả nhóm đã gồm thuế và phí, khoảng <b>$215</b> mỗi người (xa hơn khoảng 20–30 phút nên tốn thêm chút xăng). 2 hot tub dùng chung trên sân thượng, không có sauna, ngủ 5 người (1 giường queen, 1 giường king), 9,6/10 (518 đánh giá), hủy miễn phí trước 20/12. Căn hộ trong khách sạn, không phải nhà riêng; khoảng 1 giờ 20–30 lái, cách Zoo de Granby khoảng 45 phút.</li>
-    <li><a href="https://www.airbnb.ca/rooms/23622733"><b>Condo #14</b></a> (Airbnb): Le Montagnard, 264 rue Maple, Sutton. <b>$641</b> cả nhóm, khoảng <b>$250</b> mỗi người. Hot tub dùng chung mở quanh năm, không có sauna, 2 phòng ngủ, 2 giường, 1 phòng tắm, 4,46 sao (13 đánh giá), hoàn một phần nếu hủy trước 18/12. Cạnh đồi trượt Sutton.</li>
-    <li><a href="https://www.airbnb.ca/rooms/32211822"><b>Condo #15</b></a> (Airbnb): cùng Le Montagnard, 264 rue Maple, Sutton. <b>$641</b> cả nhóm, khoảng <b>$250</b> mỗi người. Giống condo #14, thêm lò sưởi củi; mới, 3 đánh giá.</li>
-    <li><a href="https://www.airbnb.ca/rooms/48848990"><b>Chalet ở Orford</b></a> (Airbnb): Orford, trên lô đất khoảng 2 ha, khoảng 10 phút tới Magog. Giá trong kết quả tìm <b>$339</b> cả nhóm (khoảng $190 mỗi người), hot tub riêng, không có sauna, 4,93 sao (342 đánh giá), nhưng <b>đêm 25 đã hết chỗ</b>.</li>
-   </ul>
+  <h2>Mỗi người trả bao nhiêu</h2>
+  <div class="seg" id="seg" role="group" aria-label="Chọn nhà"><button type="button" data-h="coz" aria-pressed="true">Cozyvibe, Orford</button><button type="button" data-h="gra" aria-pressed="false">Dự phòng: Granby</button></div>
+  <div class="det">
+   <div>
+    <p class="lbl" id="thead"></p>
+    <p class="big" id="tot"></p>
+    <div id="rows"></div>
+    <p class="alt" id="grp" style="margin-top:10px"></p>
+   </div>
+   <div>
+    <p class="lbl">Bấm để thêm hoặc bỏ</p>
+    <ul class="add" id="add">
+     <li><label><input type="checkbox" data-k="zoo" checked><span><b>Zoo de Granby</b>, thứ Bảy 26<small>6 người: gói 5 người $140 và 1 vé lẻ $34,99, cộng thuế. Đã tính sẵn.</small></span><span class="v" data-v="zoo"></span></label></li>
+     <li><label><input type="checkbox" data-k="park"><span><b>Phí vào công viên Sépaq</b>, chủ nhật 27<small>Mont-Orford (hoặc Yamaska nếu ở Granby), khoảng $10 mỗi người, giá cũ.</small></span><span class="v" data-v="park"></span></label></li>
+     <li><label><input type="checkbox" data-k="spa"><span><b>Balnea spa</b>, Bromont, chủ nhật 27, 10:00–13:00<small>$65 cộng thuế mỗi người. Đặt trước trên balnea.ca.</small></span><span class="v" data-v="spa"></span></label></li>
+     <li><label><input type="checkbox" data-k="out"><span><b>Ăn trưa ở quán</b>, chủ nhật 27<small>Ước tính, ở Magog hoặc Bromont.</small></span><span class="v" data-v="out"></span></label></li>
+     <li><label><input type="checkbox" data-k="them"><span><b>Món thêm</b>: tôm cho lẩu, bánh bûche, siro phong<small>Giá Metro, xem danh sách đi chợ bên dưới.</small></span><span class="v" data-v="them"></span></label></li>
+     <li><label><input type="checkbox" data-k="bia"><span><b>Bia, vang</b><small>1 thùng bia 24 lon, 3 chai vang SAQ.</small></span><span class="v" data-v="bia"></span></label></li>
+    </ul>
+    <p class="note" style="margin-top:12px">Chia đều cho 6, kể cả xăng. Không thuê xe: cả nhóm góp tiền xăng cho Quân (ước tính theo quãng đường đi về và đi chơi). Giá nhà là tổng Airbnb đã gồm thuế, xem ngày 18/12/2026. Xăng, ăn ngoài và phí công viên là ước tính.</p>
+   </div>
   </div>
-  <p class="note" style="margin-top:14px">Đi chợ tính theo danh sách ở mục Tiền ăn (giá Metro). Ăn ngoài: tiết kiệm $0, vừa 1 bữa trưa ngày 26 ($25), thoải mái $40. Chơi: tiết kiệm $30; vừa và thoải mái thêm 1 lần spa (Strøm khoảng $81, Balnea $63, Nordik $123, đã gồm thuế). Trượt tuyết không tính vì năm nay có thể thiếu tuyết. Ăn ngoài, chơi, xăng và bảo hiểm Turo là ước tính. Giá chỗ ở là tổng Airbnb 1 đêm cho <span class="nN">5</span> người đã gồm phí, xem ngày 13/12/2026; chỗ nào cũng đã mở trang kiểm tra là đặt được đêm 25, có sưởi và có máy báo khí CO. Laurentides và Cantons 5 người xem lại ngày 14/12. Nhiều chỗ khác hiện trong kết quả tìm nhưng không cho đặt riêng 1 đêm này.</p>
  </div>
 </section>
 
-<section class="band tint" id="lich">
+<section class="band tint" id="nha">
  <div class="in">
-  <h2>Lịch: đi chợ ngày 24, đi sáng 25, trả xe trước 17:00 ngày 26</h2>
-  <div class="d24">
-   <h4>Thứ Năm 24/12, cả 3 nơi giống nhau</h4>
-   <ul>
-    <li class="n5">Linh nhận xe ở Avis, 1225 rue Metcalfe (gần metro Peel). Gọi (514) 866-2847 hỏi giờ ngày 24, vì có thể đóng sớm.</li>
-    <li class="n7" hidden>Linh nhận minivan 7 chỗ: Turo (chủ xe gửi địa chỉ sau khi đặt; chọn xe không ở gần sân bay) hoặc Enterprise, 4827 boul. Métropolitain Est. Hỏi giờ mở ngày 24 và 26.</li>
-    <li>Đi chợ và SAQ trước 17:00 cho cả chuyến: ngày 25 gần như mọi cửa hàng đều đóng.</li>
-    <li>Nếu thuê Turo thì nhận xe sáng 25 và đi chợ ngày 24 không cần xe.</li>
-   </ul>
+  <h2>Hai nhà cho đêm 26/12</h2>
+  <div class="two">
+   <div class="card main">
+    <span class="tag">Chỗ chính</span>
+    <h3><a href="https://www.airbnb.ca/rooms/25182038?adults=5&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Cozyvibe, Orford</a></h3>
+    <p class="price">$340 <small>cả nhóm · khoảng $57 mỗi người</small></p>
+    <ul>
+     <li><b>Hot tub dùng chung</b>, mở quanh năm theo giờ (giờ chưa ghi, đã hỏi chủ nhà). Hồ bơi chỉ mở mùa hè.</li>
+     <li>Condo khoảng 85 m², cách âm tốt, ban công lớn nhìn ra núi Orford.</li>
+     <li>Chỗ ngủ: phòng ngủ 1 giường queen; phòng khách 2 giường queen và 2 sofa bed. Tối đa 6 khách: 2 người trong phòng ngủ, 4 người ở phòng khách. <b>1 phòng tắm</b> cho 6 người, buổi sáng phải xếp hàng.</li>
+     <li>Bếp đầy đủ, có nồi fondue (nấu lẩu được) và bếp raclette. TV 50 inch có cáp và Fire TV, wifi, sưởi trung tâm. Có ga giường, khăn tắm, xà phòng. Không có máy giặt.</li>
+     <li>2 chỗ đậu xe miễn phí. Tự nhận phòng bằng mã, 16:00–23:00; trả phòng trước 11:00. Không hút thuốc, không tiệc, không thú cưng.</li>
+     <li>5 phút tới Mont-Orford, 10 phút tới Magog; khoảng 1 giờ 15 từ Montreal, 40 phút tới Zoo de Granby.</li>
+     <li>4,81 sao (402 đánh giá), chủ nhà Vincent là Superhost 8 năm. Hủy miễn phí trước 21/12.</li>
+     <li class="warn">Vài đánh giá gặp hot tub hỏng hoặc bảo trì kém, và khu nhà đang sửa để làm thêm khu spa.</li>
+    </ul>
+    <p class="note" style="margin-top:10px">Tối 18/12 đã nhắn Vincent hỏi: hot tub có mở tối 26 không và mấy giờ; việc sửa chữa cuối tháng 12; sofa bed có sẵn ga không; nhận phòng sớm hơn 16:00 được không. Tin nhắn ghi 5 người; nhà nhận 6 khách, khi đặt chọn 6.</p>
+   </div>
+   <div class="card">
+    <span class="tag fb">Dự phòng</span>
+    <h3><a href="https://www.airbnb.ca/rooms/1650148960514640327?adults=5&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Porte de l'Estrie, Granby</a></h3>
+    <p class="price">$592 <small>cả nhóm · khoảng $99 mỗi người</small></p>
+    <ul>
+     <li class="warn">Không có hot tub mùa đông: hot tub trong gazebo chỉ mở 15/4–15/11. Trang không ghi có sauna.</li>
+     <li>Nhà 2 tầng, rộng: 2 phòng ngủ (phòng chính giường king), 3 giường, <b>2 phòng tắm</b>, tối đa 6 khách: 6 người là 2 người một giường.</li>
+     <li>Bếp lớn, <b>lò sưởi củi</b>, 2 TV lớn (mỗi tầng một cái), phòng gia đình có máy tập, hiên riêng nhỏ. Sân sau dùng chung với người thuê lâu dài.</li>
+     <li>Đậu xe miễn phí. Khoảng 1 giờ từ Montreal, 10 phút tới Zoo de Granby, 20 phút tới Yamaska, 25 phút tới Bromont.</li>
+     <li>4,91 sao (22 đánh giá). Hủy miễn phí trước 21/12. Giá đêm 26 cao hơn đêm 25 ($500).</li>
+    </ul>
+   </div>
   </div>
+  <p class="note" style="margin-top:14px">Airbnb chỉ gửi địa chỉ chính xác sau khi đặt. Giá và chỗ trống xem ngày 18/12/2026.</p>
+ </div>
+</section>
+
+<section class="band" id="lich">
+ <div class="in">
+  <h2>Lịch: đi sáng thứ Bảy 26, về chiều chủ nhật 27</h2>
   <div class="three">
    <div>
-    <h3 class="lau">Laurentides (ở Chertsey)</h3>
-    <div class="day"><h4>Thứ Sáu 25/12</h4><ul>
-     <li><b>9:30</b> rời Montreal, khoảng 10:30 tới Piedmont. Trưa ăn sandwich mang theo.</li>
-     <li><b>Trưa</b> trượt phao ở Glissades des Pays-d'en-Haut, Piedmont: ngày 25 mở 10:00–16:00 nếu thời tiết cho phép (khoảng $26–28 cho 2 giờ, giá năm trước). Nếu có tuyết, ai muốn trượt tuyết thì Sommet Saint-Sauveur ở gần đó (kiểm tra có mở và giờ ngày 25; không tính vào giá).</li>
-     <li><b>15:00</b> lái khoảng 45 phút tới Chertsey, tới trước khi trời tối (khoảng 16:15). <b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël, rồi hot tub ở nhà (cả 3 mức đều có).</li>
-    </ul></div>
-    <div class="day"><h4>Thứ Bảy 26/12</h4><ul>
-     <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
-     <li>Mức vừa và thoải mái: Strøm spa nordique, Saint-Sauveur, khoảng 45 phút từ Chertsey. Ngày 26 mở 9:00–22:00, ngày 25 đóng cửa. Giá cũ khoảng $70,50 (có thể chưa gồm thuế), có thể đã tăng sau đợt mở rộng tháng 12; bảng tính khoảng $81.</li>
-     <li>Mức vừa và thoải mái: trưa ở rue Principale, Saint-Sauveur.</li>
-     <li><b>14:30</b> lên đường về (khoảng 1 giờ). <b>Trước 17:00</b> trả xe.</li>
-    </ul></div>
+    <h3>Trước khi đi</h3>
+    <ul>
+     <li><b>Thứ Năm 24, trước 17:00:</b> đi chợ và SAQ cho cả chuyến. Ngày 25 siêu thị và SAQ đóng; ngày 26 nhiều cửa hàng chỉ mở từ 13:00.</li>
+     <li><b>Thứ Sáu 25:</b> bạn Kingston tới Montreal và ngủ lại. Quân đổ đầy xăng, kiểm tra xe (xem <a href="#muadong">mùa đông</a>).</li>
+    </ul>
    </div>
    <div>
-    <h3 class="est">Cantons-de-l'Est</h3>
-    <div class="day"><h4>Thứ Sáu 25/12</h4><ul>
-     <li><b>9:30</b> rời Montreal tới <span class="n5">Granby (khoảng 1 giờ)</span><span class="n7" hidden>Dunham, hoặc Bromont ở mức thoải mái (khoảng 1 giờ 15)</span>. Trưa ăn sandwich mang theo.</li>
-     <li><b>Trên đường</b> dừng ở Fort Chambly: đi dạo 30–45 phút bên pháo đài cổ và ghềnh sông Richelieu (miễn phí, lệch đường khoảng 10–15 phút). Thêm chỗ đi dạo, di tích: <a href="#ngamcanh">ngắm cảnh</a>.</li>
-     <li><b>Trưa</b> đi bộ đường mòn ở Bromont hoặc quanh hồ Boivin, Granby (miễn phí). Nếu có tuyết, ai muốn trượt tuyết thì Bromont (hiện chưa có tuyết tự nhiên, đồi đóng 14–17/12 để làm tuyết; nếu mở, ngày 25 mở 9:30–16:00; vé nửa ngày khoảng $79 theo OnTheSnow, chưa gồm thuê đồ; không tính vào giá).</li>
-     <li>Hoặc Parc national de la Yamaska, Granby: đường đi bộ mùa đông dễ (La Forestière 5,5 km, khoảng 1 giờ 30); có tuyết thì thêm đi giày tuyết, fat bike, trượt dốc. Phí vào khoảng $10 mỗi người lớn (giá cũ), mua trước trên sepaq.com vì giới hạn số người mỗi ngày. Mùa đông mở mỗi ngày 9:00–16:00 (trang Sépaq không ghi nghỉ ngày 25); hiện đóng tạm 2 đường Le Grand Tour và La Pinède.</li>
-     <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël<span class="n5">, rồi hot tub và sauna ở nhà.</span><span class="n7" hidden>. Nhà ở Dunham không có hot tub; condo ở Bromont (mức thoải mái) có hot tub dùng chung.</span></li>
-    </ul></div>
-    <div class="day"><h4>Thứ Bảy 26/12</h4><ul>
-     <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
-     <li>Mức vừa và thoải mái: Balnea, Bromont. Ngày 26 có gói 11:00–13:00 giá $55 cộng thuế, khoảng $63 (cả ngày $100), ngày 25 đóng cửa. Trả nhà sớm một chút để tới kịp 11:00.</li>
-     <li>Thay cho spa, hoặc thêm cho mức tiết kiệm: Zoo de Granby, <span class="n5">cách nhà khoảng 10 phút</span><span class="n7" hidden>khoảng 35 phút từ Dunham</span>. Ngày 26 là ngày đầu mùa đông, mở 11:00–16:00: hổ Amur, báo tuyết, gấu trúc đỏ, khoảng chục nhà có sưởi, làng bánh gừng. Vé $34,99 mỗi người, gói 5 người $140, chưa gồm thuế (gói 5 người khoảng $32 mỗi người cả thuế; không tính vào giá). Chọn ngày khi mua, mưa hay tuyết đều không hoàn tiền.</li>
-     <li>Trời mưa: bowling ở Quillorama, laser tag và mini-golf ở Lasertag Invasion, phòng thoát hiểm Amédaka Évasion (đều ở Granby), hoặc Musée du chocolat ở Bromont (thường 9:00–17:00, dịp nghỉ học cần đặt trước). Giờ ngày 26 cần gọi hỏi.</li>
-     <li>Mức vừa và thoải mái: trưa ở Granby hoặc Bromont.</li>
-     <li><b>14:30</b> lên đường về (khoảng 1 giờ). <b>Trước 17:00</b> trả xe.</li>
-    </ul></div>
+    <h3>Thứ Bảy 26</h3>
+    <ul>
+     <li><b>9:30</b> Quân đón 5 người, rời Montreal theo xa lộ A10. Người thứ 6 tự đi, gặp ở zoo lúc 11:00. Khoảng 1 giờ tới Granby; có tuyết thì chậm hơn.</li>
+     <li><b>11:00–15:00</b> Zoo de Granby, ngày đầu mùa đông (mở 11:00–16:00). Trưa ăn sandwich mang theo.</li>
+     <li><b>15:00</b> <span class="h-coz">lái khoảng 40 phút tiếp theo A10 tới Orford.</span><span class="h-gra" hidden>lái 10 phút về nhà.</span> <b>16:00</b> nhận nhà.</li>
+     <li><b>Tối</b> lẩu Noël<span class="h-coz">, hot tub</span><span class="h-gra" hidden>, đốt lò sưởi củi</span>. <b>19:00</b> Canadiens gặp Leafs trên TV.</li>
+     <li>Trời xấu thì bỏ zoo: bowling, laser tag, phòng thoát hiểm hoặc rạp phim ở Granby (xem <a href="#choi">chơi gần đó</a>).</li>
+    </ul>
    </div>
    <div>
-    <h3 class="ott">Ottawa, Gatineau</h3>
-    <div class="day"><h4>Thứ Sáu 25/12</h4><ul>
-     <li><b>9:00</b> rời Montreal (khoảng 2 giờ). Bạn Kingston gặp ở Ottawa (khoảng 2 giờ lái). Trưa ăn sandwich mang theo.</li>
-     <li><b>Chiều</b> đi bộ đường mòn mùa đông ở Gatineau Park (miễn phí). Đường xe trong công viên đóng vào mùa đông, nên đi từ Visitor Centre ở Chelsea: Sugarbush Trail, vòng 1,6 km, dễ. Nếu có tuyết, ai muốn trượt tuyết thì Camp Fortune ở Chelsea (vé ngày khoảng $52–65, giá năm trước; giờ ngày 25 gọi (819) 827-1717; không tính vào giá).</li>
-     <li><b>16:00</b> nhận nhà. <b>Tối</b> lẩu Noël, rồi xem Winter Lights Across Canada trên Parliament Hill (miễn phí, mỗi tối từ 17:30).</li>
-    </ul></div>
-    <div class="day"><h4>Thứ Bảy 26/12</h4><ul>
+    <h3>Chủ nhật 27</h3>
+    <ul class="h-coz">
      <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
-     <li>Mức vừa và thoải mái: Nordik Spa, Chelsea, buổi sáng (thứ Bảy và ngày lễ $107, bảng tính cả thuế khoảng $123; giờ ngày 26 gọi (819) 827-1111).</li>
-     <li>Dạo ByWard Market. <b>13:00</b> chia tay bạn Kingston, về Montreal (khoảng 2 giờ). <b>Trước 17:00</b> trả xe.</li>
-    </ul></div>
-    <p class="note">Ngày 25 phần lớn bảo tàng ở Ottawa đóng cửa. Kênh Rideau thường tới tháng 1 mới mở trượt băng; năm nay ấm nên có thể muộn hơn.</p>
+     <li><b>11:15</b> đi bộ ở Mont-Orford, 5 phút từ nhà: đường Étang-Fer-de-Lance, vòng 3,5 km, khoảng 1 giờ 15, tới chòi ngắm nhìn ra ao và núi. Hoặc dạo bờ hồ Memphrémagog ở Magog.</li>
+     <li><b>13:00</b> ăn trưa ở rue Principale, Magog, hoặc ăn nốt đồ còn lại.</li>
+     <li><b>14:30</b> lên đường về (khoảng 1 giờ 15), tới Montreal khoảng 15:45, trước khi trời tối (16:15).</li>
+     <li><b>Nếu đi spa:</b> trả nhà lúc 9:15, Balnea ở Bromont 10:00–13:00 (khoảng 30–35 phút, trên đường về), trưa ở Vieux-Bromont, 14:30 về (khoảng 1 giờ).</li>
+    </ul>
+    <ul class="h-gra" hidden>
+     <li><b>Sáng</b> brunch tự nấu. <b>11:00</b> trả nhà.</li>
+     <li><b>11:15</b> đi bộ ở hồ Boivin (10 phút, miễn phí) hoặc Yamaska (20 phút, có phí vào). Hoặc đi Galeries de Granby.</li>
+     <li><b>13:00</b> ăn trưa ở Granby hoặc Bromont.</li>
+     <li><b>14:30</b> lên đường về (khoảng 1 giờ), tới Montreal khoảng 15:30.</li>
+     <li><b>Nếu đi spa:</b> trả nhà lúc 9:30, Balnea ở Bromont 10:00–13:00 (khoảng 25 phút), trưa ở Vieux-Bromont, 14:30 về.</li>
+    </ul>
    </div>
   </div>
-  <div id="ganha" style="margin-top:28px">
-   <h3 class="est">Quanh nhà ở Granby: chơi và mua sắm</h3>
-   <p class="note" style="margin:0">Thời gian lái tính từ nhà Porte de l'Estrie<span class="n7" hidden> (từ nhà ở Dunham thêm khoảng 30 phút)</span>. Giờ mở xem ngày 15/12; chỗ ghi "gọi hỏi" là chưa có giờ ngày lễ.</p>
-   <div class="two">
-    <div class="day"><h4>Chơi</h4><ul>
-     <li><a href="https://www.zoodegranby.com/en/animal-park/winter"><b>Zoo de Granby</b></a>, khoảng 10 phút. Ngày 25 đóng; ngày 26 mở 11:00–16:00. Vé $34,99 mỗi người (gói 5 người $140), chưa gồm thuế.</li>
-     <li><a href="https://www.cinemaclock.com/cinemas/cinema-elysee"><b>Rạp Cinéma Élysée</b></a>, 160 rue Simonds Nord, khoảng 10 phút. Lịch chiếu ngày 25–26 chưa ra (hiện mới có tới 17/12). Xem phim tiếng Anh hay tiếng Pháp trước khi mua vé.</li>
-     <li><a href="https://www.bonjourquebec.com/en-us/listing/to-see-and-do/centre-d-interpretation-de-la-nature-du-lac-boivin-cinlb/0q5s"><b>Hồ Boivin</b></a> (Centre d'interprétation de la nature), 700 rue Drummond, khoảng 10 phút. 10 km đường đi bộ, có cầu gỗ qua đầm lầy, mở quanh năm, đậu xe miễn phí.</li>
-     <li><b>Parc national de la Yamaska</b>, khoảng 20 phút. Đường đi bộ mùa đông, mở mỗi ngày 9:00–16:00 (xem <a href="#ngamcanh">ngắm cảnh</a> bên dưới).</li>
-     <li><a href="https://www.bromontmontagne.com/en/detailed-schedule/"><b>Đồi trượt tuyết Bromont</b></a>, khoảng 25 phút. Hiện chưa có tuyết tự nhiên, đồi đóng 14–17/12 để làm tuyết. Nếu mở: ngày 25 9:30–16:00, ngày 26 8:30–22:30 (có trượt đêm). Không tính vào giá.</li>
-     <li><b>Parc des Sommets</b>, Bromont, khoảng 25 phút. Mạng đường mòn 140 km, phần lớn mở cả mùa đông để đi bộ và đi giày tuyết; giờ thuê đồ gọi hỏi.</li>
-     <li><a href="https://www.balnea.ca/en/opening-hours/"><b>Balnea spa</b></a>, Bromont, khoảng 25 phút. Ngày 25 đóng; ngày 26 mở 11:00–22:00.</li>
-     <li><b>Trong nhà, ở Granby:</b> bowling Quillorama (1000 rue Principale), laser tag và mini-golf Lasertag Invasion (365 rue York), phòng thoát hiểm Amédaka Évasion. Giờ ngày 25–26 gọi hỏi.</li>
-    </ul></div>
-    <div class="day"><h4>Mua sắm</h4><ul>
-     <li><a href="https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries"><b>Luật Québec năm nay</b></a>: ngày 25 cửa hàng và siêu thị lớn đóng cửa, tiệm tạp hóa nhỏ mở giờ thường. Ngày 26 (thứ Bảy) cửa hàng được mở 6:00–21:00, tùy từng chỗ.</li>
-     <li><a href="https://www.galeriesdegranby.com/"><b>Galeries de Granby</b></a>, 40 rue Évangéline, khoảng 10 phút: trung tâm mua sắm lớn nhất vùng. Thứ Bảy thường mở 9:00–17:00; giờ ngày 26 chưa công bố, gọi 450 378-5598.</li>
-     <li><b>Rue Principale</b>, trung tâm Granby, dưới 10 phút: cửa hàng nhỏ, quán cà phê, quán ăn.</li>
-     <li><b>Vieux-Bromont</b>, rue Shefford, khoảng 20–25 phút: cửa hàng nhỏ, quán ăn và Musée du chocolat (679 rue Shefford, bảo tàng nhỏ kèm cửa hàng sô-cô-la; thường 9:00–17:00, giờ ngày lễ gọi 450 534-3893).</li>
-     <li><b>Đi chợ thêm:</b> siêu thị lớn đóng ngày 25, nên mua đủ đồ ở Montreal ngày 24; thiếu gì thì ghé tiệm tạp hóa nhỏ hoặc dépanneur gần nhà.</li>
-    </ul></div>
+  <p class="note" style="margin-top:16px">Không có xe thuê nên không có giờ trả xe; chỉ cần về trước khi trời tối. Trời tối khoảng 16:15.</p>
+ </div>
+</section>
+
+<section class="band tint" id="choi">
+ <div class="in">
+  <h2>Chơi gần đó</h2>
+  <div class="two">
+   <div>
+    <h3>Quanh Orford và Magog</h3>
+    <ul>
+     <li><a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/activites/randonnee-hivernale"><b>Parc national du Mont-Orford</b></a>, 5 phút: đường Étang-Fer-de-Lance qua rừng phong tới chòi ngắm. Quầy Le Cerisier mở mỗi ngày 8:00–17:00 mùa đông. Phí vào khoảng $10 mỗi người (giá cũ), mua trên sepaq.com.</li>
+     <li><b>Parc de la Rivière-aux-Cerises</b>, ngay cạnh khu nhà: theo đánh giá có lối đi bộ từ bãi đậu xe sang công viên.</li>
+     <li><b>Hồ Memphrémagog</b>, Magog, 10 phút: dạo bờ hồ ở trung tâm, rue Principale có quán ăn và cà phê. Có tiệm bánh ngay bên kia đường nhà (theo đánh giá).</li>
+     <li><a href="https://www.bonjourquebec.com/en/listing/to-see-and-do/abbaye-de-saint-benoit-du-lac/0odb"><b>Tu viện Saint-Benoît-du-Lac</b></a>, khoảng 25 phút: tu viện trên bờ hồ Memphrémagog, có cửa hàng phô mai. Giờ dịp lễ gọi 819 843-4080.</li>
+     <li><b>Đồi trượt Mont-Orford</b>, 5 phút: nếu có tuyết và đồi mở, ai muốn thì trượt, tự trả.</li>
+    </ul>
    </div>
-   <h3 class="est" id="ngamcanh" style="margin-top:24px">Ngắm cảnh, đi dạo, di tích: mở được cả ngày 25</h3>
-   <p class="note" style="margin:0">Ngày 25 bảo tàng và chỗ tham quan trong nhà gần như đều đóng. Các chỗ dưới đây ở ngoài trời, nên đi được ngày 25 (xem ngày 15/12). Bảo tàng để ngày 26.</p>
-   <div class="two">
-    <div class="day"><h4>Đi bộ trong rừng, ven sông, ven hồ</h4><ul>
-     <li><a href="https://parcs.canada.ca/lhn-nhs/qc/fortchambly/visit/heures-hours"><b>Fort Chambly và sông Richelieu</b></a>, ngay trên đường từ Montreal (khoảng 30 phút từ Montreal, lệch đường khoảng 10–15 phút). Pháo đài đá xây năm 1709–1711 bên ghềnh sông. Bên trong đóng tới mùa xuân 2027, nhưng khu công viên ven sông mở quanh năm. Có thể đi tiếp dọc kênh Chambly, có các âu thuyền cũ. Miễn phí.</li>
-     <li><b>Hồ Boivin</b>, Granby, 10 phút: rừng và đầm lầy, cầu gỗ, tháp quan sát Le Nichoir cao 10 m. Miễn phí.</li>
-     <li><a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/planifier/centre-decouverte-services-maxime"><b>Parc national de la Yamaska</b></a>, 20 phút: rừng quanh hồ chứa Choinière. Mùa đông mở mỗi ngày 9:00–16:00; trang Sépaq không ghi nghỉ ngày 25. Hiện đóng tạm 2 đường Le Grand Tour và La Pinède. Có phí vào.</li>
-     <li><a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/activites/randonnee-hivernale"><b>Parc national du Mont-Orford</b></a>, khoảng 45 phút: đường Étang-Fer-de-Lance, vòng 3,5 km, khoảng 1 giờ 15, qua rừng phong tới chòi ngắm nhìn ra ao và núi Orford. Quầy Le Cerisier mở mỗi ngày 8:00–17:00 mùa đông. Có phí vào.</li>
-     <li><b>Parc des Sommets</b>, Bromont, 25 phút: đường mòn trên núi, mở từ lúc mặt trời mọc tới lúc lặn.</li>
-     <li><b>Hồ Memphrémagog</b>, Magog, khoảng 40 phút: đi dạo dọc bờ hồ ở trung tâm Magog.</li>
-     <li><a href="https://www.bonjourquebec.com/en-ca/listing/to-see-and-do/promenade-de-la-gorge-de-la-magog-et-sentier-illumine/0rmq"><b>Hẻm sông Magog</b></a>, Sherbrooke, khoảng 55 phút: đường đi bộ dọc hẻm sông ngay giữa thành phố, có đèn buổi tối, nối với vòng hồ Lac-des-Nations 3,5 km. Chưa rõ mùa đông có dọn tuyết không.</li>
-    </ul></div>
-    <div class="day"><h4>Di tích, làng cổ, bảo tàng</h4><ul>
-     <li><a href="https://www.narcity.com/fr/village-noel-quebec-knowlton-folie-de-minuit-2026"><b>Làng Knowlton</b></a> (Lac-Brome), khoảng 30 phút: làng cổ, nhà kiểu Victoria, trang trí Noël. Có đường đi bộ tự đi, bắt đầu ở Musée Lac-Brome, dọc Lakeside Road bên hồ Brome, tới phố Victoria. Ngày 25 cửa hàng đóng nhưng đi dạo được.</li>
-     <li><a href="https://www.bonjourquebec.com/en/listing/to-see-and-do/abbaye-de-saint-benoit-du-lac/0odb"><b>Tu viện Saint-Benoît-du-Lac</b></a>, khoảng 55 phút: tu viện trên bờ hồ Memphrémagog, mở quanh năm. Giờ ngày 25 và giờ lễ Noël gọi 819 843-4080. Cửa hàng phô mai của tu viện có thể đóng ngày 25.</li>
-     <li><b>Fort Chambly</b> (cột bên trái): di tích quốc gia, ngày 25 xem từ bên ngoài.</li>
-     <li><b>Bảo tàng: để ngày 26.</b> Musée du chocolat, Bromont (gọi 450 534-3893). Musée de la nature et des sciences, Sherbrooke, thường có hoạt động dịp lễ; giờ ngày 26 chưa công bố.</li>
-    </ul></div>
+   <div>
+    <h3>Granby và Bromont, trên đường</h3>
+    <ul>
+     <li><a href="https://www.zoodegranby.com/en/animal-park/winter"><b>Zoo de Granby</b></a>: mùa đông bắt đầu ngày 26, ngày 26 mở 11:00–16:00. Hổ Amur, báo tuyết, gấu trúc đỏ, khoảng chục nhà có sưởi. Vé $34,99 mỗi người, gói 5 người $140, chưa gồm thuế; 6 người thì mua gói 5 người và 1 vé lẻ. Chọn ngày khi mua; mưa hay tuyết đều không hoàn tiền. Zoo đang có tranh chấp lao động: vẫn mở ngày 26, nhưng một số phần có thể bị ảnh hưởng.</li>
+     <li><a href="https://www.balnea.ca/tarifs/"><b>Balnea spa</b></a>, Bromont: ngày 26 mở 11:00–22:00; chủ nhật 10:00–20:00. Gói 10:00–13:00 $65, cả ngày $100, chưa gồm thuế.</li>
+     <li><b>Trời xấu ở Granby:</b> bowling Quillorama (1000 rue Principale), laser tag và mini-golf Lasertag Invasion (365 rue York), phòng thoát hiểm Amédaka Évasion, rạp <a href="https://www.cinemaclock.com/cinemas/cinema-elysee">Cinéma Élysée</a>. Giờ ngày 26 gọi hỏi.</li>
+     <li><b>Mua sắm:</b> <a href="https://www.galeriesdegranby.com/">Galeries de Granby</a>, 40 rue Évangéline; Vieux-Bromont và Musée du chocolat (gọi 450 534-3893).</li>
+     <li><b>Hồ Boivin</b> (Granby, miễn phí) và <b>Yamaska</b> (9:00–16:00, có phí): chỗ đi bộ nếu ở nhà Granby.</li>
+    </ul>
    </div>
   </div>
  </div>
@@ -239,102 +232,34 @@ li{margin:4px 0}
 
 <section class="band" id="tienan">
  <div class="in">
-  <h2 id="fh2">Tiền ăn</h2>
+  <h2 id="fh2">Đi chợ</h2>
   <div class="fsum">
-   <div><p class="lbl" id="fhead"></p><p class="big2" id="fper"></p></div>
+   <div><p class="lbl">6 người, tự nấu 3 bữa</p><p class="big2" id="fper"></p></div>
    <div id="frows"></div>
   </div>
-  <p class="note">Thực đơn: trưa 25 mang sandwich theo, tối 25 lẩu Noël, sáng 26 brunch tự nấu (trứng, bacon, crêpe). Danh sách theo mức đang chọn ở bảng trên; món gạch ngang chỉ mua ở mức cao hơn.</p>
+  <p class="note">Thực đơn: trưa 26 sandwich mang theo, tối 26 lẩu Noël, sáng 27 brunch tự nấu (trứng, bacon, crêpe). Món gạch ngang chỉ mua khi chọn "Món thêm" hoặc "Bia, vang" ở phần tiền.</p>
   <div class="two" id="flist"></div>
-  <p class="note">Giá Metro (một chi nhánh ở Montréal), xem ngày 13/12/2026. Super C và Maxi thường rẻ hơn một chút. Thực phẩm cơ bản không bị thuế; chips và nước ngọt đã cộng thuế khoảng 15%. Vang SAQ khoảng $10–13 một chai.</p>
- </div>
-</section>
-
-<section class="band tint" id="an">
- <div class="in">
-  <h2>Ăn ở đâu: ngày 25 tự nấu, ngày 26 ăn trưa ở quán</h2>
-  <div class="three">
-   <div>
-    <h3 class="lau">Laurentides: Saint-Sauveur, rue Principale</h3>
-    <ul>
-     <li><b>Au Petit Café Chez Denise</b>, số 338: brunch nổi tiếng nhất (4,5 sao, 1.223 đánh giá).</li>
-     <li><b>L'Oeufrier</b>, số 275: crêpes.</li>
-     <li><b>A.M. Déjeuner Dîner</b>: rẻ, phần ăn lớn.</li>
-     <li><b>Solstice</b>: burger. <b>Le Rouge Tomate</b>, số 185.</li>
-     <li>Saint-Sauveur cách chỗ ở ở Chertsey khoảng 45 phút, trên đường tới Strøm.</li>
-    </ul>
-   </div>
-   <div>
-    <h3 class="est">Cantons-de-l'Est: Granby, Bromont</h3>
-    <ul>
-     <li><b>C'est Belge</b>, Granby: brunch, mở tới 14:30.</li>
-     <li><b>Eggsquis</b> và <b>Egg Soleil</b>, Granby: quán ăn sáng.</li>
-     <li><b>Le Bistro M</b>, Bromont.</li>
-     <li>Giờ mở ngày 26 chưa xác nhận, nên gọi trước.</li>
-    </ul>
-   </div>
-   <div>
-    <h3 class="ott">Ottawa: ByWard Market</h3>
-    <ul>
-     <li><b>ByWard Market</b>: nhiều quán ăn trưa ngày 26, ví dụ Zak's Diner.</li>
-     <li><b>Chinatown đường Somerset</b>: phở, đồ Á.</li>
-     <li>Chelsea và Wakefield ít quán; Café Pot-au-Feu ở Wakefield đã đóng hẳn.</li>
-    </ul>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="xe">
- <div class="in">
-  <h2><span class="n5">Xe: ngày 25 chỉ còn Turo, nên thuê Avis từ thứ Năm 24</span><span class="n7" hidden>Xe cho 7 người: một minivan 7 chỗ, nhận từ thứ Năm 24</span></h2>
-  <p class="note n5" style="margin-bottom:6px">Giá tổng trên Kayak, xe trong phố (không lấy ở sân bay), xem ngày 13/12/2026. Avis tính từ 24/12 tới 17:00 ngày 26; Turo tính từ 10:00 ngày 25 tới 17:00 ngày 26, chưa gồm bảo hiểm.</p>
-  <p class="note n7" style="margin-bottom:6px" hidden>Giá tổng trên Kayak, minivan trong phố (không lấy ở sân bay), xem ngày 13/12/2026. Tính từ 12:00 ngày 24 tới 17:00 ngày 26, trừ dòng ghi 25→26. Giá Turo chưa gồm bảo hiểm. Avis trung tâm không còn minivan.</p>
-  <div id="cars"></div>
-  <div class="cols" style="margin-top:22px">
-   <ul>
-    <li>Linh đứng tên thuê: cần bằng lái và thẻ tín dụng tên Linh. Dưới 25 tuổi thường bị thêm phí. Chỉ Linh lái; thêm người lái thường tính thêm tiền.</li>
-    <li><b>Avis trung tâm</b>, 1225 rue Metcalfe, (514) 866-2847: giờ thường thứ Năm 7:00–19:00, thứ Bảy 7:00–17:00. Giờ lễ chưa xác nhận. Giá đặt qua Auto Europe có phí hủy.</li>
-   </ul>
-   <ul>
-    <li><b>Turo</b> là xe của người dân cho thuê, nhận được ngày 25. Linh cần tài khoản Turo được duyệt trước. Xem ngày 15/12 cho 10:00 ngày 25 tới 17:00 ngày 26 (Turo tính 2 ngày): xe 5 chỗ khoảng $105–170; ví dụ SUV Mazda CX-5 2023 ở Saint-Constant $168 gồm thuế ($186 nếu chọn giá hủy được tới 24/12; gồm 600 km). Bảo hiểm Turo tính thêm theo ngày: gói Minimum $17,66 (hư xe tự trả tối đa $2.000) hoặc Standard $28,26 (tối đa $500), tức $35–57 cho 2 ngày. Chưa gồm xăng. Xem giới hạn km, và chủ xe có thể hủy.</li>
-    <li class="n5">5 người với Nissan Kicks hơi chật: mỗi người một balo nhỏ. Ford Escape rộng hơn; minivan rộng nhất.</li>
-    <li class="n7" hidden>7 người vừa đủ một minivan 7 chỗ (Grand Caravan, Pacifica). Khi dựng đủ 3 hàng ghế, cốp sau còn ít chỗ: mỗi người một balo nhỏ.</li>
-    <li class="n7" hidden><b>Enterprise</b>, 4827 boul. Métropolitain Est: Chrysler Pacifica, $457 cho 24→26, hủy miễn phí trước 48 giờ (đặt qua Booking.com trên Kayak). Giờ lễ chưa xác nhận.</li>
-   </ul>
-   <ul>
-    <li>Lái xe: Laurentides (Chertsey) khoảng 1 giờ 15, Cantons-de-l'Est khoảng 1 giờ, Ottawa khoảng 2 giờ mỗi chiều. Xe thuê ở Québec có sẵn lốp mùa đông.</li>
-    <li>Nếu bạn Kingston tự đi tới Ottawa thì xe chỉ chở <span class="nK">4</span> người.</li>
-    <li class="n5"><a href="https://www.ca.kayak.com/cars/Montreal,Quebec,Canada-c6966/2026-12-25-10h/2026-12-26-17h?sort=price_a&amp;fs=pickupcity=NON_AIRPORT">Xem xe trong phố ngày 25 trên Kayak</a></li>
-    <li class="n7" hidden><a href="https://www.ca.kayak.com/cars/Montreal,Quebec,Canada-c6966/2026-12-24-12h/2026-12-26-17h?sort=price_a&amp;fs=carclass=van;pickupcity=NON_AIRPORT">Xem minivan trong phố 24→26 trên Kayak</a></li>
-   </ul>
-  </div>
+  <p class="note">Giá Metro (một chi nhánh ở Montréal), xem ngày 13/12/2026. Super C và Maxi thường rẻ hơn một chút. Thực phẩm cơ bản không bị thuế; chips và nước ngọt đã cộng thuế khoảng 15%.</p>
  </div>
 </section>
 
 <section class="band tint" id="muadong">
  <div class="in">
-  <h2>Mùa đông: thời tiết, đường, an toàn</h2>
+  <h2>Mùa đông: thời tiết, xe, an toàn</h2>
   <div class="cols">
    <ul>
-    <li><b>Thời tiết:</b> năm nay có El Niño mạnh. Dự báo mùa (MétéoMédia) là mùa đông ấm và ít tuyết hơn. Noël có thể không có tuyết, có khi mưa hoặc mưa băng. Ngày 3/12 Montreal lên tới 11,8°C.</li>
-    <li><b>Dự báo ngày 15/12 cho Granby</b> (còn 10 ngày nên chưa chắc): 23–24/12 ấm bất thường và mưa, ngày 24 khoảng 5–12°C, mưa 10–30 mm. Ngày 25 khoảng 6°C, có thể mưa, gió mạnh (trên 30 km/h), tối lạnh dần. Ngày 26 lạnh lại, khoảng −1°C, khô hơn, có thể vài bông tuyết. Tuyết rơi tuần này nhiều khả năng tan hết trong mưa ngày 24, nên Noël khó có tuyết trên mặt đất.</li>
-    <li>Mưa rồi trở lạnh nên sáng 26 đường và đường mòn có thể đóng băng: lái chậm, đi bộ đường mòn thì mang đinh bám giày. Dự báo của Environment Canada tới được ngày 25 từ khoảng 19/12; xem lại tối 24.</li>
-    <li><b>Trời tối sớm:</b> mặt trời mọc khoảng 7:35, lặn khoảng 16:15. Nên tới chỗ ở trước khi tối.</li>
-    <li><b>Không tính trượt tuyết:</b> năm nay có thể thiếu tuyết, nên mức vừa dùng spa thay cho trượt tuyết. Các đồi trượt đang chạy bằng tuyết nhân tạo; nếu có tuyết thì trượt thêm, tự trả. Trượt phao cũng tùy thời tiết; spa vẫn mở khi mưa. Mang theo board game.</li>
+    <li><b>Dự báo ngày 18/12</b> (Open-Meteo, còn hơn 1 tuần nên chưa chắc): ngày 25 ấm bất thường, tới khoảng 13°C, có mưa. Ngày 26 khoảng −2 tới 0°C, có thể có tuyết, ở Orford khoảng 5–8 cm, Granby ít hơn. Ngày 27 khoảng −9 tới −1°C, khô, ít gió.</li>
+    <li>Mưa ngày 25 rồi trở lạnh nên sáng 26 đường có thể trơn. Xem lại dự báo tối 24.</li>
+    <li>Mặt trời mọc khoảng 7:35, lặn khoảng 16:15.</li>
    </ul>
    <ul>
-    <li><b>Lốp:</b> ở Québec, lốp mùa đông bắt buộc từ 1/12 tới 15/3, nên xe thuê ở Québec đã có sẵn. Xe Turo: hỏi chủ xe cho chắc.</li>
-    <li><b>Sáng 25:</b> xem Québec 511 (thêm Ontario 511 nếu đi Ottawa). Có cảnh báo bão tuyết hay mưa băng thì đi muộn hoặc bàn lại.</li>
-    <li>Có tuyết thì đường chậm thêm 30–60 phút. Lịch về đã dời sớm (Ottawa 13:00, hai nơi kia 14:30) để kịp trả xe trước 17:00.</li>
-    <li>Đổ xăng khi còn nửa bình. Kiểm tra trong xe có chổi quét tuyết và nước rửa kính mùa đông.</li>
-    <li><b>Đêm 24 ở Montreal:</b> nếu đậu ngoài đường, xem biển cấm đậu khi dọn tuyết (có đèn cam nhấp nháy) hoặc app Info-Neige MTL, kẻo bị kéo xe. Đậu trong bãi thì yên tâm hơn.</li>
+    <li><b>Xe của Quân:</b> ở Québec, lốp mùa đông bắt buộc từ 1/12 tới 15/3. Mang chổi quét tuyết, đổ nước rửa kính mùa đông, đổ đầy xăng trước khi đi.</li>
+    <li><b>Sáng 26:</b> xem Québec 511. Có cảnh báo bão tuyết hay mưa băng thì đi muộn hoặc bàn lại.</li>
+    <li>Có tuyết thì đường chậm thêm 30–60 phút. Đổ xăng khi còn nửa bình.</li>
    </ul>
    <ul>
-    <li>Mọi chỗ ở trong bảng đều ghi có sưởi. Lakefront Chalet đã bị bỏ vì trang ghi không có sưởi và nước nóng.</li>
-    <li>Không chỗ nào ghi cần xe 4x4. Khi đặt, hỏi chủ nhà đường vào nhà có được dọn tuyết không.</li>
-    <li><b>Không đi lên mặt băng</b> hồ hay sông: năm ấm, băng có thể chưa chắc. Chalet ở Chertsey sát hồ; cabin ở Chelsea sát sông Gatineau, trang Airbnb còn rủ trượt trên mặt sông.</li>
-    <li><b>Mang theo:</b> giày đi tuyết không thấm nước, áo nhiều lớp, găng, mũ, áo mưa hoặc ô, đinh bám giày (cho đường mòn đóng băng), đồ bơi và dép cho hot tub, spa.</li>
+    <li><b>Không đi lên mặt băng</b> hồ hay sông, kể cả hồ Memphrémagog: năm ấm, băng có thể chưa chắc.</li>
+    <li><b>Mang theo:</b> giày đi tuyết không thấm nước, áo nhiều lớp, găng, mũ, đinh bám giày cho đường mòn đóng băng, đồ bơi và dép cho hot tub, spa. Board game cho buổi tối.</li>
    </ul>
   </div>
  </div>
@@ -345,203 +270,93 @@ li{margin:4px 0}
   <h2>Lưu ý dịp lễ</h2>
   <div class="cols">
    <ul>
-    <li><b>24/12:</b> siêu thị và SAQ đóng sớm buổi chiều; cửa hàng khác 8:00–17:00.</li>
-    <li><b>25/12:</b> gần như tất cả đóng (nhà hàng, SAQ, siêu thị, hãng xe trong phố). Dépanneur và nhà thuốc vẫn mở.</li>
-    <li><b>26/12 (thứ Bảy):</b> siêu thị mở; cửa hàng khác mở từ 13:00.</li>
+    <li><b>24/12:</b> siêu thị và SAQ đóng sớm buổi chiều.</li>
+    <li><b>25/12:</b> gần như tất cả đóng. Dépanneur và nhà thuốc vẫn mở.</li>
+    <li><b>26/12 (thứ Bảy):</b> nhiều cửa hàng và SAQ chỉ mở từ 13:00.</li>
+    <li><b>27/12 (chủ nhật):</b> mở bình thường.</li>
    </ul>
    <ul>
-    <li class="n5"><b>Hạn hủy (5 người):</b> Le Chantelois hủy miễn phí trước 24/12, Porte de l'Estrie trước 20/12. Hai căn ở Ottawa và cabin cạnh Nordik chỉ hoàn một phần trước 18/12. Chalet AuCalm không hoàn tiền sau 24 giờ.</li>
-    <li class="n7" hidden><b>Hạn hủy (7 người):</b> nhà ở Hull hủy miễn phí trước 24/12. Nhà ở Dunham và cabin cạnh Nordik hoàn một phần trước 18/12. Chalet AuCalm, condo Bromont và căn tầng hầm ở Gatineau không hoàn tiền sau 24 giờ.</li>
-    <li>Mọi chỗ ở trong bảng đều có sưởi và máy báo khí CO.</li>
-    <li>Thời tiết xấu thì hạn hủy muộn có lợi: Le Chantelois (5 người) và nhà ở Hull (7 người) hủy miễn phí tới 24/12.</li>
+    <li><b>Hạn hủy miễn phí:</b> cả Cozyvibe và nhà ở Granby đều trước 21/12.</li>
+    <li>Cozyvibe: không hút thuốc, không tiệc, không thú cưng. Nhận phòng 16:00–23:00, trả trước 11:00.</li>
    </ul>
    <div>
     <h3>Cần chốt</h3>
     <ul>
-     <li>Đi 5 hay 7 người</li>
-     <li>Đi nơi nào: Laurentides, Cantons-de-l'Est hay Ottawa</li>
-     <li>Mức nào: tiết kiệm, vừa hay thoải mái</li>
-     <li>Linh đặt xe nào: Avis hoặc Turo (5 người), minivan Turo hoặc Enterprise (7 người)</li>
-     <li>Bạn Kingston tới bằng gì; ai đặt chỗ ở, chia tiền thế nào</li>
+     <li>Nhà nào: Cozyvibe (nếu hot tub mở tối 26) hay Granby, trước 21/12</li>
+     <li>Ai đặt nhà, chia tiền thế nào, góp xăng cho Quân</li>
+     <li>Có đi Balnea chủ nhật 27 không</li>
+     <li>Bạn Kingston tới Montreal bằng gì, lúc nào</li>
     </ul>
    </div>
   </div>
   <p class="note" style="margin-top:26px">Nguồn:
-   <a href="https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries">quebec.ca, giờ mở cửa ngày lễ</a> ·
-   <a href="https://www.mtlblog.com/montreal-weather-christmas-2026-forecast">MTL Blog, thời tiết Noël 2026</a> ·
-   <a href="https://www.timeanddate.com/sun/canada/montreal?month=12">timeanddate, giờ mặt trời</a> ·
-   <a href="https://montreal.ca/articles/comment-stationner-votre-vehicule-en-hiver">montreal.ca, đậu xe mùa đông</a> ·
-   <a href="https://domainedespaysdenhaut.com/en/les-glissades-en/plan-your-visit-at-les-glissades/schedule/">Glissades, giờ mở</a> ·
-   <a href="https://www.mtlblog.com/massive-sledding-tubing-park-near-montreal-80-m-drops-reopened-winter">MTL Blog, Glissades</a> ·
-   <a href="https://www.stromspa.com/en/strom-saint-sauveur/">Strøm Saint-Sauveur</a> ·
-   <a href="https://www.narcity.com/fr/strom-spa-saint-sauveur-ouvert-nouveautes">Narcity, Strøm spa</a> ·
-   <a href="https://www.balnea.ca/tarifs/">Balnea, giá và giờ lễ</a> ·
+   <a href="https://www.airbnb.ca/rooms/25182038">Airbnb, Cozyvibe</a> ·
+   <a href="https://www.airbnb.ca/rooms/1650148960514640327">Airbnb, Porte de l'Estrie</a> ·
    <a href="https://www.zoodegranby.com/en/animal-park/winter">Zoo de Granby, mùa đông</a> ·
    <a href="https://zoodegranby.com/en/rates">Zoo de Granby, giá vé</a> ·
-   <a href="https://www.zoodegranby.com/en/schedule">Zoo de Granby, giờ mở</a> ·
-   <a href="https://www.sepaq.com/en/destinations/national-parks/yamaska/activities?type=Hiver">Sépaq, Yamaska mùa đông</a> ·
-   <a href="https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries">Québec, giờ mở cửa hàng ngày lễ</a> ·
-   <a href="https://www.galeriesdegranby.com/nouvelles/horaire-prolonge-des-fetes-des-le-8-decembre/">Galeries de Granby, giờ dịp lễ</a> ·
-   <a href="https://www.bromontmontagne.com/en/detailed-schedule/">Bromont, giờ đồi trượt</a> ·
-   <a href="https://www.balnea.ca/en/opening-hours/">Balnea, giờ mở</a> ·
-   <a href="https://www.cinemaclock.com/cinemas/cinema-elysee">CinemaClock, Cinéma Élysée</a> ·
-   <a href="https://www.bonjourquebec.com/en-us/listing/to-see-and-do/centre-d-interpretation-de-la-nature-du-lac-boivin-cinlb/0q5s">Bonjour Québec, hồ Boivin</a> ·
-   <a href="https://parcs.canada.ca/lhn-nhs/qc/fortchambly/visit/heures-hours">Parcs Canada, Fort-Chambly</a> ·
-   <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/planifier/centre-decouverte-services-maxime">Sépaq, Yamaska giờ mùa đông</a> ·
+   <a href="https://www.balnea.ca/tarifs/">Balnea, giá và giờ</a> ·
    <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/planifier/centre-decouverte-services-cerisier">Sépaq, Mont-Orford giờ mùa đông</a> ·
    <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/activites/randonnee-hivernale">Sépaq, Mont-Orford đi bộ mùa đông</a> ·
-   <a href="https://www.narcity.com/fr/village-noel-quebec-knowlton-folie-de-minuit-2026">Narcity, Knowlton</a> ·
+   <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/yamaska/planifier/centre-decouverte-services-maxime">Sépaq, Yamaska</a> ·
    <a href="https://www.bonjourquebec.com/en/listing/to-see-and-do/abbaye-de-saint-benoit-du-lac/0odb">Bonjour Québec, Saint-Benoît-du-Lac</a> ·
-   <a href="https://www.bonjourquebec.com/en-ca/listing/to-see-and-do/promenade-de-la-gorge-de-la-magog-et-sentier-illumine/0rmq">Bonjour Québec, hẻm sông Magog</a> ·
-   <a href="https://open-meteo.com/">Open-Meteo (dự báo ECMWF, GFS)</a> ·
-   <a href="https://turo.com/ca/en">Turo</a> ·
-   <a href="https://www.quebec.ca/nouvelles/actualites/details/journees-dacces-gratuit-dans-les-parcs-nationaux-quebecois-cet-hiver-44901">Québec.ca, phí vào công viên Sépaq</a> ·
-   <a href="https://musee-du-chocolat.com/en/18-opening-hours">Musée du chocolat, giờ mở</a> ·
+   <a href="https://www.bonjourquebec.com/en-us/listing/to-see-and-do/centre-d-interpretation-de-la-nature-du-lac-boivin-cinlb/0q5s">Bonjour Québec, hồ Boivin</a> ·
    <a href="https://www.bonjourquebec.com/en-us/listing/to-see-and-do/lasertag-invasion/0nim">Lasertag Invasion</a> ·
-   <a href="https://www.vrbo.com/en-ca/pdp/lo/99049492">Vrbo, Quartier des Marinas</a> ·
-   <a href="https://www.bromontmontagne.com/en/ski-snowboard/">Bromont</a> ·
-   <a href="https://www.onthesnow.com/quebec/ski-bromont/lift-tickets.html">OnTheSnow, Bromont</a> ·
-   <a href="https://www.onthesnow.com/quebec/camp-fortune/lift-tickets.html">OnTheSnow, Camp Fortune</a> ·
-   <a href="https://chelsea.lenordik.com/spa-village/rates">Nordik Chelsea, giá</a> ·
-   <a href="https://ncc-ccn.gc.ca/places/winter-hiking-and-walking-in-gatineau-park">NCC, đi bộ mùa đông Gatineau Park</a> ·
-   <a href="https://www.canada.ca/en/canadian-heritage/campaigns/winter-lights.html">Winter Lights Across Canada</a> ·
-   <a href="https://wanderlog.com/list/geoCategory/233418/">Wanderlog, Saint-Sauveur</a> ·
-   <a href="https://www.restomontreal.ca/restaurants/brunch-granby/en/?d=103&amp;f=4">RestoMontreal, Granby</a> ·
-   <a href="https://www.opentable.com/cuisine/best-breakfast-restaurants-bromont-quebec">OpenTable, Bromont</a> ·
-   <a href="https://www.cbc.ca/lite/story/1.6691849">CBC, Ottawa dịp Noël</a> ·
-   <a href="https://www.avis.com/fr/locations/ca/pq/montreal/s62">Avis Montréal centre-ville</a> ·
-   <a href="https://help.turo.com/en_us/summary-and-cost-of-protection-plans-or-canada-guests-rknlSEeNq.md">Turo, bảo hiểm Canada</a> ·
-   <a href="https://www.groupon.com/coupons/blog/turo-insurance-protection-plans-explained">Groupon, giá gói Turo</a> ·
-   <a href="https://www.metro.ca/epicerie-en-ligne">Metro</a> ·
-   Airbnb, Kayak và Metro, xem ngày 13/12/2026; phần mùa đông, chỗ ở khác và hoạt động ở Cantons xem ngày 14/12/2026; chỗ chơi, mua sắm, ngắm cảnh quanh Granby, giá Turo và dự báo thời tiết xem ngày 15/12/2026.</p>
+   <a href="https://www.cinemaclock.com/cinemas/cinema-elysee">CinemaClock, Cinéma Élysée</a> ·
+   <a href="https://www.galeriesdegranby.com/">Galeries de Granby</a> ·
+   <a href="https://musee-du-chocolat.com/en/18-opening-hours">Musée du chocolat</a> ·
+   <a href="https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries">Québec.ca, giờ mở cửa ngày lễ</a> ·
+   <a href="https://www.timeanddate.com/sun/canada/montreal?month=12">timeanddate, giờ mặt trời</a> ·
+   <a href="https://open-meteo.com/">Open-Meteo</a> ·
+   <a href="https://www.metro.ca/epicerie-en-ligne">Metro</a>.
+   Nhà, Balnea và dự báo xem ngày 18/12/2026; giá Metro ngày 13/12; chỗ chơi quanh Granby ngày 15/12.</p>
  </div>
 </section>
 
 <script>
 {
-const $=id=>document.getElementById(id);
-let N=5;const TI={tk:'Tiết kiệm',v:'Vừa',tm:'Thoải mái'};
-const PL={lau:{n:'Laurentides',s:'Chertsey, khoảng 1 giờ 15',gas:30,c:'--red'},est:{n:"Cantons-de-l'Est",s:'khoảng 1 giờ',gas:45,c:'--blu'},ott:{n:'Ottawa, Gatineau',s:'khoảng 2 giờ',gas:65,c:'--grn'}};
-const VAN7=['Minivan 7 chỗ trên Turo (Dodge Grand Caravan), nhận ngày 24, giá $193 cộng bảo hiểm ước tính',240,1.4];
-const CARN={5:{tk:['Avis trung tâm, Nissan Kicks (SUV nhỏ, hơi chật cho 5), nhận ngày 24',214,1],v:['Avis trung tâm, Ford Escape (SUV vừa), nhận ngày 24',252,1.15],tm:['Minivan 7 chỗ trên Turo, nhận sáng 25, giá $264–268 cộng bảo hiểm ước tính',330,1.4]},
- 7:{tk:VAN7,v:VAN7,tm:['Enterprise, boul. Métropolitain Est: Chrysler Pacifica (minivan 7 chỗ), nhận ngày 24, hủy miễn phí trước 48 giờ',457,1.4]}};
-const SPA={lau:81,est:63,ott:123},PLAY=(p,t)=>t=='tk'?30:30+SPA[p],OUT={tk:0,v:25,tm:40};
-const DO={
- lau:{tk:"Hot tub ở nhà, trượt phao Glissades des Pays-d'en-Haut (khoảng 45 phút từ chỗ ở)",v:'Thêm Strøm spa nordique ngày 26, trưa ăn ở quán',tm:'Chalet rộng hơn, minivan, bữa trưa sang hơn'},
- est:{tk:'Hot tub và sauna ở nhà, đi bộ ở Bromont hoặc hồ Boivin',v:'Thêm Balnea spa 11:00–13:00 ngày 26, trưa ăn ở quán',tm:'Minivan rộng hơn, bữa trưa sang hơn'},
- ott:{tk:'Winter Lights trên Parliament Hill, Gatineau Park, ByWard Market',v:'Thêm Nordik Spa sáng 26, trưa ăn ở quán',tm:'Ở cabin cạnh Nordik, minivan, bữa trưa sang hơn'}};
-const DO7={lau:{tm:'Xe Enterprise (hủy miễn phí trước 48 giờ), bữa trưa sang hơn'},
-ott:{tm:'Ở cabin cạnh Nordik, xe Enterprise, bữa trưa sang hơn'},
-est:{tk:'Đi bộ ở Bromont hoặc Sutton, dạo làng Dunham',tm:'Ở condo Bromont có hot tub chung, xe Enterprise, bữa trưa sang hơn'}};
-const DOx=(p,k)=>(N==7&&DO7[p]&&DO7[p][k])||DO[p][k];
-const CHANT={n:'Le Chantelois (Chalet Club)',w:'Chertsey, bên hồ Lac Désert, khoảng 1 giờ 15 từ Montreal',id:'46352827',p:531,r:'4.7 (132)',x:'Hot tub và sauna riêng, lò sưởi · 2 phòng ngủ, 3 giường · 2 phòng tắm · tối đa 5 khách · hủy miễn phí trước 24/12',h:1};
-const AUCALM={n:'Chalet AuCalm',w:'Chertsey (Lanaudière, cạnh Laurentides), khoảng 1 giờ 15',id:'999570024986467830',p:1003,r:'4.83 (54)',x:'Spa (hot tub), lò sưởi, ra được hồ · 3 phòng ngủ, 6 giường · 2 phòng tắm · không hoàn tiền sau 24 giờ',h:1};
-const CABIN={n:'Cabin ven sông cạnh Nordik Spa',w:'Chelsea, khoảng 17 phút tới Ottawa',id:'13784480',p:769,r:'4.52 (62)',x:'Lò sưởi củi · 5 phòng ngủ, 6 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12 · không có hot tub'};
-const PORTE={n:"Porte de l'Estrie",w:'Granby, gần Bromont, khoảng 1 giờ từ Montreal',id:'1650148960514640327',p:500,r:'4.91 (22)',x:'Hot tub và sauna · 2 phòng ngủ, 3 giường · 2 phòng tắm · hủy miễn phí trước 20/12',h:1};
-const S5={
-lau:{tk:{...CHANT,a:'Lakefront Chalet ở Brownsburg-Chatham rẻ hơn ($481), nhưng trang Airbnb ghi không có sưởi và nước nóng, không hợp mùa đông.'},
- v:{...CHANT,a:'Cùng chỗ với mức tiết kiệm, thêm spa Strøm.'},
- tm:{...AUCALM,p:928,a:'Rộng hơn: 3 phòng ngủ, 6 giường. Giá cho 5 người xem lại ngày 14/12.'}},
-est:{tk:{...PORTE,a:'Xem lại ngày 14/12: còn trống đêm 25, giá giảm từ $523 còn $500. Trên Airbnb và Vrbo, đây là chỗ duy nhất trong tầm giá vừa có hot tub riêng vừa có sauna. Các chỗ khác ở Cantons, có địa chỉ và giá, xem <a href="#thaythe">ngay bên dưới</a>.'},
- v:{...PORTE,a:'Nhà rộng hơn: Dunham Wine Route $570, 4 phòng ngủ, 2 phòng tắm, ★4.5 (10), không có hot tub.'},
- tm:{...PORTE,a:'Gần đồi trượt Sutton: condo #14 hoặc #15 ở Sutton $641, hot tub dùng chung, không có sauna.'}},
-ott:{tk:{n:'Căn 3 phòng ngủ gần bệnh viện Ottawa General',w:'Ottawa, khoảng 10 phút lái tới trung tâm',id:'1412078110322473314',p:365,r:'4.56 (95)',x:'5 khách · 3 phòng ngủ, 3 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12',a:'Hoặc căn tầng hầm 3 phòng ngủ ở Ottawa $384, ★4.76 (103), không hoàn tiền sau 24 giờ.'},
- v:{n:'Căn 3 phòng ngủ mới sửa, có chỗ đậu xe',w:'Trung tâm Ottawa, gần ByWard Market',id:'1137622854528008870',p:618,r:'4.59 (128)',x:'3 phòng ngủ, 3 giường · 1 phòng tắm · hoàn một phần nếu hủy trước 18/12',a:'Muốn ở trong rừng: chalet trên khu đất 33 mẫu ở Val-des-Monts $607, ★4.91 (136), 2 phòng tắm, khoảng 35 phút tới Ottawa.'},
- tm:{...CABIN,a:'Hai chỗ có hot tub gần Ottawa (cabin Edelweiss, nhà ở Chelsea) không cho đặt 1 đêm 25/12.'}}};
-const DUNHAM={n:'Nhà ở Dunham',w:'Dunham, đường rượu vang, khoảng 1 giờ 15 từ Montreal',id:'1534064424412515768',p:701,r:'4.5 (10)',x:'10 khách · 4 phòng ngủ, 8 giường · 2 phòng tắm · hoàn một phần nếu hủy trước 18/12 · không có hot tub'};
-const S7={
-lau:{tk:{...AUCALM,a:'Cho 7 người, đêm 25 chỉ còn chỗ này vừa đặt được vừa có máy báo CO. Rẻ hơn: 2 lều yurt ở Sainte-Agathe $526, không có điện lưới (đèn năng lượng mặt trời, lò củi), chỉ có toilet, không hợp mùa đông.'},
- v:{...AUCALM,a:'Cùng chỗ với mức tiết kiệm: không còn chỗ nào khác cho 7 người.'},
- tm:{...AUCALM,a:'Cùng chỗ với mức vừa; khác ở xe Enterprise (hủy miễn phí) và bữa trưa sang hơn.'}},
-est:{tk:{...DUNHAM,a:"Porte de l'Estrie (có hot tub, sauna) chỉ nhận tối đa 6 khách."},
- v:{...DUNHAM,a:'Cùng nhà với mức tiết kiệm, thêm Balnea spa.'},
- tm:{n:'Condo 302, Bromont',w:'Bromont, gần đồi trượt tuyết, khoảng 1 giờ từ Montreal',id:'1566798130431272421',p:1359,r:'4.89 (18)',x:'Hot tub dùng chung (theo giờ mở) · 5 phòng ngủ, 6 giường · 1,5 phòng tắm · không hoàn tiền sau 24 giờ',h:2,a:'Rẻ hơn, hoàn một phần trước 18/12: Chalet Le Champêytr ở Sutton $1,179, hot tub dùng chung, nhưng chỉ 4 giường.'}},
-ott:{tk:{n:'Căn tầng hầm 3 phòng ngủ ở Gatineau',w:'Gatineau, gần sân bay Gatineau, khoảng 20 phút tới trung tâm Ottawa',id:'1335814380014637140',p:524,r:'4.91 (96)',x:'9 khách · 3 phòng ngủ, 4 giường · 1 phòng tắm · không hoàn tiền sau 24 giờ',a:'Hai căn ở Ottawa của bản 5 người chỉ nhận tối đa 5–6 khách.'},
- v:{n:'Nhà 3 phòng ngủ ở Hull, có chỗ đậu xe',w:'Gatineau (Hull), qua cầu là tới trung tâm Ottawa',id:'1799080975763712210',p:771,r:'4.83 (6)',x:'10 khách · 3 phòng ngủ, 6 giường · 1,5 phòng tắm · hủy miễn phí trước 24/12 · mới, ít đánh giá'},
- tm:{...CABIN,a:'Giá cho 7 người không đổi so với 5 người.'}}};
-const SN={5:S5,7:S7};
+const $=id=>document.getElementById(id),N=6;
+const H={coz:{n:'Cozyvibe, Orford',stay:340,gas:55},gra:{n:"Porte de l'Estrie, Granby",stay:592,gas:36}};
 const FOOD=[
- ['Trưa 25: sandwich mang theo',[['Bánh mì sandwich, 675 g',5.89,6],['Jambon Forêt-Noire, 150 g',8.29,3],['Chips, 200 g',4.00,3,'',1],['Nước ngọt, 2 L',2.40,3,'',1],['Clémentines, túi 3 lb',7.99,5]]],
- ['Tối 25: lẩu Noël',[['Bò thái lát cho lẩu, 300 g',9.99,2],['Nước lẩu, 1,1 L',5.99,2],['Bok choy nhỏ, 227 g',4.99,2],['Nấm thái lát, 227 g',3.49,2],['Cải thảo, 1 cây',5.71,4],['Đậu hũ, 400 g',3.99,4],['Bún gạo, 400 g',2.99,4],['Sốt hoisin, 355 mL',5.79,8],['Tôm, 340 g',10.99,4,'x'],['Bánh bûche de Noël, 600 g',15.99,6,'x']]],
- ['Sáng 26: brunch tự nấu',[['Trứng, 18 quả',6.29,6],['Bacon, 500 g',10.99,5],['Bột crêpe, 905 g',5.99,6],['Bơ, 454 g',6.49,8],['Nước cam, 1,36 L',3.94,3],['Cà phê xay, 340 g',12.49,6],['Siro phong, 540 mL',9.99,6,'x']]],
- ['Bia, vang (mức thoải mái)',[['Bia, thùng 24 lon (gồm thuế, vỏ)',42.56,6,'a'],['Vang đỏ SAQ',12.00,2,'a']]]];
-const inc=(f,t)=>!(f=='x'&&t=='tk')&&!(f=='a'&&t!='tm');
-const food=t=>{let g=0;for(const[,it]of FOOD)for(const[,p,k,f,tx]of it)if(inc(f,t))g+=Math.ceil(N/k)*p*(tx?1.14975:1);return g};
-const money=v=>'$'+Math.round(v).toLocaleString('en-US');
-const cents=v=>'$'+v.toFixed(2);
-const cost=(p,t)=>{const s=SN[N][p][t],c=CARN[N][t],gas=PL[p].gas*c[2],fd=food(t)/N;return{s,c,gas,stay:s.p/N,car:c[1]/N,gasp:gas/N,cho:fd,out:OUT[t],choi:PLAY(p,t),tot:Math.round((s.p+c[1]+gas)/N+fd+OUT[t]+PLAY(p,t))}};
-const range=t=>{const v=Object.keys(PL).map(p=>cost(p,t).tot);return[Math.min(...v),Math.max(...v)]};
-function header(){const a=range('tk'),b=range('v'),c=range('tm');
- $('h1').textContent=`Noël 25–26/12, ${N} người, Linh lái: khoảng $${a[0]}–${a[1]} mỗi người`;
- $('lead1').textContent=`Đó là mức tiết kiệm cho 1 đêm, đã gồm chỗ ở, xe thuê trong phố Montreal, xăng, đi chợ và tiền chơi. Mức vừa khoảng $${b[0]}–${b[1]}, mức thoải mái khoảng $${c[0]}–${c[1]}.`;
- const f=[food('tk'),food('tm')].map(g=>Math.round(g/N));$('fh2').textContent=`Tiền ăn: đi chợ khoảng $${f[0]}–${f[1]} mỗi người`;}
-let st={p:'ott',t:'tk',n:5};
-try{const v=JSON.parse(localStorage.getItem('noel26-1n')||'{}');if(PL[v.p])st.p=v.p;if(TI[v.t])st.t=v.t;if(v.n==7)st.n=7}catch(e){}
-{const q=new URLSearchParams(location.search).get('n');if(q=='5'||q=='7')st.n=+q}
-const save=()=>{try{localStorage.setItem('noel26-1n',JSON.stringify(st))}catch(e){}};
-function matrix(){
- let h='<div class="hd hd0"></div>'+Object.values(TI).map(t=>`<div class="hd">${t}</div>`).join('');
- for(const p in PL){h+=`<div class="pl ${p}">${PL[p].n}<small>${PL[p].s} từ Montreal</small></div>`;
-  for(const t in TI){const x=cost(p,t);h+=`<button type="button" class="cell ${p}" data-p="${p}" data-t="${t}" aria-pressed="${st.p==p&&st.t==t}"><b>${money(x.tot)}</b><span>${x.s.n}${x.s.h?(x.s.h==2?' · hot tub chung':' · hot tub'):''}</span></button>`}}
- $('mx').innerHTML=h;
-}
-function detail(){
- const p=st.p,t=st.t,x=cost(p,t),s=x.s;
- const rows=[['Chỗ ở',x.stay],['Xe',x.car],['Xăng',x.gasp],['Đi chợ',x.cho],['Ăn ngoài',x.out],['Chơi',x.choi]];
- const url=`https://www.airbnb.ca/rooms/${s.id}?adults=${N}&check_in=2026-12-25&check_out=2026-12-26`;
- $('det').style.setProperty('--pc',`var(${PL[p].c})`);
- $('det').innerHTML=`<div><h3 style="color:var(${PL[p].c})">${PL[p].n} · ${TI[t]}</h3><p class="big" style="color:var(${PL[p].c})">${money(x.tot)}<small> / người</small></p>`+
-  rows.map(r=>`<div class="row"><span>${r[0]}</span><span class="tr"><i style="width:${(r[1]/x.tot*100).toFixed(1)}%"></i></span><b>${money(r[1])}</b></div>`).join('')+
-  `<p class="alt" style="margin-top:10px">Cả nhóm: ${money(x.tot*N)}</p></div>`+
-  `<div class="stay"><p class="lbl">Chỗ ở, đêm 25/12</p><a href="${url}">${s.n}</a><p>${s.w} · ${money(s.p)} cho 1 đêm · ★ ${s.r}</p><p>${s.x} · có máy báo CO</p>${s.a?`<p class="alt">${s.a}</p>`:''}`+
-  `<p class="lbl" style="margin-top:14px">Xe</p><p>${x.c[0]}: tính ${money(x.c[1])}; xăng khoảng ${money(x.gas)}</p>`+
-  `<p class="lbl" style="margin-top:14px">Chơi</p><p>${DOx(p,'tk')}${t!='tk'?'. '+DOx(p,'v'):''}${t=='tm'?'. '+DOx(p,'tm'):''}.</p></div>`;
-}
-const OUTD={tk:'không ăn ngoài',v:'trưa ngày 26 ở quán',tm:'trưa ngày 26, quán sang hơn'};
+ ['Trưa 26: sandwich mang theo',[['Bánh mì sandwich, 675 g',5.89,6],['Jambon Forêt-Noire, 150 g',8.29,3],['Chips, 200 g',4.00,3,'',1],['Nước ngọt, 2 L',2.40,3,'',1],['Clémentines, túi 3 lb',7.99,5]]],
+ ['Tối 26: lẩu Noël',[['Bò thái lát cho lẩu, 300 g',9.99,2],['Nước lẩu, 1,1 L',5.99,2],['Bok choy nhỏ, 227 g',4.99,2],['Nấm thái lát, 227 g',3.49,2],['Cải thảo, 1 cây',5.71,4],['Đậu hũ, 400 g',3.99,4],['Bún gạo, 400 g',2.99,4],['Sốt hoisin, 355 mL',5.79,8],['Tôm, 340 g',10.99,4,'them'],['Bánh bûche de Noël, 600 g',15.99,6,'them']]],
+ ['Sáng 27: brunch tự nấu',[['Trứng, 18 quả',6.29,6],['Bacon, 500 g',10.99,5],['Bột crêpe, 905 g',5.99,6],['Bơ, 454 g',6.49,8],['Nước cam, 1,36 L',3.94,3],['Cà phê xay, 340 g',12.49,6],['Siro phong, 540 mL',9.99,6,'them']]],
+ ['Bia, vang',[['Bia, thùng 24 lon (gồm thuế, vỏ)',42.56,6,'bia'],['Vang đỏ SAQ',12.00,2,'bia']]]];
+const cost=([,p,k,,tx])=>Math.ceil(N/k)*p*(tx?1.14975:1);
+const sumF=f=>{let g=0;for(const[,it]of FOOD)for(const x of it)if((x[3]||'')==f)g+=cost(x);return g};
+const BASEF=sumF(''),ADD={zoo:(140+34.99)*1.14975/N,park:10,spa:65*1.14975,out:25,them:sumF('them')/N,bia:sumF('bia')/N};
+const NAME={zoo:'Zoo',park:'Công viên',spa:'Balnea',out:'Trưa ở quán',them:'Món thêm',bia:'Bia, vang'};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US'),cents=v=>'$'+v.toFixed(2);
+let st={h:'coz',on:{zoo:1}};
+try{const v=JSON.parse(localStorage.getItem('noel26-v3')||'{}');if(H[v.h])st.h=v.h;if(v.on)st.on=v.on}catch(e){}
+const save=()=>{try{localStorage.setItem('noel26-v3',JSON.stringify(st))}catch(e){}};
+const total=h=>{let t=(H[h].stay+H[h].gas+BASEF)/N;for(const k in ADD)if(st.on[k])t+=ADD[k];return t};
+function render(){
+ const h=H[st.h],rows=[['Chỗ ở',h.stay/N],['Xăng góp cho Quân',h.gas/N],['Đi chợ',BASEF/N]];
+ for(const k in ADD)if(st.on[k])rows.push([NAME[k],ADD[k]]);
+ const t=total(st.h),o=st.h=='coz'?'gra':'coz',d=total(o)-t;
+ $('thead').textContent=`${h.n}: mỗi người`;
+ $('tot').innerHTML=`${money(t)}<small> / người</small>`;
+ $('rows').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><span class="tr"><i style="width:${(r[1]/t*100).toFixed(1)}%"></i></span><b>${money(r[1])}</b></div>`).join('');
+ $('grp').textContent=`Cả nhóm: ${money(t*N)}. ${H[o].n}: ${money(total(o))} mỗi người (${d>0?'đắt hơn':'rẻ hơn'} ${money(Math.abs(d))}).`;
+ for(const i of $('add').querySelectorAll('input'))i.checked=!!st.on[i.dataset.k];
+ for(const s of $('add').querySelectorAll('.v'))s.textContent='+'+money(ADD[s.dataset.v]);
+ for(const b of $('seg').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.h==st.h);
+ for(const e of document.querySelectorAll('.h-coz'))e.hidden=st.h!='coz';
+ for(const e of document.querySelectorAll('.h-gra'))e.hidden=st.h!='gra';
+ const c=total('coz'),g=total('gra');
+ $('h1').textContent=`Noël 26–27/12 · 6 người · Quân lái · khoảng ${money(c)} mỗi người`;
+ $('lead1').textContent=`Một đêm ở condo Cozyvibe, Orford (Cantons-de-l'Est), có hot tub dùng chung. Ngày 26 ghé Zoo de Granby trên đường đi; ngày 27 đi bộ ở Mont-Orford, ăn trưa ở Magog. Quân lái xe nhà, không thuê xe. Dự phòng: nhà Porte de l'Estrie ở Granby, khoảng ${money(g)} mỗi người, không có hot tub mùa đông.`;
+ renderFood()}
 function renderFood(){
- const t=st.t,g=food(t),per=g/N;
- $('fhead').textContent=`${N} người, mức ${TI[t].toLowerCase()}: tiền ăn mỗi người`;
- $('fper').innerHTML=`${money(per+OUT[t])}<small> / người</small>`;
- $('frows').innerHTML=[['Đi chợ cả nhóm',money(g)],['Đi chợ, chia mỗi người',money(per)],['Ăn ngoài mỗi người ('+OUTD[t]+')',money(OUT[t])]].map(r=>`<div class="fi"><span>${r[0]}</span><span></span><span>${r[1]}</span></div>`).join('');
- const grp=([name,it])=>{let sub=0;const rows=it.map(([nm,p,k,f,tx])=>{const q=Math.ceil(N/k),c=q*p*(tx?1.14975:1),on=inc(f,t);if(on)sub+=c;return `<div class="fi${on?'':' off'}"><span>${nm}</span><span>×${q}</span><span>${cents(c)}</span></div>`}).join('');return `<div class="day"><h4>${name}</h4>${rows}<div class="fi tot"><span>Cộng</span><span></span><span>${cents(sub)}</span></div></div>`};
- $('flist').innerHTML=`<div>${FOOD.slice(0,2).map(grp).join('')}</div><div>${FOOD.slice(2).map(grp).join('')}</div>`;
-}
-const CARS={5:[['Turo: sedan (Forte, Corolla, Jetta)',134,150,1],['Turo: SUV (CX-5, RAV4, Rogue)',169,188,1],['Avis trung tâm: Nissan Kicks, 24→26',214,214],['Avis trung tâm: Ford Escape, 24→26',252,252],['Turo: minivan 7 chỗ, 25→26',264,268,1]],
- 7:[['Turo: Dodge Grand Caravan, 24→26',193,193,1],['Turo: minivan 7 chỗ khác, 24→26',246,381,1],['Turo: minivan 7 chỗ, 25→26',264,268,1],['Enterprise Métropolitain Est: Chrysler Pacifica, 24→26',457,457]]};
-function cars(){const L=CARS[N],mx=Math.max(...L.map(c=>c[2]));
- $('cars').innerHTML=L.map(c=>`<div class="grp"><span class="lab">${c[0]}</span><div class="b"><i style="width:calc((100% - 10em)*${(c[2]/mx).toFixed(3)})"></i>${c[1]===c[2]?money(c[1]):money(c[1])+'–'+c[2]}${c[3]?' + bảo hiểm':''}</div></div>`).join('')}
-function render(){N=st.n;
- for(const e of document.querySelectorAll('.n5'))e.hidden=N!=5;
- for(const e of document.querySelectorAll('.n7'))e.hidden=N!=7;
- for(const e of document.querySelectorAll('.nN'))e.textContent=N;
- for(const e of document.querySelectorAll('.nK'))e.textContent=N-1;
- for(const b of $('seg').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.n==N);
- header();matrix();detail();renderFood();cars()}
-$('mx').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b)return;st.p=b.dataset.p;st.t=b.dataset.t;save();render();const nb=$('mx').querySelector(`[data-p="${st.p}"][data-t="${st.t}"]`);nb&&nb.focus({preventScroll:true})});
-$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.n=+b.dataset.n;save();render()});
+ const on=f=>!f||st.on[f];let g=0;for(const[,it]of FOOD)for(const x of it)if(on(x[3]))g+=cost(x);
+ $('fh2').textContent=`Đi chợ: khoảng ${money(g/N)} mỗi người`;
+ $('fper').innerHTML=`${money(g/N)}<small> / người</small>`;
+ $('frows').innerHTML=[['Cả nhóm',money(g)],['Chia mỗi người',money(g/N)]].map(r=>`<div class="fi"><span>${r[0]}</span><span></span><span>${r[1]}</span></div>`).join('');
+ const grp=([name,it])=>{let sub=0;const rows=it.map(x=>{const c=cost(x),q=Math.ceil(N/x[2]),ok=on(x[3]);if(ok)sub+=c;return `<div class="fi${ok?'':' off'}"><span>${x[0]}</span><span>×${q}</span><span>${cents(c)}</span></div>`}).join('');return `<div class="day"><h4>${name}</h4>${rows}<div class="fi tot"><span>Cộng</span><span></span><span>${cents(sub)}</span></div></div>`};
+ $('flist').innerHTML=`<div>${FOOD.slice(0,2).map(grp).join('')}</div><div>${FOOD.slice(2).map(grp).join('')}</div>`}
+$('add').addEventListener('change',e=>{const i=e.target.closest('input');if(!i)return;st.on[i.dataset.k]=i.checked?1:0;save();render()});
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.h=b.dataset.h;save();render()});
 render();
-
-const svg=$('map');
-const P={king:[.10,.84,'Kingston','middle',0,26],ott:[.26,.36,'Ottawa · Gatineau','start',12,-10],mtl:[.70,.58,'Montreal','start',12,-8],lau:[.76,.12,'Laurentides','middle',0,-16],est:[.88,.90,"Cantons-de-l'Est",'end',6,28]};
-const DEST={lau:'#ff8f80',est:'#9cc8ff',ott:'#bdf0d6'};
-const E=[['king','ott','~2h',-10,0,'end',1],['king','mtl','~3h',0,20,'middle',1],['ott','mtl','~2h',0,-10,'middle'],['mtl','lau','~1h15',10,0,'start'],['mtl','est','~1h',10,0,'start']];
-const tree=(x,y,s)=>`<path d="M${x} ${y-22*s}Q${x+3*s} ${y-14*s} ${x+9*s} ${y-8*s}H${x+5*s}Q${x+8*s} ${y-3*s} ${x+12*s} ${y+2*s}H${x-12*s}Q${x-8*s} ${y-3*s} ${x-5*s} ${y-8*s}H${x-9*s}Q${x-3*s} ${y-14*s} ${x} ${y-22*s}Z" fill="#3f9a73"/><path d="M${x} ${y-22*s}Q${x+3*s} ${y-14*s} ${x+9*s} ${y-8*s}H${x+5*s}Q${x+8*s} ${y-3*s} ${x+12*s} ${y+2*s}H${x}Z" fill="#2c7356"/><rect x="${x-1.5*s}" y="${y+2*s}" width="${3*s}" height="${5*s}" fill="#7a5537"/>`;
-function draw(){
- const w=svg.clientWidth||600,h=Math.round(Math.min(380,Math.max(290,w*.68))),px=30,py=34;
- svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.style.height=h+'px';
- const xy=k=>[px+P[k][0]*(w-2*px),py+P[k][1]*(h-2*py)];
- let o='';
- for(const k in DEST)o+=`<circle cx="${xy(k)[0]}" cy="${xy(k)[1]}" r="30" fill="${DEST[k]}" opacity=".18"/>`;
- const[lx,ly]=xy('lau'),[ox,oy]=xy('ott');
- o+=tree(lx+26,ly+14,.8)+tree(lx+42,ly+18,.6)+tree(ox-26,oy-16,.8)+tree(ox-42,oy-12,.6);
- for(const[a,b,,,,,d]of E){const[x1,y1]=xy(a),[x2,y2]=xy(b);o+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"${d?' stroke-dasharray="5 6"':''}/>`}
- for(const[a,b,t,dx,dy,an]of E){const[x1,y1]=xy(a),[x2,y2]=xy(b);o+=`<text x="${(x1+x2)/2+dx}" y="${(y1+y2)/2+dy+4}" text-anchor="${an}" font-size="13" fill="#c8eadb" stroke="#0f4a37" stroke-width="4" paint-order="stroke">${t}</text>`}
- for(const k in P){const[x,y]=xy(k),p=P[k],d=DEST[k];
-  o+=d?`<circle cx="${x}" cy="${y}" r="8" fill="${d}" stroke="#0f4a37" stroke-width="2"/>`:`<circle cx="${x}" cy="${y}" r="6" fill="${k=='king'?'none':'#f2f8f5'}" stroke="#f2f8f5" stroke-width="2.5"/>`;
-  o+=`<text x="${x+p[4]}" y="${y+p[5]}" text-anchor="${p[3]}" font-size="15" font-weight="${d?800:600}" fill="${d||'#f2f8f5'}">${p[2].replace("'","&#39;")}</text>`}
- svg.innerHTML=o;
-}
-const ro=new ResizeObserver(draw);ro.observe(svg);
 }
 </script>
 </body>
