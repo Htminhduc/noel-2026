@@ -57,6 +57,8 @@ h2{font-size:20px;line-height:1.2;margin:0 0 10px}
 input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .prog{font-size:13.5px;color:var(--mute);margin:0 0 4px}
 .alts{margin-top:14px;border-left:4px solid var(--blu);padding:2px 0 2px 14px}.alts .ah{font-weight:700;margin:0 0 4px}.alts ul{margin:0;padding-left:1.1em}.alts li{margin:0 0 4px}.alts b{color:var(--blu)}
+.play{margin-top:30px}.play .g{display:grid;gap:14px 28px}.play h3{font-size:16px;margin:0 0 6px;color:var(--blu)}.play ul{margin:0;padding-left:1.1em}.play li{margin:0 0 6px}
+@media(min-width:760px){.play .g{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .win{margin-top:30px;border-top:2px solid var(--ink);padding-top:16px}
 .win ul{margin:0;padding-left:1.2em}.win li{margin:0 0 6px}
 </style>
@@ -95,7 +97,7 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
  <div class="alts pierre">
   <p class="ah">Dự phòng có hot tub riêng, ngoài Cantons</p>
   <ul>
-   <li><b>$78</b> <a href="https://www.airbnb.ca/rooms/1387169297520461251?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet ở Pierreville</a>: $468, tổng khoảng $159 mỗi người. Hot tub riêng dùng được mùa đông, 3 phòng ngủ, 7 giường, 1 phòng tắm, 5,0 sao. Hủy miễn phí trước 21/12. Từ zoo đi 95 km (tới Orford 50 km).</li>
+   <li><b>$78</b> <a href="https://www.airbnb.ca/rooms/1387169297520461251?adults=6&amp;check_in=2026-12-26&amp;check_out=2026-12-27">Chalet ở Pierreville</a>: $468, tổng khoảng $159 mỗi người. Hot tub riêng dùng được mùa đông, 3 phòng ngủ, 7 giường, 1 phòng tắm, 5,0 sao. Hủy miễn phí trước 21/12. Từ zoo đi 103 km (tới Orford 56 km).</li>
   </ul>
  </div>
  <div class="alts">
@@ -137,10 +139,11 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
    <p class="prog" id="prog"></p>
    <ul class="chk" id="todo">
     <li><label><input type="checkbox" data-k="vin"><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Đọc trả lời của Vincent<small>Hot tub tối 26, việc sửa chữa, sofa bed</small></span></label></li>
-    <li><label><input type="checkbox" data-k="dat"><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Chốt nhà và đặt<small>Cozyvibe, hoặc Granby nếu hot tub không mở. Chọn 6 khách. Chốt cách chia tiền, góp xăng cho Quân</small></span></label></li>
-    <li><label><input type="checkbox" data-k="huy"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Ngày cuối hủy miễn phí<small>Cả hai nhà: hủy trước 21/12</small></span></label></li>
+    <li><label><input type="checkbox" data-k="dat"><span class="d" data-date="2026-12-19">T7 19/12<small></small></span><span class="t">Chốt nhà và đặt<small>Cozyvibe; hot tub không mở thì Granby, hoặc Pierreville nếu vẫn muốn hot tub. Chọn 6 khách. Chốt cách chia tiền, góp xăng cho Quân</small></span></label></li>
+    <li><label><input type="checkbox" data-k="huy"><span class="d" data-date="2026-12-20">CN 20/12<small></small></span><span class="t">Ngày cuối hủy miễn phí<small>Cả ba nhà: hủy trước 21/12</small></span></label></li>
     <li><label><input type="checkbox" data-k="zoo"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Mua vé zoo ngày 26<small>Gói 5 người và 1 vé lẻ. Xem tin tranh chấp lao động trên trang zoo</small></span></label></li>
     <li><label><input type="checkbox" data-k="spa"><span class="d" data-date="2026-12-23">T4 23/12<small></small></span><span class="t">Nếu đi spa: đặt Balnea<small>Chủ nhật 27, 10:00–13:00</small></span></label></li>
+    <li><label><input type="checkbox" data-k="duoc"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nếu ở Cozyvibe: mua vé đi dạo đường đuốc<small>Marais de la Rivière-aux-Cerises, $10 mỗi người, bán trước tới hết 25/12; dùng một tối 26–30/12</small></span></label></li>
     <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Đi chợ và SAQ trước 17:00<small>Ngày 25 đóng; ngày 26 nhiều chỗ chỉ mở từ 13:00</small></span></label></li>
     <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Quân kiểm tra xe<small>Lốp mùa đông, chổi tuyết, nước rửa kính mùa đông</small></span></label></li>
     <li><label><input type="checkbox" data-k="troi"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Xem dự báo thời tiết<small>Có cảnh báo bão tuyết hay mưa băng thì bàn lại</small></span></label></li>
@@ -149,6 +152,39 @@ input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:
    <p class="note">Dấu tích chỉ lưu trên trình duyệt của người đang xem.</p>
   </section>
  </div>
+
+ <section class="play" aria-labelledby="h-play">
+  <h2 id="h-play">Chơi thiên nhiên gần nhà</h2>
+  <div class="g">
+   <div>
+    <h3>Cozyvibe, Orford</h3>
+    <ul>
+     <li><b>Marais de la Rivière-aux-Cerises</b>, 5 phút: đường gỗ qua đầm, miễn phí. Tối 26–30/12, 17:00–21:00 đi dạo giữa khoảng trăm ngọn đuốc, có sô-cô-la nóng, $10.</li>
+     <li><b>Mont-Orford</b>, 5 phút: vòng La Sittelle 3,5 km gần như phẳng, hoặc thuê raquette ($19,50).</li>
+     <li><b>Hồ Memphrémagog</b> ở Magog, 10 phút; làng <b>North Hatley</b> bên hồ Massawippi, 20 phút.</li>
+     <li><b>Gorge de Coaticook</b>, 45 phút: hẻm núi, 7,5 km đường mòn, $10,75; cầu treo đóng mùa đông.</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Nhà Granby</h3>
+    <ul>
+     <li><b>Yamaska</b>, 20 phút: đường La Rivière 2,5 km hoặc La Forestière 5,5 km, đều dễ; mở 9:00–16:00.</li>
+     <li><b>Hồ Boivin</b>, 7 phút: đường mòn quanh hồ và đầm, miễn phí.</li>
+     <li><b>Parc des Sommets</b>, Bromont, 20 phút: đi raquette, có phí vào.</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Pierreville</h3>
+    <ul>
+     <li><b>Hồ Saint-Pierre</b>, 10 phút đi bộ từ nhà; tối có hot tub riêng và lửa trại.</li>
+     <li><b>Đường mòn Tolba</b>, Odanak, 10 phút: 2,2 km rừng ven sông, miễn phí.</li>
+     <li><b>Promenade Rivia</b>, Drummondville, 45 phút: 4,5 km dọc sông.</li>
+     <li><b>Parc écologique Godefroy</b>, Bécancour, 45 phút: rừng và đầm, đường 1–3 km.</li>
+    </ul>
+   </div>
+  </div>
+  <p class="note">Thời gian là lái xe từ nhà, ước tính. Giờ và phí xem ngày 19/12; đường mòn mùa đông tùy tuyết. Chi tiết và link trong bản chi tiết, mục Chơi gần đó.</p>
+ </section>
 
  <section class="win" aria-labelledby="h-win">
   <h2 id="h-win">Mùa đông</h2>
