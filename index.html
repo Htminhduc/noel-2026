@@ -69,6 +69,7 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
 .rows>span{padding:6px 0;border-bottom:1px solid var(--line)}
 .rows>span:nth-child(even){text-align:end;font-weight:800;white-space:nowrap}
 .rows>.tot{font-weight:800;border-bottom:0}
+.pk{margin-top:30px}.pk .two{margin-top:0}.pk h3{font-size:16px;margin:0 0 2px}.pk .chk label{grid-template-columns:22px minmax(0,1fr);padding:8px 2px}.pk .no{margin:16px 0 0;font-size:14.5px}
 .arch{margin-top:30px;border-top:2px solid var(--line);padding-top:10px}
 .arch summary{cursor:pointer;font-size:20px;font-weight:800;line-height:1.25;padding:6px 0;min-height:44px}
 .arch summary small{display:block;font-size:13.5px;font-weight:600;color:var(--mute)}
@@ -97,17 +98,52 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
   <p><a id="chitiet" href="chi-tiet.html">Xem bản chi tiết</a></p>
  </div>
 
+ <section class="pk" id="mangtheo" aria-labelledby="h-pk">
+  <h2 id="h-pk">Đồ mang theo ngày mai (26/12)</h2>
+  <p class="prog" id="prog2"></p>
+  <div class="two">
+   <div>
+    <h3>Mỗi người</h3>
+    <ul class="chk">
+     <li><label><input type="checkbox" data-k="p-boi"><span class="t"><b>Đồ bơi</b>, dép không trơn<small>Hot tub mở 9:00–22:00, cả sáng 27. Đeo kính áp tròng thì mang kính thường</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-khan"><span class="t">Khăn tắm cũ cho hot tub, túi nilon đựng đồ ướt<small>Nhà có khăn tắm, nhưng 6 người dùng chung và không có máy sấy quần áo</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-ao"><span class="t">Áo khoác chắn gió, áo len hoặc nỉ, áo giữ nhiệt<small>Ở zoo cảm giác khoảng −5 tới −1°C; mặc nhiều lớp để cởi bớt khi vào các nhà có sưởi</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-mu"><span class="t">Mũ che tai, găng tay, khăn quàng<small>Gió giật khoảng 50 km/h lúc trưa</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-giay"><span class="t">Giày mùa đông không thấm nước, vớ dày, thêm 1–2 đôi vớ<small>Có đinh bám giày thì mang, cho đường mòn ở Mont-Orford</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-ngu"><span class="t">Đồ ngủ, đồ lót, 1 bộ thay cho ngày 27<small>Đi 1 đêm, mỗi người 1 ba lô nhỏ thôi: cốp còn phải chở đồ ăn</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-rua"><span class="t">Bàn chải, kem đánh răng, <b>dầu gội</b>, đồ skincare<small>Nhà chỉ ghi có xà phòng tắm</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-sac"><span class="t">Sạc điện thoại, pin dự phòng, bình nước<small>Trời lạnh điện thoại tụt pin nhanh</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-the"><span class="t">Thẻ, ít tiền mặt, giấy tờ, thẻ bảo hiểm y tế, thuốc riêng</span></label></li>
+    </ul>
+   </div>
+   <div>
+    <h3>Cả nhóm, chia nhau mang</h3>
+    <ul class="chk">
+     <li><label><input type="checkbox" data-k="g-lanh"><span class="t"><b>Lấy từ tủ lạnh sáng 26:</b> bò, bò cuộn, heo cuộn, cá viên, đậu hũ, rau, nấm, đùi gà, kem chua<small>Cho vào thùng giữ lạnh có đá gel, vì đồ ở trong xe từ 9:30 tới 15:40</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-kho"><span class="t">Nước lẩu, mì, bánh gạo, bột ớt, khoai lang, mứt cam, Tostitos, salsa, hạt hướng dương, quýt<small>Xếp sẵn vào túi tối nay</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-dog"><span class="t"><b>Hotdog trưa 26:</b> xúc xích trong bình giữ nhiệt, 12 bánh mì, tương cà, mù tạt, khăn giấy<small>Xách vào zoo. Phần xúc xích để sáng 27 thì cất thùng lạnh. Chưa có bánh mì thì ghé dépanneur tối nay hoặc sáng mai; không có thì ăn ở Le Marché</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-uong"><span class="t">Bia, Coca; nước cam và cà phê nếu đã mua<small>Bia để ở xe, zoo không cho mang rượu bia. Nhà có máy pha phin giấy, Keurig và Nespresso</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-noi"><span class="t">Nồi lẩu điện, nếu ai có sẵn<small>Chưa rõ nồi fondue của nhà cỡ nào và đun bằng gì, nên có nồi điện cho chắc</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-dua"><span class="t">Đũa, vợt lẩu, hộp hoặc túi zip đựng đồ dư<small>Nhà có nồi, bát đĩa, dao nĩa, khay nướng, dầu, muối, tiêu</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-ve"><span class="t">Vé zoo, 6 vé đường đuốc (PDF) và mã cửa nhà lưu sẵn trong điện thoại<small>Chụp màn hình, phòng khi mất sóng</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-xe"><span class="t"><b>Quân:</b> bằng lái, giấy xe, chổi tuyết, nước rửa kính mùa đông, sạc trên xe<small>Đổ đầy xăng tối nay</small></span></label></li>
+    </ul>
+   </div>
+  </div>
+  <p class="no"><b>Không cần mang</b> (nhà có sẵn): ga giường, chăn gối, khăn tắm, xà phòng, máy sấy tóc, nồi chảo, bát đĩa, board game, bộ sơ cứu. Giày trượt băng cũng để ở nhà, trừ khi Magog báo đường băng trên hồ đã mở.</p>
+ </section>
+
  <div class="two">
   <section aria-labelledby="h-lich">
    <h2 id="h-lich">Lịch di chuyển</h2>
    <div class="tt" role="table" aria-label="Lịch đi về">
-    <div class="d" role="rowheader">T5 24</div><div role="cell"><b>trước 17:00</b></div><div role="cell">Mua nốt bánh mì hotdog, nước cam, cà phê; SAQ nếu muốn vang</div>
-    <div class="d" role="rowheader">T6 25</div><div role="cell">cả ngày</div><div role="cell">Bạn Kingston tới Montreal, ngủ lại. Quân đổ đầy xăng</div>
+    <div class="d" role="rowheader">T6 25</div><div role="cell">cả ngày</div><div role="cell">Bạn Kingston tới Montreal, ngủ lại. Quân đổ đầy xăng. Tối: <a href="#mangtheo">soạn đồ mang theo</a>, mua vé zoo</div>
     <div class="d" role="rowheader">T7 26</div><div role="cell"><b>9:30</b></div><div role="cell">5 người đi xe Quân, rời Montreal theo A10 (khoảng 1 giờ). Trước đó luộc xúc xích, cho vào bình giữ nhiệt</div>
     <div role="cell"></div><div role="cell"><b>11:00–15:00</b></div><div role="cell">Zoo de Granby, trưa ăn hotdog mang theo (zoo cho mang đồ ăn, có lò vi sóng); đổi ý thì ăn ở quán Le Marché trong zoo</div>
     <div role="cell"></div><div role="cell"><b>15:40</b></div><div role="cell">Nhận nhà ở 2240 Chemin du Parc, Orford (40 phút từ zoo; vào được từ 15:00)</div>
-    <div role="cell"></div><div role="cell"><b>tối</b></div><div role="cell">Lẩu, hot tub tới 22:00, 19:00 xem Canadiens gặp Leafs</div>
-    <div role="cell"></div><div role="cell"><b>tối, tùy chọn</b></div><div role="cell">Đi dạo đường đuốc ($10), Spa Nordic Station ở Magog (tới 22:00, $74 + thuế), hoặc trượt băng trên hồ nếu đã mở</div>
+    <div role="cell"></div><div role="cell"><b>17:00</b></div><div role="cell"><b>Đi dạo đường đuốc</b>, đã mua 6 vé: 2 km, khoảng 45 phút, có sô-cô-la nóng, đậu xe miễn phí. <a href="https://www.google.com/maps/search/?api=1&amp;query=69+Chemin+Roy%2C+Magog%2C+QC">69 Chemin Roy, Magog</a>, 5 phút từ nhà (mở tới 21:00)</div>
+    <div role="cell"></div><div role="cell"><b>18:15</b></div><div role="cell">Về nấu lẩu; 19:00 xem Canadiens gặp Leafs; hot tub tới 22:00</div>
+    <div role="cell"></div><div role="cell"><b>tối, tùy chọn</b></div><div role="cell">Spa Nordic Station ở Magog (tới 22:00, $74 + thuế), hoặc trượt băng trên hồ nếu đã mở</div>
     <div class="d" role="rowheader">CN 27</div><div role="cell"><b>8:30</b></div><div role="cell">Nướng lò đùi gà, khoai lang, xúc xích còn lại (khoảng 45 phút); ăn cùng mì và nước lẩu còn dư</div>
     <div role="cell"></div><div role="cell"><b>11:00</b></div><div role="cell">Trả nhà; đi bộ Mont-Orford hoặc trượt băng trên hồ, trưa ở Magog</div>
     <div role="cell"></div><div role="cell"><b>14:30</b></div><div role="cell">Xe lên đường về, tới Montreal khoảng 15:45</div>
@@ -119,13 +155,10 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
    <h2 id="h-han">Hạn chót</h2>
    <p class="prog" id="prog"></p>
    <ul class="chk" id="todo">
-    <li><label><input type="checkbox" data-k="duoc"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Nếu muốn: mua vé đi dạo đường đuốc<small>Marais de la Rivière-aux-Cerises, $10 mỗi người, bán trước tới hết 25/12; dùng một tối 26–30/12</small></span></label></li>
-    <li><label><input type="checkbox" data-k="cho"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Mua nốt trước 17:00: bánh mì<small>Còn: 1 túi 12 bánh mì hotdog (trưa 26), nước cam, cà phê. Đã mua: <s>đồ lẩu (thịt, viên, rau, nấm, đậu hũ, mì, nước lẩu), đùi gà, xúc xích, Coca, bia Heineken, 2 túi quýt, khoai lang, Tostitos và salsa, hạt hướng dương, mứt cam, kem chua</s>. Không cần thêm gia vị. Nhà có nồi fondue chinoise; muốn nấu 2 vị cùng lúc thì mang thêm nồi lẩu điện. Ngày 25 đóng; ngày 26 nhiều chỗ chỉ mở từ 13:00. Giữ hóa đơn</small></span></label></li>
-    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Quân kiểm tra xe<small>Lốp mùa đông, chổi tuyết, nước rửa kính mùa đông</small></span></label></li>
-    <li><label><input type="checkbox" data-k="troi"><span class="d" data-date="2026-12-24">T5 24/12<small></small></span><span class="t">Xem dự báo thời tiết<small>Có cảnh báo bão tuyết hay mưa băng thì bàn lại</small></span></label></li>
+    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-25">T6 25/12<small></small></span><span class="t">Quân kiểm tra xe<small>Lốp mùa đông, chổi tuyết, nước rửa kính mùa đông, đầy xăng</small></span></label></li>
     <li><label><input type="checkbox" data-k="zoo"><span class="d" data-date="2026-12-25">T6 25/12<small></small></span><span class="t">Mua vé zoo online, tối 25<small>Muộn nhất là sáng 26 trước khi đi. Gói 5 người ($140 + thuế), chọn ngày 26/12, trên <a href="https://billets.zoodegranby.com/en/tag/billets-hiver">trang vé</a>. Xem đường và tin trên trang zoo trước, vì vé không hoàn, không đổi</small></span></label></li>
-    <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Xem Québec 511 trước khi đi</span></label></li>
-    <li><label><input type="checkbox" data-k="chia"><span class="d" data-date="2026-12-28">T2 28/12<small></small></span><span class="t">Chia tiền sau chuyến đi<small>Cộng hóa đơn: nhà, xăng cho Quân, đi chợ, vé zoo; chia như gợi ý ở mục Tiền, mỗi người chuyển một lần</small></span></label></li>
+    <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Xem Québec 511 trước khi đi<small>Đêm 25 dưới 0°C nên sáng 26 có thể có băng đen; dọc đường gió giật mạnh</small></span></label></li>
+    <li><label><input type="checkbox" data-k="chia"><span class="d" data-date="2026-12-28">T2 28/12<small></small></span><span class="t">Chia tiền sau chuyến đi<small>Cộng hóa đơn: nhà, xăng cho Quân, đi chợ, vé zoo, vé đường đuốc; chia như gợi ý ở mục Tiền, mỗi người chuyển một lần</small></span></label></li>
    </ul>
    <p class="note">Việc đã xong và hạn đã qua được cất ở <a href="#lichcu">cuối trang</a>. Các ô ở đây chỉ lưu trên trình duyệt của người đang xem.</p>
   </section>
@@ -134,7 +167,7 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
  <section class="play" aria-labelledby="h-play">
   <h2 id="h-play">Chơi gần nhà (Orford, Magog)</h2>
   <ul>
-   <li><b>Marais de la Rivière-aux-Cerises</b>, 5 phút: đường gỗ qua đầm, miễn phí. Tối 26–30/12, 17:00–21:00 đi dạo giữa khoảng trăm ngọn đuốc, có sô-cô-la nóng, $10.</li>
+   <li><b>Marais de la Rivière-aux-Cerises</b>, 5 phút: đường gỗ qua đầm, miễn phí. Tối 26–30/12, 17:00–21:00 đi dạo giữa khoảng trăm ngọn đuốc, có sô-cô-la nóng; đã mua 6 vé, đi tối 26.</li>
    <li><b>Mont-Orford</b>, 5 phút: vòng La Sittelle 3,5 km gần như phẳng, hoặc thuê raquette ($19,50).</li>
    <li><b>Hồ Memphrémagog</b> ở Magog, 10 phút; làng <b>North Hatley</b> bên hồ Massawippi, 20 phút.</li>
    <li><b>Gorge de Coaticook</b>, 45 phút: hẻm núi, 7,5 km đường mòn, $10,75; cầu treo đóng mùa đông.</li>
@@ -148,21 +181,22 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
  <section class="win" aria-labelledby="h-win">
   <h2 id="h-win">Mùa đông</h2>
   <ul>
-   <li><b>Dự báo tối 23/12:</b> 24/12 ấm khoảng 14°C, mưa rải rác cả ngày, gió giật 60–80 km/h; 25/12 mưa chuyển thành tuyết, 1–7 cm; <b>26/12 không mưa</b>, −2 tới +3°C, gió giật 35–55 km/h nên ở zoo thấy lạnh như −5 tới −1°C; 27/12 khô ban ngày, −4 tới +5°C, ít gió. Sáng 26 đường dễ có băng đen. Mang đinh bám giày; đường băng trên hồ khó kịp mở.</li>
+   <li><b>Dự báo tối 25/12:</b> <b>26/12</b> ban ngày không mưa, sáng khoảng −2°C, ở zoo 1 tới 4°C, gió giật 35–55 km/h nên thấy lạnh như −5 tới −1°C; tối ở Orford khoảng 2°C, có thể vài hạt mưa phùn. <b>27/12</b> khô, −3 tới +5°C, ít gió. Gần như không có tuyết trên đất (Orford khoảng 2 cm), nên chắc không cần raquette; đường băng trên hồ khó mở.</li>
    <li>Lốp mùa đông bắt buộc ở Québec từ 1/12. Đổ xăng khi còn nửa bình.</li>
-   <li>Không đi lên mặt băng hồ, sông. Mang giày đi tuyết, áo nhiều lớp, găng, mũ, đinh bám giày, đồ bơi và dép cho hot tub.</li>
+   <li>Không đi lên mặt băng hồ, sông. Quần áo, giày và đồ bơi: xem <a href="#mangtheo">Đồ mang theo</a>.</li>
   </ul>
  </section>
 
  <section class="money" aria-labelledby="h-tien">
   <h2 id="h-tien">Tiền: tính sau chuyến đi</h2>
-  <p>Chưa ai cần chuyển tiền bây giờ. Ai trả khoản chung nào thì giữ hóa đơn; về rồi cộng lại hết và chia, mỗi người chuyển một lần. Gợi ý: nhà và đi chợ chia 6; xăng và vé zoo chia cho 5 người đi xe. Nhóm tự chốt cách chia.</p>
+  <p>Chưa ai cần chuyển tiền bây giờ. Ai trả khoản chung nào thì giữ hóa đơn; về rồi cộng lại hết và chia, mỗi người chuyển một lần. Gợi ý: nhà, đi chợ và vé đường đuốc chia 6; xăng và vé zoo chia cho 5 người đi xe. Nhóm tự chốt cách chia.</p>
   <div class="rows">
    <span>Nhà (cả nhóm $339,48, đã trả lúc đặt), chia 6</span><span>$57</span>
    <span>Đi chợ (gồm bia), chia 6</span><span>khoảng $41</span>
    <span>Xăng góp cho Quân (ước tính), chia 5 người đi xe</span><span>khoảng $18</span>
    <span>Vé zoo (gói 5 người), chia 5</span><span>khoảng $32</span>
-   <span class="tot">Mỗi người, ước tính</span><span class="tot">khoảng $148</span>
+   <span>Vé đường đuốc (6 vé, $60, đã mua), chia 6</span><span>$10</span>
+   <span class="tot">Mỗi người, ước tính</span><span class="tot">khoảng $158</span>
   </div>
   <p class="note">Xăng tính khoảng $0,35 mỗi km, làm tròn lên để tính cả hao mòn xe. Thêm nếu muốn, mỗi người: ăn trưa ở Le Marché thay hotdog khoảng $20 · Balnea spa khoảng $75 hoặc Spa Nordic Station khoảng $85 · trưa ở quán khoảng $25 · phí vào công viên Sépaq khoảng $10 · bánh bûche khoảng $3 · vang khoảng $6.</p>
  </section>
@@ -174,7 +208,9 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
    <li><b>19/12:</b> <s>nhắn Vincent xin trải sẵn hết giường cho 6 người, nhận nhà 15:00</s></li>
    <li><b>20/12:</b> ngày cuối hủy miễn phí; từ 21/12 Cozyvibe không hoàn tiền</li>
    <li><b>23/12:</b> hạn đặt trước Balnea cho chủ nhật 27; giờ muốn đi thì phải xem còn chỗ không</li>
-   <li><b>24/12:</b> <s>mua đồ lẩu</s> ở Newon và Metro</li>
+   <li><b>24/12:</b> <s>mua đồ lẩu</s> ở Newon và Metro. Còn 12 bánh mì hotdog, nước cam, cà phê: chưa ghi là đã mua</li>
+   <li><b>25/12:</b> <s>mua vé đi dạo đường đuốc</s>: 6 vé người lớn, $60, tối 26/12</li>
+   <li><b>24/12:</b> xem lại dự báo; bản mới tối 25/12 ở mục Mùa đông</li>
   </ul>
  </details>
  <details class="arch">
@@ -228,8 +264,9 @@ for(const d of box.querySelectorAll('.d')){const s=d.querySelector('small');
  const n=Math.round((new Date(d.dataset.date+'T00:00')-today)/864e5);
  s.textContent=n>1?`còn ${n} ngày`:n==1?'ngày mai':n==0?'hôm nay':'đã qua';if(n<=1)s.classList.add('soon')}
 const prog=()=>{const all=[...box.querySelectorAll('input')],done=all.filter(i=>i.checked).length;document.getElementById('prog').textContent=`Đã xong ${done}/${all.length}`};
-for(const i of box.querySelectorAll('input:not([disabled])')){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog()})}
-prog();
+const pk=[...document.querySelectorAll('#mangtheo input')],prog2=()=>{document.getElementById('prog2').textContent=`Đã xếp ${pk.filter(i=>i.checked).length}/${pk.length}. Dấu tích chỉ lưu trên máy của bạn.`};
+for(const i of [...box.querySelectorAll('input:not([disabled])'),...pk]){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog();prog2()})}
+prog();prog2();
 }
 </script>
 </body>
