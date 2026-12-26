@@ -374,7 +374,8 @@ const V={
  walk:{s:['C1','C2','C3','C4','C5'],car:[],bus:[],foot:['WALK']}};
 const sec=document.getElementById('bando'),ul=document.getElementById('stops'),btn=[...sec.querySelectorAll('.mbtn button')];
 const isSun=n=>/[A-E]/.test(n),gm=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
-let map,layer,marks={},cur='all';
+let map,layer,marks={},cur='all',box2=[];
+const fit=()=>{if(box2.length)map.fitBounds(box2,{paddingTopLeft:[cur=='all'?56:62,cur=='all'?50:34],paddingBottomRight:[cur=='all'?56:30,cur=='all'?50:34],animate:false})};
 const dec=s=>{const o=[];let i=0,a=0,b=0;const nx=()=>{let r=0,h=0,c;do{c=s.charCodeAt(i++)-63;r|=(c&31)<<h;h+=5}while(c>31);return r&1?~(r>>1):r>>1};while(i<s.length){a+=nx();b+=nx();o.push([a/1e5,b/1e5])}return o};
 function list(){
  const want=cur=='all'?S.filter(x=>!/^C\d/.test(x[0])):S.filter(x=>V[cur].s.includes(x[0]));ul.textContent='';
@@ -394,7 +395,7 @@ function show(v){
    marks[x[0]]=L.marker(p,{title:x[2],icon:L.divIcon({className:'pin'+(isSun(x[0])?' sun':''),html:x[0],iconSize:[32,32]})}).bindPopup(`<b>${x[1]} · ${x[2]}</b><br>${x[3]}`).addTo(layer)}
   for(const g of c.g||[]){pts.push([g[1],g[2]]);
    L.marker([g[1],g[2]],{title:g[3],icon:L.divIcon({className:'pin grp',html:`${g[0]} · ${g[3]}`,iconSize:[104,32],iconAnchor:[52,g[5]]})}).on('click',()=>show(g[4])).addTo(layer)}
-  map.fitBounds(pts,{padding:v=='all'?[56,50]:[34,34],animate:false})}
+  box2=pts;fit()}
  list()}
 for(const b of btn)b.addEventListener('click',()=>show(b.dataset.v));
 const off=()=>{sec.classList.add('nomap');list()};
@@ -402,7 +403,7 @@ list();
 const css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';css.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';css.crossOrigin='';document.head.append(css);
 const js=document.createElement('script');js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';js.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';js.crossOrigin='';
 js.onerror=off;
-js.onload=()=>{map=L.map('map',{scrollWheelZoom:false,zoomSnap:.25});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);layer=L.layerGroup().addTo(map);show(cur)};
+js.onload=()=>{map=L.map('map',{scrollWheelZoom:false,zoomSnap:.25});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);layer=L.layerGroup().addTo(map);map.on('resize',fit);show(cur)};
 document.head.append(js);
 }
 </script>
