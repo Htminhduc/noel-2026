@@ -74,6 +74,25 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
 .arch summary{cursor:pointer;font-size:20px;font-weight:800;line-height:1.25;padding:6px 0;min-height:44px}
 .arch summary small{display:block;font-size:13.5px;font-weight:600;color:var(--mute)}
 .arch .hs{margin-top:10px}
+.mapsec{margin-top:30px}
+.mbtn{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.mbtn button{font:600 14px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer}
+.mbtn button[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:var(--snow)}
+.mbtn button:focus-visible,.stops button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#map{height:clamp(300px,55vh,440px);border:2px solid var(--line);border-radius:12px;position:relative;z-index:0;background:var(--tint)}
+.leaflet-container{font:14px/1.4 "Be Vietnam Pro",system-ui,sans-serif}
+.pin{display:grid;place-items:center;border-radius:50%;background:#0f4a37;color:#fff;border:2px solid #fff;font-weight:800;font-size:14px;box-shadow:0 1px 4px #0006}
+.pin.sun{background:#cf3426}
+.pin.grp{border-radius:14px;font-size:13px;white-space:nowrap}
+.stops{list-style:none;margin:10px 0 0;padding:0;font-size:15px}
+.stops li{display:grid;grid-template-columns:30px 5.4em minmax(0,1fr) auto;gap:0 10px;align-items:center;border-bottom:1px solid var(--line)}
+.stops .n{width:28px;height:28px;border:0;box-shadow:none;font-size:13px}
+.stops .tm{font-weight:800}
+.stops button{font:inherit;color:inherit;background:none;border:0;padding:10px 0;min-height:44px;text-align:start;cursor:pointer}
+.stops small{display:block;color:var(--mute);font-size:13px}
+.stops a{color:var(--blu);text-underline-offset:3px;padding:12px 0;font-size:14px}
+.mapsec.nomap .mbtn,.mapsec.nomap #map{display:none}
+.mapsec .note a{color:var(--blu);text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -120,14 +139,14 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
    <div>
     <h3>Cả nhóm, chia nhau mang</h3>
     <ul class="chk">
-     <li><label><input type="checkbox" data-k="g-lanh"><span class="t"><b>Lấy từ tủ lạnh sáng 26:</b> bò, bò cuộn, heo cuộn, cá viên, đậu hũ, rau, nấm, đùi gà, kem chua<small>Cho vào thùng giữ lạnh có đá gel, vì đồ ở trong xe từ 9:00 tới khoảng 16:05</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-lanh"><span class="t"><b>Lấy từ tủ lạnh sáng 26:</b> bò, bò cuộn, heo cuộn, cá viên, đậu hũ, rau, nấm, đùi gà, kem chua<small>Cho vào thùng giữ lạnh có đá gel, và nhiều đá, vì đồ ở trong xe từ 9:00 tới khoảng 18:50</small></span></label></li>
      <li><label><input type="checkbox" data-k="g-kho"><span class="t">Nước lẩu, mì, bánh gạo, bột ớt, khoai lang, mứt cam, Tostitos, salsa, hạt hướng dương, quýt<small>Xếp sẵn vào túi tối nay</small></span></label></li>
-     <li><label><input type="checkbox" data-k="g-dog"><span class="t"><b>Hotdog trưa 26:</b> xúc xích trong bình giữ nhiệt, tương cà, mù tạt, khăn giấy<small>6 người, mỗi người 2 cái. Xách vào zoo. Bánh mì mua ở Maxi Granby lúc 10:00. Phần xúc xích để sáng 27 thì cất thùng lạnh</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-dog"><span class="t"><b>Hotdog trưa 26:</b> xúc xích trong bình giữ nhiệt, tương cà, mù tạt, khăn giấy<small>6 người, mỗi người 2 cái. Xách vào zoo. Bánh mì mua ở Maxi Granby. Phần xúc xích để sáng 27 thì cất thùng lạnh</small></span></label></li>
      <li><label><input type="checkbox" data-k="g-uong"><span class="t">Bia, Coca<small>Bia và vang để ở xe, zoo không cho mang rượu bia. Vang mua ở Maxi</small></span></label></li>
      <li><label><input type="checkbox" data-k="g-noi"><span class="t">Nồi lẩu điện, nếu ai có sẵn<small>Chưa rõ nồi fondue của nhà cỡ nào và đun bằng gì, nên có nồi điện cho chắc</small></span></label></li>
      <li><label><input type="checkbox" data-k="g-dua"><span class="t">Đũa, vợt lẩu, hộp hoặc túi zip đựng đồ dư<small>Nhà có nồi, bát đĩa, dao nĩa, khay nướng, dầu, muối, tiêu</small></span></label></li>
-     <li><label><input type="checkbox" data-k="g-ve"><span class="t">Vé zoo, 6 vé đường đuốc (PDF) và mã cửa nhà lưu sẵn trong điện thoại<small>Chụp màn hình, phòng khi mất sóng</small></span></label></li>
-     <li><label><input type="checkbox" data-k="g-xe"><span class="t"><b>Quân:</b> bằng lái, giấy xe, chổi tuyết, nước rửa kính mùa đông, sạc trên xe<small>Đổ đầy xăng tối nay</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-ve"><span class="t">Vé zoo, vé bus, 6 vé đường đuốc (PDF) và mã cửa nhà lưu sẵn trong điện thoại<small>Chụp màn hình, phòng khi mất sóng</small></span></label></li>
+     <li><label><input type="checkbox" data-k="g-xe"><span class="t"><b>Quân:</b> bằng lái, giấy xe, chổi tuyết, nước rửa kính mùa đông, sạc trên xe</span></label></li>
     </ul>
    </div>
   </div>
@@ -137,17 +156,19 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
  <div class="two">
   <section aria-labelledby="h-lich">
    <h2 id="h-lich">Lịch di chuyển</h2>
+   <p class="note" style="margin:0 0 6px">Xem các điểm trên <a href="#bando">bản đồ</a>.</p>
    <div class="tt" role="table" aria-label="Lịch đi về">
     <div class="d" role="rowheader">T7 26</div><div role="cell"><b>8:30</b></div><div role="cell"><b>Bạn đi bus</b> lên chuyến Limocar ở 1717 Berri, xuống <b>Granby lúc 10:20</b>, <a href="https://www.google.com/maps/search/?api=1&amp;query=111+rue+Saint-Charles+Sud%2C+Granby%2C+QC">Couche-Tard, 111 rue St-Charles Sud</a>. Đừng ngồi tới 12:30, đó là Sherbrooke</div>
-    <div role="cell"></div><div role="cell"><b>9:00</b></div><div role="cell">5 người đi xe Quân, rời Montreal theo A10 (khoảng 1 giờ). Trước đó luộc xúc xích, cho vào bình giữ nhiệt</div>
-    <div role="cell"></div><div role="cell"><b>10:00</b></div><div role="cell">Ghé <a href="https://www.google.com/maps/search/?api=1&amp;query=Maxi+320+boulevard+Leclerc+Ouest%2C+Granby%2C+QC">Maxi, 320 boul. Leclerc O, Granby</a>, mở 10:00: 12 bánh mì hotdog, 1 chai vang</div>
-    <div role="cell"></div><div role="cell"><b>10:20</b></div><div role="cell">Quân thả 4 người ở hồ Boivin rồi ra đón bạn đi bus; khoảng 10:40 đủ 6 người</div>
-    <div role="cell"></div><div role="cell"><b>10:40–11:45</b></div><div role="cell"><b>Dạo hồ Boivin</b>, <a href="https://www.google.com/maps/search/?api=1&amp;query=700+rue+Drummond%2C+Granby%2C+QC">700 rue Drummond</a>: đường gỗ qua đầm, tháp ngắm cảnh, cho chim ăn trên tay. Gió quá mạnh thì qua thẳng zoo</div>
+    <div role="cell"></div><div role="cell"><b>9:00</b></div><div role="cell">5 người đi xe Quân, rời Montreal theo A10 (khoảng 1 giờ 10). Trước đó luộc xúc xích, cho vào bình giữ nhiệt</div>
+    <div role="cell"></div><div role="cell"><b>10:10</b></div><div role="cell">Ghé <a href="https://www.google.com/maps/search/?api=1&amp;query=Maxi+320+boulevard+Leclerc+Ouest%2C+Granby%2C+QC">Maxi, 320 boul. Leclerc O, Granby</a>, mở 10:00: 12 bánh mì hotdog, 1 chai vang</div>
+    <div role="cell"></div><div role="cell"><b>10:20</b></div><div role="cell">Trong lúc mua đồ, Quân ra đón bạn đi bus (3 phút từ Maxi), rồi chở 2 lượt sang hồ Boivin</div>
+    <div role="cell"></div><div role="cell"><b>10:45–11:45</b></div><div role="cell"><b>Dạo hồ Boivin</b>, <a href="https://www.google.com/maps/search/?api=1&amp;query=700+rue+Drummond%2C+Granby%2C+QC">700 rue Drummond</a>: đường gỗ qua đầm, tháp ngắm cảnh. Để vài hạt hướng dương không muối trong lòng bàn tay, đứng yên, chim mésange hoang có thể đậu xuống lấy hạt. Gió quá mạnh thì qua thẳng zoo</div>
     <div role="cell"></div><div role="cell"><b>12:00–14:50</b></div><div role="cell"><b>Zoo de Granby, đủ 6 người</b>, tới là ăn trưa: hotdog mang theo (zoo cho mang đồ ăn, có lò vi sóng); đổi ý thì ăn ở quán Le Marché trong zoo</div>
     <div role="cell"></div><div role="cell"><b>14:50</b></div><div role="cell">Quân chở 1 người ra <a href="https://www.google.com/maps/search/?api=1&amp;query=2000+boulevard+Pierre-Laporte%2C+Bromont%2C+QC">bến Bromont, 2000 Pierre-Laporte</a> (khoảng 15 phút) để đi <b>bus 15:45</b>, rồi quay lại zoo đón 4 người, khoảng 15:20</div>
-    <div role="cell"></div><div role="cell"><b>16:05</b></div><div role="cell">5 người tới nhà, 2240 Chemin du Parc, Orford. <b>16:15</b> bus tới <a href="https://www.google.com/maps/search/?api=1&amp;query=2911+chemin+Milletta%2C+Magog%2C+QC">Couche-Tard, 2911 ch. Milletta, Magog</a>, Quân ra đón, 8 phút</div>
-    <div role="cell"></div><div role="cell"><b>17:15</b></div><div role="cell"><b>Đi dạo đường đuốc</b>, đã mua 6 vé: 2 km, khoảng 45 phút, có sô-cô-la nóng, đậu xe miễn phí. <a href="https://www.google.com/maps/search/?api=1&amp;query=69+Chemin+Roy%2C+Magog%2C+QC">69 Chemin Roy, Magog</a>, 5 phút từ nhà, chở 2 lượt (mở tới 21:00)</div>
-    <div role="cell"></div><div role="cell"><b>18:30</b></div><div role="cell">Về nấu lẩu; 19:00 xem Canadiens gặp Leafs; hot tub tới 22:00</div>
+    <div role="cell"></div><div role="cell"><b>16:10</b></div><div role="cell">Quân thả 4 người ở Cherry River, rồi đón bạn đi bus (bus tới <b>16:15</b>) ở <a href="https://www.google.com/maps/search/?api=1&amp;query=2911+chemin+Milletta%2C+Magog%2C+QC">Couche-Tard, 2911 ch. Milletta, Magog</a></div>
+    <div role="cell"></div><div role="cell"><b>16:30–17:30</b></div><div role="cell"><b>Nhà rượu Cherry River</b>, trong nhà thờ cổ hơn 150 năm, <a href="https://www.google.com/maps/search/?api=1&amp;query=120+rue+des+Pins%2C+Magog%2C+QC">120 rue des Pins, Magog</a>: xem lò nấu rượu bằng đồng, nếm thử ở quầy. Đóng cửa thì về nhà ngâm hot tub trước</div>
+    <div role="cell"></div><div role="cell"><b>17:45</b></div><div role="cell"><b>Đi dạo đường đuốc</b>, đã mua 6 vé: 2 km, khoảng 45 phút, có sô-cô-la nóng, đậu xe miễn phí. <a href="https://www.google.com/maps/search/?api=1&amp;query=69+Chemin+Roy%2C+Magog%2C+QC">69 Chemin Roy, Magog</a>, khoảng 5 phút từ Cherry River, chở 2 lượt (mở tới 21:00)</div>
+    <div role="cell"></div><div role="cell"><b>18:50</b></div><div role="cell">Về nhận nhà, 2240 Chemin du Parc, Orford, chở 2 lượt; nấu lẩu; 19:00 xem Canadiens gặp Leafs; hot tub tới 22:00</div>
     <div class="d" role="rowheader">CN 27</div><div role="cell"><b>8:30</b></div><div role="cell">Nướng lò đùi gà, khoai lang, xúc xích còn lại (khoảng 45 phút); ăn cùng mì và nước lẩu còn dư. Hot tub từ 9:00</div>
     <div role="cell"></div><div role="cell"><b>10:40</b></div><div role="cell">Trả nhà (trước 11:00), chở 2 lượt ra trung tâm Magog, mỗi lượt khoảng 10 phút</div>
     <div role="cell"></div><div role="cell"><b>11:15</b></div><div role="cell">Dạo bờ hồ Memphrémagog, 12:15 ăn trưa ở rue Principale</div>
@@ -162,21 +183,38 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
    <h2 id="h-han">Hạn chót</h2>
    <p class="prog" id="prog"></p>
    <ul class="chk" id="todo">
-    <li><label><input type="checkbox" data-k="bus"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Mua vé bus trên <a href="https://limocar.ca/">limocar.ca</a>, trước 8:30 sáng<small>Montréal → Granby 8:30 (từ $22,31) và Bromont (Autoparc 74) → Magog (sortie 115) 15:45 (từ $24,67). Về chủ nhật 27: Magog → Montréal 15:35 (từ $45,58). Giá xem đêm 26/12, có thể chưa gồm thuế</small></span></label></li>
-    <li><label><input type="checkbox" data-k="xe"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Quân kiểm tra xe trước khi đi<small>Lốp mùa đông, chổi tuyết, nước rửa kính mùa đông, đầy xăng</small></span></label></li>
-    <li><label><input type="checkbox" data-k="zoo"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Mua vé zoo online, trước khi đi<small>Gói 5 người ($140) + 1 vé lẻ ($34,99), khoảng $201 gồm thuế, chọn ngày 26/12, trên <a href="https://billets.zoodegranby.com/en/tag/billets-hiver">trang vé</a>. Xem đường và tin trên trang zoo trước, vì vé không hoàn, không đổi</small></span></label></li>
-    <li><label><input type="checkbox" data-k="d511"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Xem Québec 511 trước khi đi<small>Đêm 25 dưới 0°C nên sáng 26 có thể có băng đen; dọc đường gió giật mạnh</small></span></label></li>
-    <li><label><input type="checkbox" data-k="maxi"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Mua nốt ở Maxi Granby, 10:00<small>12 bánh mì hotdog (No Name $2,99), 1 chai vang nắp vặn, 1 gói nhỏ hạt hướng dương không muối cho chim (nếu có). Maxi mở 10:00–22:00. Giữ hóa đơn</small></span></label></li>
-    <li><label><input type="checkbox" data-k="chia"><span class="d" data-date="2026-12-28">T2 28/12<small></small></span><span class="t">Chia tiền sau chuyến đi<small>Cộng hóa đơn: nhà, xăng cho Quân, đi chợ, vé zoo, vé đường đuốc, vé bus Bromont → Magog; chia như gợi ý ở mục Tiền, mỗi người chuyển một lần</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cherry"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Gọi Cherry River sau 9:30: 819 769-3078<small>Hỏi 16:30 còn nếm thử ở quầy không, giá bao nhiêu, có cần đặt cho 6 người không</small></span></label></li>
+    <li class="done"><label><input type="checkbox" checked disabled data-k="bus"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Mua vé bus<small>Montréal → Granby 8:30, Bromont → Magog 15:45, về chủ nhật Magog → Montréal 15:35</small></span></label></li>
+    <li class="done"><label><input type="checkbox" checked disabled data-k="xe"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Quân kiểm tra xe</span></label></li>
+    <li class="done"><label><input type="checkbox" checked disabled data-k="zoo"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Mua vé zoo cho 6 người, ngày 26/12</span></label></li>
+    <li><label><input type="checkbox" data-k="maxi"><span class="d" data-date="2026-12-26">T7 26/12<small></small></span><span class="t">Mua nốt ở Maxi Granby, khoảng 10:10<small>12 bánh mì hotdog (No Name $2,99), 1 chai vang nắp vặn, 1 gói nhỏ hạt hướng dương không muối cho chim (nếu có). Maxi mở 10:00–22:00. Giữ hóa đơn</small></span></label></li>
+    <li><label><input type="checkbox" data-k="chia"><span class="d" data-date="2026-12-28">T2 28/12<small></small></span><span class="t">Chia tiền sau chuyến đi<small>Cộng hóa đơn: nhà, xăng cho Quân, đi chợ, vé zoo, vé đường đuốc, vé bus; chia đều 6, mỗi người chuyển một lần</small></span></label></li>
    </ul>
    <p class="note">Việc đã xong và hạn đã qua được cất ở <a href="#lichcu">cuối trang</a>. Các ô ở đây chỉ lưu trên trình duyệt của người đang xem.</p>
   </section>
  </div>
 
+ <section class="mapsec" id="bando" aria-labelledby="h-map">
+  <h2 id="h-map">Bản đồ lịch trình</h2>
+  <div class="mbtn" role="group" aria-label="Chọn đoạn đường">
+   <button type="button" data-v="all" aria-pressed="true">Cả chuyến</button>
+   <button type="button" data-v="gran" aria-pressed="false">T7: Granby</button>
+   <button type="button" data-v="magog" aria-pressed="false">T7: Magog</button>
+   <button type="button" data-v="sun" aria-pressed="false">Chủ nhật</button>
+  </div>
+  <div id="map" role="region" aria-label="Bản đồ các điểm dừng"></div>
+  <ol class="stops" id="stops"></ol>
+  <p class="note">Nét liền là xe Quân, nét đứt đỏ là bus. Mở cả tuyến trong Google Maps:
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=Montreal%2C+QC&amp;waypoints=Maxi+320+boulevard+Leclerc+Ouest%2C+Granby%2C+QC%7C700+rue+Drummond%2C+Granby%2C+QC&amp;destination=Zoo+de+Granby%2C+QC">sáng 26</a> ·
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=Zoo+de+Granby%2C+QC&amp;waypoints=120+rue+des+Pins%2C+Magog%2C+QC%7C69+Chemin+Roy%2C+Magog%2C+QC&amp;destination=2240+Chemin+du+Parc%2C+Orford%2C+QC">chiều 26</a> ·
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=2240+Chemin+du+Parc%2C+Orford%2C+QC&amp;waypoints=Parc+de+la+Pointe-Merry%2C+Magog%2C+QC%7C4150+rue+Sherbrooke%2C+Magog%2C+QC&amp;destination=2911+chemin+Milletta%2C+Magog%2C+QC">chủ nhật 27</a></p>
+ </section>
+
  <section class="play" aria-labelledby="h-play">
   <h2 id="h-play">Chơi gần nhà (Orford, Magog)</h2>
   <ul>
    <li><b>Marais de la Rivière-aux-Cerises</b>, 5 phút: đường gỗ qua đầm, miễn phí. Tối 26–30/12, 17:00–21:00 đi dạo giữa khoảng trăm ngọn đuốc, có sô-cô-la nóng; đã mua 6 vé, đi tối 26.</li>
+   <li><b>Cherry River</b>, 120 rue des Pins, Magog: nhà rượu gin, vodka, rhum trong nhà thờ cổ; thứ Bảy mở 9:30–19:00, chủ nhật 10:00–18:00. Tham quan có hướng dẫn 1 giờ $20 cộng thuế, chuyến cuối 16:00.</li>
    <li><b>Karting Orford</b>, 4150 rue Sherbrooke, Magog: trong nhà, laser tag $8 một ván, mini-golf $6,50, bowling $38 một giờ mỗi làn; 26 và 27/12 mở 10:00–17:00, vắng thì có thể đóng sớm (819 868-9996).</li>
    <li><b>Le Cep d'Argent</b>, 1257 ch. de la Rivière, Magog: thử vang, ly $7 và $1,50 mỗi vé thử, không cần đặt; 27/12 mở 12:00–15:00 (26/12 đóng). Người lái không uống.</li>
    <li><b>Mont-Orford</b>, 5 phút: vòng La Sittelle 3,5 km gần như phẳng, hoặc thuê raquette ($19,50).</li>
@@ -200,19 +238,17 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
 
  <section class="money" aria-labelledby="h-tien">
   <h2 id="h-tien">Tiền: tính sau chuyến đi</h2>
-  <p>Chưa ai cần chuyển tiền bây giờ. Ai trả khoản chung nào thì giữ hóa đơn; về rồi cộng lại hết và chia, mỗi người chuyển một lần. Gợi ý: nhà, đi chợ, vé zoo, vé đường đuốc và vé bus Bromont → Magog chia 6; xăng chia cho 5 người đi xe; vé bus đi và về Montreal thì bạn đi bus tự trả. Nhóm tự chốt cách chia.</p>
+  <p>Chưa ai cần chuyển tiền bây giờ. Ai trả khoản chung nào thì giữ hóa đơn; về rồi cộng lại hết và chia, mỗi người chuyển một lần. <b>Tất cả khoản chung chia đều 6 người</b>: nhà, đi chợ, xăng, vé bus, vé zoo, vé đường đuốc.</p>
   <div class="rows">
    <span>Nhà (cả nhóm $339,48, đã trả lúc đặt), chia 6</span><span>$57</span>
    <span>Đi chợ (gồm bia, 1 chai vang), chia 6</span><span>khoảng $40</span>
-   <span>Xăng góp cho Quân (ước tính), chia 5 người đi xe</span><span>khoảng $18</span>
+   <span>Xăng góp cho Quân (ước tính, cả nhóm $90), chia 6</span><span>khoảng $15</span>
    <span>Vé zoo (gói 5 người + 1 vé), chia 6</span><span>khoảng $34</span>
-   <span>Vé bus Bromont → Magog, chia 6</span><span>khoảng $4</span>
+   <span>Vé bus (3 chặng, khoảng $93), chia 6</span><span>khoảng $15</span>
    <span>Vé đường đuốc (6 vé, $60, đã mua), chia 6</span><span>$10</span>
-   <span class="tot">Mỗi người đi xe, ước tính</span><span class="tot">khoảng $162</span>
-   <span class="tot">Bạn đi bus (không góp xăng, thêm $68 vé bus đi và về)</span><span class="tot">khoảng $212</span>
+   <span class="tot">Mỗi người, ước tính</span><span class="tot">khoảng $170</span>
   </div>
-  <p class="note"><b>Cách chia đều hơn:</b> gộp xăng và cả ba vé bus rồi chia 6, thì ai cũng khoảng $170.</p>
-  <p class="note">Xăng tính khoảng $0,35 mỗi km, làm tròn lên để tính cả hao mòn xe. Thêm nếu muốn, mỗi người: ăn trưa ở Le Marché thay hotdog khoảng $20 · Balnea spa khoảng $75 hoặc Spa Nordic Station khoảng $85 · trưa ở quán khoảng $25 · phí đường mòn hồ Boivin $7,75 · phí vào công viên Sépaq khoảng $10 · bánh bûche khoảng $3.</p>
+  <p class="note">Xăng tính khoảng $0,35 mỗi km, làm tròn lên để tính cả hao mòn xe. Thêm nếu muốn, mỗi người: ăn trưa ở Le Marché thay hotdog khoảng $20 · Balnea spa khoảng $75 hoặc Spa Nordic Station khoảng $85 · trưa ở quán khoảng $25 · phí đường mòn hồ Boivin $7,75 · nếm rượu ở Cherry River · phí vào công viên Sépaq khoảng $10 · bánh bûche khoảng $3.</p>
  </section>
 
  <details class="arch" id="lichcu">
@@ -281,6 +317,75 @@ const prog=()=>{const all=[...box.querySelectorAll('input')],done=all.filter(i=>
 const pk=[...document.querySelectorAll('#mangtheo input')],prog2=()=>{document.getElementById('prog2').textContent=`Đã xếp ${pk.filter(i=>i.checked).length}/${pk.length}. Dấu tích chỉ lưu trên máy của bạn.`};
 for(const i of [...box.querySelectorAll('input:not([disabled])'),...pk]){i.checked=!!st[i.dataset.k];i.addEventListener('change',()=>{st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}prog();prog2()})}
 prog();prog2();
+}
+</script>
+<script>
+{
+const S=[
+ ['1','8:30 / 9:00','Montréal','Bus 8:30 ở 1717 Berri; xe Quân đi 9:00',45.51693,-73.56352,'1717 rue Berri, Montréal, QC'],
+ ['2','10:10','Maxi Granby','Bánh mì hotdog, vang',45.40905,-72.72711,'Maxi 320 boulevard Leclerc Ouest, Granby, QC'],
+ ['3','10:20','Couche-Tard Granby','Quân đón bạn đi bus',45.39951,-72.73471,'111 rue Saint-Charles Sud, Granby, QC'],
+ ['4','10:45','Hồ Boivin','Dạo đầm, cho chim ăn',45.41314,-72.69154,'700 rue Drummond, Granby, QC'],
+ ['5','12:00','Zoo de Granby','Trưa hotdog, chơi tới 14:50',45.41814,-72.72348,'Zoo de Granby, QC'],
+ ['6','15:45','Bến bus Bromont','1 người đi bus tới Magog',45.33571,-72.70297,'2000 boulevard Pierre-Laporte, Bromont, QC'],
+ ['7','16:15','Couche-Tard Magog','Bus tới, Quân ra đón',45.29130,-72.21351,'2911 chemin Milletta, Magog, QC'],
+ ['8','16:30','Cherry River','Nhà rượu trong nhà thờ cổ',45.26776,-72.15230,'120 rue des Pins, Magog, QC'],
+ ['9','17:45','Đường đuốc','Đã mua 6 vé',45.28290,-72.17925,'69 Chemin Roy, Magog, QC'],
+ ['10','18:50','Cozyvibe','Lẩu, hockey, hot tub',45.30938,-72.16510,'2240 Chemin du Parc, Orford, QC'],
+ ['A','10:40','Cozyvibe','Trả nhà, chở 2 lượt',45.30938,-72.16510,'2240 Chemin du Parc, Orford, QC'],
+ ['B','11:15','Bờ hồ Magog','Dạo hồ, ăn trưa ở rue Principale',45.26781,-72.15995,'Parc de la Pointe-Merry, Magog, QC'],
+ ['C','13:15','Karting Orford','Chọn C hoặc D',45.29797,-72.09889,'4150 rue Sherbrooke, Magog, QC'],
+ ['D','13:15',"Le Cep d'Argent",'Thử vang; chọn C hoặc D',45.29121,-72.05620,'1257 chemin de la Rivière, Magog, QC'],
+ ['E','15:35','Couche-Tard Magog','Bạn đi bus về Montréal',45.29130,-72.21351,'2911 chemin Milletta, Magog, QC']];
+const R={
+ BX:"obytGnx~_M|b@yl@ziAlq@tsAsaDdfBpj@fc@i~Or|IqtNcL_tPuo@o~K`rBg{EugBgwL|sGw{M_]g_FpD}gF|~@}~BzdBu~RdGuiHpVumA{zHqj@_\\m{Fi}@qp@",
+ XVZ:"o~ctGto{zLqEen@lAaRn@y@[wAtBqW|BqFzVoQ~CwK}E_EwQk_@i_@op@kf@i{@yBsBsCY]|t@cBpq@V~q@s@rzBlHr@ZgErAVt@iAzDp@",
+ XG:"o~ctGto{zLe@gGQI|B`[d]jLzExDaAdC|IpHvKqA",
+ ZR:"wwetGjc{zLsLYYfE|mBpl@ra@grAxx@ao@tDgOj@mp@zn@bCjeAgKny@~DbmA|h@v`Aa_@",
+ ZC:"wwetGjc{zLmMlD|mBpl@ra@grAxx@ao@`Fu`AvoDcAbmA|h@~r@gZqHq^~NyoHtiBgcGtXw~On}AanKqOoiGbKqcBkC}uCuTq_D`p@_hExP{_Dfn@ep@|I_]}XopA{L{rHnGwz@|rBsnGh^mi@lCqPcI_E",
+ CM:"wjhsGbhkwLx@bAiB`PJvLgJ~P}GhFwChFcf@pzAcq@pjC{HjP}QtXt@nJM|WaB`D",
+ CAN:"wjhsGbhkwLc@|_@oWt^sn@jsBySaKsRyEyPRIcf@qD{c@dBqNuu@xFyS{DaWzFiYqB",
+ BG:"obytGnx~_M|b@yl@ziAlq@tsAsaDdfBpj@|b@q}Or|I{rNyKmvPuo@o~K`rBg{EugBgwL|sGw{M_]g_FpD}gF|~@}~BzdBu~RdGuiHpVumA{zHqj@m]c{F",
+ RM:"csusGbyvzLwLxCqHq^xNmnHziBsdGtXw~Or}AooKuOahGbKqcBkC}uCuTq_D`p@_hExP{_Dby@kmAcYmsAoH{`I",
+ NHK:"ynpsGpumwLlWtB|W}FjSzDxs@{DxFeFh[uq@fI{EzeBzIiBpMiHvJpKyO@oHuCOdJqo@ysEokHzE_C",
+ KP:"mfnsGzy`wL{E~BkRsa@{|BgyDqo@__AqGmLhBqLaAqLhz@{PzLEdoBxh@jb@`H|\\dPy@lD",
+ PM:"q}lsGzoxvLx@mDvHrEtKrT~YbqC~BtDfWvlBzTxiAmKjGpPf}@nJlT{@la@oD~Hlu@xiAqKht@w^~h@cf@pzAcq@pjCw[zi@d@rc@aB`D"};
+const V={
+ all:{s:[],car:['BX','ZC','CAN'],bus:['BG','RM'],g:[['1',45.51693,-73.56352,'Montréal','gran'],['2–6',45.40,-72.72,'Granby','gran'],['7–10',45.288,-72.17,'Magog','magog']]},
+ gran:{s:['2','3','4','5','6'],car:['BX','XVZ','XG','ZR','ZC'],bus:['BG','RM']},
+ magog:{s:['7','8','9','10'],car:['ZC','CM','CAN'],bus:['RM']},
+ sun:{s:['A','B','C','D','E'],car:['NHK','KP','PM'],bus:['BG','RM']}};
+const sec=document.getElementById('bando'),ul=document.getElementById('stops'),btn=[...sec.querySelectorAll('.mbtn button')];
+const isSun=n=>/[A-E]/.test(n),gm=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+let map,layer,marks={},cur='all';
+const dec=s=>{const o=[];let i=0,a=0,b=0;const nx=()=>{let r=0,h=0,c;do{c=s.charCodeAt(i++)-63;r|=(c&31)<<h;h+=5}while(c>31);return r&1?~(r>>1):r>>1};while(i<s.length){a+=nx();b+=nx();o.push([a/1e5,b/1e5])}return o};
+function list(){
+ const want=cur=='all'?S:S.filter(x=>V[cur].s.includes(x[0]));ul.textContent='';
+ for(const x of want){const li=document.createElement('li');
+  li.innerHTML=`<span class="pin n${isSun(x[0])?' sun':''}">${x[0]}</span><span class="tm">${x[1]}</span><button type="button">${x[2]}<small>${isSun(x[0])?'CN 27':'T7 26'} · ${x[3]}</small></button><a href="${gm(x[6])}">Mở Maps</a>`;
+  li.querySelector('button').addEventListener('click',()=>{if(!map){location.href=gm(x[6]);return}
+   if(!V[cur].s.includes(x[0]))show(Object.keys(V).find(k=>V[k].s.includes(x[0]))||'all');
+   const m=marks[x[0]];if(m)m.openPopup();document.getElementById('map').scrollIntoView({block:'nearest'})});
+  ul.append(li)}}
+function show(v){
+ cur=v;for(const b of btn)b.setAttribute('aria-pressed',b.dataset.v==v);
+ if(map){layer.clearLayers();marks={};const c=V[v],pts=[];
+  for(const k of c.bus)L.polyline(dec(R[k]),{color:'#cf3426',weight:3,dashArray:'6 8',opacity:.85}).addTo(layer);
+  for(const k of c.car)L.polyline(dec(R[k]),{color:'#0f4a37',weight:4,opacity:.8}).addTo(layer);
+  for(const x of S)if(c.s.includes(x[0])){const p=[x[4],x[5]];pts.push(p);
+   marks[x[0]]=L.marker(p,{title:x[2],icon:L.divIcon({className:'pin'+(isSun(x[0])?' sun':''),html:x[0],iconSize:[32,32]})}).bindPopup(`<b>${x[1]} · ${x[2]}</b><br>${x[3]}`).addTo(layer)}
+  for(const g of c.g||[]){pts.push([g[1],g[2]]);
+   L.marker([g[1],g[2]],{title:g[3],icon:L.divIcon({className:'pin grp',html:`${g[0]} · ${g[3]}`,iconSize:[104,32]})}).on('click',()=>show(g[4])).addTo(layer)}
+  map.fitBounds(pts,{padding:v=='all'?[62,40]:[34,34],animate:false})}
+ list()}
+for(const b of btn)b.addEventListener('click',()=>show(b.dataset.v));
+const off=()=>{sec.classList.add('nomap');list()};
+list();
+const css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';css.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';css.crossOrigin='';document.head.append(css);
+const js=document.createElement('script');js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';js.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';js.crossOrigin='';
+js.onerror=off;
+js.onload=()=>{map=L.map('map',{scrollWheelZoom:false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);layer=L.layerGroup().addTo(map);show(cur)};
+document.head.append(js);
 }
 </script>
 </body>
