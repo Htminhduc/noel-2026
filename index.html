@@ -81,11 +81,11 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
 .mbtn button:focus-visible,.stops button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 #map{height:clamp(300px,55vh,440px);border:2px solid var(--line);border-radius:12px;position:relative;z-index:0;background:var(--tint)}
 .leaflet-container{font:14px/1.4 "Be Vietnam Pro",system-ui,sans-serif}
-.pin{display:grid;place-items:center;border-radius:50%;background:#0f4a37;color:#fff;border:2px solid #fff;font-weight:800;font-size:14px;box-shadow:0 1px 4px #0006}
+.pin,.leaflet-marker-icon.pin{display:grid;place-items:center;border-radius:50%;background:#0f4a37;color:#fff;border:2px solid #fff;font-weight:800;font-size:14px;box-shadow:0 1px 4px #0006}
 .pin.sun{background:#cf3426}
-.pin.grp{border-radius:14px;font-size:13px;white-space:nowrap}
+.pin.grp{border-radius:14px;font-size:13px;white-space:nowrap;letter-spacing:0}
 .stops{list-style:none;margin:10px 0 0;padding:0;font-size:15px}
-.stops li{display:grid;grid-template-columns:30px 5.4em minmax(0,1fr) auto;gap:0 10px;align-items:center;border-bottom:1px solid var(--line)}
+.stops li{display:grid;grid-template-columns:30px 3.1em minmax(0,1fr) auto;gap:0 10px;align-items:center;border-bottom:1px solid var(--line)}
 .stops .n{width:28px;height:28px;border:0;box-shadow:none;font-size:13px}
 .stops .tm{font-weight:800}
 .stops button{font:inherit;color:inherit;background:none;border:0;padding:10px 0;min-height:44px;text-align:start;cursor:pointer}
@@ -322,7 +322,7 @@ prog();prog2();
 <script>
 {
 const S=[
- ['1','8:30 / 9:00','Montréal','Bus 8:30 ở 1717 Berri; xe Quân đi 9:00',45.51693,-73.56352,'1717 rue Berri, Montréal, QC'],
+ ['1','9:00','Montréal','Xe Quân đi 9:00; bus đi 8:30 ở 1717 Berri',45.51693,-73.56352,'1717 rue Berri, Montréal, QC'],
  ['2','10:10','Maxi Granby','Bánh mì hotdog, vang',45.40905,-72.72711,'Maxi 320 boulevard Leclerc Ouest, Granby, QC'],
  ['3','10:20','Couche-Tard Granby','Quân đón bạn đi bus',45.39951,-72.73471,'111 rue Saint-Charles Sud, Granby, QC'],
  ['4','10:45','Hồ Boivin','Dạo đầm, cho chim ăn',45.41314,-72.69154,'700 rue Drummond, Granby, QC'],
@@ -339,19 +339,19 @@ const S=[
  ['E','15:35','Couche-Tard Magog','Bạn đi bus về Montréal',45.29130,-72.21351,'2911 chemin Milletta, Magog, QC']];
 const R={
  BX:"obytGnx~_M|b@yl@ziAlq@tsAsaDdfBpj@fc@i~Or|IqtNcL_tPuo@o~K`rBg{EugBgwL|sGw{M_]g_FpD}gF|~@}~BzdBu~RdGuiHpVumA{zHqj@_\\m{Fi}@qp@",
- XVZ:"o~ctGto{zLqEen@lAaRn@y@[wAtBqW|BqFzVoQ~CwK}E_EwQk_@i_@op@kf@i{@yBsBsCY]|t@cBpq@V~q@s@rzBlHr@ZgErAVt@iAzDp@",
- XG:"o~ctGto{zLe@gGQI|B`[d]jLzExDaAdC|IpHvKqA",
- ZR:"wwetGjc{zLsLYYfE|mBpl@ra@grAxx@ao@tDgOj@mp@zn@bCjeAgKny@~DbmA|h@v`Aa_@",
+ XVZ:"o~ctGto{zLe@gGi@wG[_EQiB?EAKi@sG]aGIsBBYR{E`@uFBWBUFi@B]LCJGHMFMBQ@S?MCMEOGKKKBc@b@mGZ{ERiC\\yBv@oCh@_AT[DELKtAgANK@CNKhEmC~ByAJIhD}B|@s@TS`@g@Xo@bAgD`A_EYOQIy@g@k@c@g@g@c@q@Sc@[s@Q]kAcCmAcCISQ[oD{HeDoGIQuD{GkDkGcTa_@CE_CeEi@_AmIgO[g@iCqEa@s@iKsQaDyFu@aAe@a@]Og@O]Ew@CU?I`^Av@C~CCnDIrICtAEfCKrE]nKOfEYpLEtCAbC@`B?lBLlP@zD@dDDzJGvWCrHOpHAh@Av@Af@?^AvCC|DCfD?~@?l@AhK?fOAxB?nHCbLV?fA@b@DD?v@PjBXB[Dg@Di@Dk@Dm@rAVTg@^a@zDp@",
+ XG:"o~ctGto{zLe@gGQIj@fIf@nGf@hG@^`@Lt@VTHlBp@nBn@dDjAfEtAjGvBtBbBZTt@l@BBNLCHs@dBITFDbH`Gp@h@J@PB`BWl@ILCzEq@",
+ ZR:"wwetGjc{zL{Dq@_@`@Uf@sAWSC[G}@MCh@Ej@Ej@IdAjBXTDpI`BbA`@PBz@?zGlAlHpAXH|CdAzJhDfEvAnC~@t@VhExA`@Lt@VTHlBp@nBn@dDjAfEtAjGvBtBbBZTt@l@BBNLBGbAeC@CnA}CDMPc@`@kAvAeEDMJYRq@|@mCNe@r@wBJWv@_Cl@iBPi@DQL_@h@gBDMBI`@qAbAyDFSH]dAyDFWFUH[XcAjAkE\\mA\\uAj@sBLe@PG^MvAc@@?REVKbBm@xBwA~AcA~C{BlF{EpDaCbCuApBqAb@WVWZWl@o@lDuElEkGJOQ_@AUDWfD}IZ{AJoBJgGDeEBgGBoH?o@@u@@cC@mEF@pJh@vAHbHd@~AHp@DnDRfBDtBBhB?zBEzCKpBOjDa@hTmC`@?|@KN@JHBBDJFJJFJBJCJGHMTMZOTOTIh@KrEm@hI_AfAI~@GpBEvBAlBDbCJ`FVh`@zBxEZvCXtB\\vBd@lBj@zAh@nAh@vBdAbB`ApBlAxJrGlBpAbC|AVP~CpBvBvAj@\\XPNJNJNFNHNHNHPHPHPFNFNFRFPDRFRDLDLBLBNDL@NBLBNBTBPBRBP@N?L@L@N?N?P?N?N?NAP?NANANAPAPCPALCJAJALCLCLAJCREPELEPEREPGPGTINIPGPIPKVMXM|@g@`BaAp@a@\\QPKNKdAm@tBoAtDyBxBqAdDmBd@Yl@[JGJEJGHAFCFCFAHCJALCVCVCTCj@E\\Cj@E`@Cb@CfAGAa@Ko@NGVEn@C",
  ZC:"wwetGjc{zLmMlD|mBpl@ra@grAxx@ao@`Fu`AvoDcAbmA|h@~r@gZqHq^~NyoHtiBgcGtXw~On}AanKqOoiGbKqcBkC}uCuTq_D`p@_hExP{_Dfn@ep@|I_]}XopA{L{rHnGwz@|rBsnGh^mi@lCqPcI_E",
- CM:"wjhsGbhkwLx@bAiB`PJvLgJ~P}GhFwChFcf@pzAcq@pjC{HjP}QtXt@nJM|WaB`D",
- CAN:"wjhsGbhkwLc@|_@oWt^sn@jsBySaKsRyEyPRIcf@qD{c@dBqNuu@xFyS{DaWzFiYqB",
+ CM:"wjhsGbhkwLEAG`@f@RDBLDJDCJAJ[pCKx@Gd@SdBAPQtAE`@CJ?JANANAXCbBA\\?V?HA^CxAAP?L?J@J@B@F@FBDFJHPc@p@KLe@t@Y`@y@nAGHGLKTKVMXCFGNO\\Qb@M^MVKTGLEJEFIPSZQTKLKHQPYT[TiAv@[RKASNSPQPQRQTOTOTQZQZQ\\O^M\\Yx@gClHcB~EwAjEM^{@hC_@lAkAfDoF~OIVgChIiDxKcD`LgD|MyA~F?\\K`@Kd@Uz@W`Ae@fBYdAU|@uBrIMb@I^IZ[jASx@_@|ASr@uBpIuBjIu@pCc@`Bc@`BcBlG[fAs@nCo@|BkBdHmArEyApFc@zASp@Od@IRGPUh@Yr@s@~Aa@x@c@z@eAvBKROXOTMTOVOXMRSZS\\QVOTMPQVKNOTW^k@v@mAfBcAxAq@r@IJMRILININGLGNITGNELCFCDEFCBCDMLC?C?C@C@EBABCDABADADAF?D?D?F@D@D@DBB@BBBBBB@FVBL@N@L@R@RBb@@ZF|B?VAZAnBCrAAvAChC?bAAh@?f@?Z?j@@p@?X?XS?S@BnBO?M?_@@?l@",
+ CAN:"wjhsGbhkwLEAG`@f@RDBLDJDCJAJ[pCKx@Gd@SdBAPQtAE`@CJ?JANANAXCbBA\\?V?HA^CxAAP?L?J@J@B@F@FBDFJHPc@p@KLe@t@Y`@y@nAGHGLKTKVMXCFGNO\\Qb@M^MVKTGLEJEFIPSZQTKLKHQPYT[TiAv@[RKASNSPQPQRQTOTOTQZQZQ\\O^M\\Yx@gClHcB~EwAjEM^{@hC_@lAkAfDoF~OIVgChIiDxKcD`LgD|MyA~F?\\YIk@U}Am@wAm@C?a@Qw@[a@Oy@]QGm@Um@WWKBW@KAIAGCCCAqAk@E???GBGPEVcAa@{@]gBs@i@Sm@Wg@S]OICYKOEOE[IUEMCo@Kc@Ge@Ci@C_@?a@?S?}@BgADiDJ_ABQ@Q??WAI?aAAiA?o@?g@?k@?e@?i@?yA?sE?iE?kC?s@?_@?SAU?W?UAS?OAM?QAYCYAUA[C_@Eg@Cg@Em@I{@QcCMqBIcAEc@AWC]CUCYE[CYE[G_@Ik@S{AEWCYEWAUAUAU?U@U@UBSDUBOFUFSt@eCDSFUBOBQBO?O@O?MAMAIAICKCMOLMFMHMHOFOFODODODQDM@OBM@UBU@W@]@uCD{BDkFF}BDY@]@S?U@[@[Bg@DI@]BSBE@oANe@F]Du@H]DUBO@e@FWBE@_BN}@D{@Dm@@a@A_@EKAQAUCWEi@Mc@Ke@QwCoAo@Sy@Oi@CKAq@A_@@]BYDc@LyBl@wHvBsBf@m@Jq@F{@Bk@Ag@Eq@KkAQaDq@SE_C_@y@Oc@G]?U@_@Do@JSDOD",
  BG:"obytGnx~_M|b@yl@ziAlq@tsAsaDdfBpj@|b@q}Or|I{rNyKmvPuo@o~K`rBg{EugBgwL|sGw{M_]g_FpD}gF|~@}~BzdBu~RdGuiHpVumA{zHqj@m]c{F",
  RM:"csusGbyvzLwLxCqHq^xNmnHziBsdGtXw~Or}AooKuOahGbKqcBkC}uCuTq_D`p@_hExP{_Dby@kmAcYmsAoH{`I",
- NHK:"ynpsGpumwLlWtB|W}FjSzDxs@{DxFeFh[uq@fI{EzeBzIiBpMiHvJpKyO@oHuCOdJqo@ysEokHzE_C",
- KP:"mfnsGzy`wL{E~BkRsa@{|BgyDqo@__AqGmLhBqLaAqLhz@{PzLEdoBxh@jb@`H|\\dPy@lD",
- PM:"q}lsGzoxvLx@mDvHrEtKrT~YbqC~BtDfWvlBzTxiAmKjGpPf}@nJlT{@la@oD~Hlu@xiAqKht@w^~h@cf@pzAcq@pjCw[zi@d@rc@aB`D"};
+ NHK:"ynpsGpumwLNEREn@K^ETA\\?b@Fx@N~B^RD`Dp@jAPp@Jf@Dj@@z@Cp@Gl@KrBg@vHwBxBm@b@MXE\\C^Ap@@J@h@Bx@Nn@RvCnAd@Pb@Jh@LVDTBP@J@^D`@@l@Az@E|@E~AODAVCd@GNATC\\Et@I\\Ed@GnAODARC\\CHAf@EZCZATAR?\\AXA|BEjFGzBEtCE\\AVATATCLANCLAPENENENENGNGLILILGNMVSPOJKFG@AX]T[HMBGP[P]L_@JWLYDKf@uAp@kB\\cAPe@Vo@Vq@Vm@P_@HSVi@`@s@Ve@|@wA`A{A\\k@Vc@Vg@`@y@hAkClAqCt@aBL[Ra@Ra@T_@V_@T[RURSRQTQTMTMTMVIVIVGTERCRARAR?`@?rA@b@@b@@^@b@?b@@b@@t@?P@rC?N?R@fB?H?tA@d@@\\@V@TBb@FXFlDl@l@Jf@F^BPBT@VBn@Bl@@jEFl@DnCNvAJbBLj@DNBpCXrAL~@HPBRBfAJdAJL@H?L@`AFN@L?J@Z@d@@R@Z@l@B~BHB@F?^Bp@DP@J@N@P@hBJH?N@ARAJC\\C`@A\\CBAZCz@AD?FCZEZGZGXIXUp@Un@Wn@Yl@MTOPQRIJCDU\\[b@A?C@c@j@AD?@C@A?C?CBaAx@EDADCF??BG@EDE`Ay@BCB?@?BA?@@DLV@@B?@?@Ab@i@@C?GAECEKQAAZc@T]HLBF@@@@D?B?DC@C\\_@Xe@NWHMRe@Pe@Pg@Ni@BKH]Jk@@E?A?C?AEUEUAMAK?O?I?Q@W@UAC@]Ba@B]@K@SOAI?iBKQADWBIf@oDHg@d@_DPuAF_@PiAFe@Fc@DSL{@Hm@PmAHg@\\gC@GVeBBM?ERsAD[DWZuBPoA@M@I?Iq@_AW]ACIKMQMQQUc@o@s@iAKMGIIK]g@OYW]OUGKOUcBkCYe@IYa@m@S]MIaAyAy@mAU]CGEGACSYIOm@{@_@m@[e@S[CEk@}@Wa@gAcBOg@k@_Ag@y@OWu@iAGIuAyB_AyAKOq@gAmAiBwBgDeAaBq@eAwAwB{BqDmAmBEGcA}AiAgBOUmCeEuD_Ga@o@qAqBaA}AkAgBkAmBs@gA_D}Eq@eA]i@U_@CCGIeA_B_@m@OWeAcBGK_@k@q@cAk@_AIKgCgEwCwEQ[CEOU_@m@[g@w@qAGI]k@mAwBWa@W_@m@_AS]]k@_@o@y@oAS]w@oAy@sAcAyAQWqAuBc@s@c@q@{@wAGKk@{@CEIMMQMUKQQY[e@q@iASYcAaBe@u@q@gAg@y@U_@]i@_@k@QYc@u@EGIKMSQ[U]Ye@{@uAS[q@eAi@}@kAoBiAgBAAWc@mAmBkG_KEGKOGMU]KQo@aAYc@IMe@q@MUS[Yc@QW]i@S]IMKQKM]k@[g@_@i@CGQW_@k@Yc@[g@SYKQIMYc@OWc@q@U_@MSKQOWKQ\\i@JQNQLONOHINGLCH?HBFF\\n@HMFMNW?C",
+ KP:"mfnsGzy`wL?BOVGLIL]o@GGICI?MBOFIHONMNOPKP]h@MWMUGMEGKUIOGOGMEKCEKWMWO[KU]u@k@oAO]eBsDO[Wk@qAqCuAyCGOk@mAWm@kBsC_@i@c@o@_B_CiCcDkB{CiEiH]i@Wc@cHmLoEqH_A}A_GwJkDyFaE}GwC}EeBwCyAcCoBaDsBiD{BuD{BwDaC{DiAkB{AiCeBuCuA}BsA{BwAaCuA}BkAmBuC}E{@wAgAsCiBaEi@cB{CaFSYOWMUKQOSMSMOOSKMMQKKIKKKIKKKKKIKKISS_@a@[YQOMMKKMMKKMKIKKKKKIKKKIKKKIMKMKKIMKMKMIMKOIMKOKOIOKOKQIQKQKQIQKQISMSKUKSKSIQKQIQIMGOIMIMIQKOMQKSKQKOKQGKqBaD}AiC[g@OYKQGKGKGKIMIKGIGKIKIKGIGIIIGKIIGIKIIKIIGGEEECGIIGIGEGKa@k@_AMQCEEKIOGKe@y@S]CGU]OYkAsBFKNSX_@JSFMBQD[BWF{AFuADwA@_A?i@Ac@C]EYGi@UsAU}ACOJENERIf@MvAe@dBa@rCm@jAUrCk@lFaAvBc@d@KjI{AxCi@jCi@DAt@O|@OfB[NC`@E^A^Ch@Cd@Ch@Af@?d@@F?T@`@D^B`@Dh@Hf@Hv@NNFpI|BfFvAfBf@`HjBvHxB`Dz@nBh@vF|A~Cx@|LjDjRfFdAXtI|BtAZdAVfAPf@HhEn@nDd@~AT|BZvBZbAR^Hj@N~@Zt@Zr@\\fMlGfD`BbD~AQ~@LFDDDH@J@HAHU|@CFEBCA_@Q",
+ PM:"q}lsGzoxvL^PB@DCBGT}@@IAIAKEIEEMGP_AzBhAh@Xl@\\\\T`@Zb@^j@h@`@`@VZ`@h@X^X`@\\j@JTNXXn@Tl@Tl@Rn@Rp@Pn@Pr@Lp@Nr@Jt@Jt@LhANvAvDd^pD~]r@zGr@xGvCfYjDl\\BNBPDNDLHLFJJHFDHFPLHFFHFHFLDLDLBTDVr@hFdA~HxEv]vB~Ox@dGFb@h@dEp@zE^rCj@jEXvBJn@Hn@Jj@Jv@PbALv@P`AX~An@hDP|@j@|CXxA\\fBZfB`@xBb@xBhA|Fz@fEh@bC`@hBr@bDrAjGBLHd@IDUNMFOHy@^WJKDEBwAn@IDuAj@SJE@EBCBCDCDCDAFADAJ@H?HJj@@DLr@TlAZ`BpBrK?Bh@lCLn@f@lCf@jCVtABFLt@P`ATjAd@`CHd@Jh@`@rBXzA^rBJ`@L^JZLV@DNXLPBFx@rABBJNhAdBBDh@x@@BLVFJDLDLBFBFDTBNDRNv@DZBL@L@L?N?L?LAHGzBIfDCdACjAC~@U~JE|AAXALALAJEJCJCH_@t@KPoAbCGNMRKRjBpCbA|Az@pA@@f@x@~@tAZf@JNRZrEhHXb@b@p@Vb@RRfAbBV`@j@|@BDRZZd@^l@l@z@HNRX@BDFBFT\\x@lA`AxADVv@lANHXd@bBjCNTFJNTV\\NX\\f@HJFHJLr@hAb@n@PTLPLPHJ@BV\\p@~@?HAHALQnA[tBEVEZSrA?DCLWdBAF]fCIf@QlAIl@Mz@ERGb@Gd@QhAG^QtAe@~CIf@g@nDCHEVG^ALS~@EPCJCJCFCHEJEFCDa@l@Y`@[`@ABQTuArBc@p@KLe@t@Y`@y@nAGHGLKTKVMXCFGNO\\Qb@M^MVKTGLEJEFIPSZQTKLKHQPYT[TiAv@[RKASNSPQPQRQTOTOTQZQZQ\\O^M\\Yx@gClHcB~EwAjEM^{@hC_@lAkAfDoF~OIVgChIiDxKcD`LgD|MyA~F?\\K`@Kd@Uz@W`Ae@fBYdAU|@uBrIMb@I^IZ[jASx@_@|ASr@uBpIuBjIu@pCc@`Bc@`BcBlG[fAs@nCo@|BkBdHmArEyApFc@zASp@Od@IRGPUh@Yr@s@~Aa@x@c@z@eAvBKROXOTMTOVOXMRSZS\\QVOTMPQVKNOTW^k@v@mAfBcAxAq@r@IJMRILININGLGNITGNELCFCDEFCBCDMLC?C?C@C@EBABCDABADADAF?D?D?F@D@D@DBB@BBBBBB@FVBL@N@L@R@RBb@@ZF|B?VAZAnBCrAAvAChC?bAAh@?f@?Z?j@@p@?X?XS?S@BnBO?M?_@@?l@"};
 const V={
- all:{s:[],car:['BX','ZC','CAN'],bus:['BG','RM'],g:[['1',45.51693,-73.56352,'Montréal','gran'],['2–6',45.40,-72.72,'Granby','gran'],['7–10',45.288,-72.17,'Magog','magog']]},
+ all:{s:[],car:['BX','ZC','CAN'],bus:['BG','RM'],g:[['1',45.51693,-73.56352,'Montréal','gran',42],['2–6',45.40,-72.72,'Granby','gran',-10],['7–10',45.288,-72.17,'Magog','magog',42]]},
  gran:{s:['2','3','4','5','6'],car:['BX','XVZ','XG','ZR','ZC'],bus:['BG','RM']},
  magog:{s:['7','8','9','10'],car:['ZC','CM','CAN'],bus:['RM']},
  sun:{s:['A','B','C','D','E'],car:['NHK','KP','PM'],bus:['BG','RM']}};
@@ -375,8 +375,8 @@ function show(v){
   for(const x of S)if(c.s.includes(x[0])){const p=[x[4],x[5]];pts.push(p);
    marks[x[0]]=L.marker(p,{title:x[2],icon:L.divIcon({className:'pin'+(isSun(x[0])?' sun':''),html:x[0],iconSize:[32,32]})}).bindPopup(`<b>${x[1]} · ${x[2]}</b><br>${x[3]}`).addTo(layer)}
   for(const g of c.g||[]){pts.push([g[1],g[2]]);
-   L.marker([g[1],g[2]],{title:g[3],icon:L.divIcon({className:'pin grp',html:`${g[0]} · ${g[3]}`,iconSize:[104,32]})}).on('click',()=>show(g[4])).addTo(layer)}
-  map.fitBounds(pts,{padding:v=='all'?[62,40]:[34,34],animate:false})}
+   L.marker([g[1],g[2]],{title:g[3],icon:L.divIcon({className:'pin grp',html:`${g[0]} · ${g[3]}`,iconSize:[104,32],iconAnchor:[52,g[5]]})}).on('click',()=>show(g[4])).addTo(layer)}
+  map.fitBounds(pts,{padding:v=='all'?[56,50]:[34,34],animate:false})}
  list()}
 for(const b of btn)b.addEventListener('click',()=>show(b.dataset.v));
 const off=()=>{sec.classList.add('nomap');list()};
@@ -384,7 +384,7 @@ list();
 const css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';css.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';css.crossOrigin='';document.head.append(css);
 const js=document.createElement('script');js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';js.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';js.crossOrigin='';
 js.onerror=off;
-js.onload=()=>{map=L.map('map',{scrollWheelZoom:false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);layer=L.layerGroup().addTo(map);show(cur)};
+js.onload=()=>{map=L.map('map',{scrollWheelZoom:false,zoomSnap:.25});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);layer=L.layerGroup().addTo(map);show(cur)};
 document.head.append(js);
 }
 </script>
