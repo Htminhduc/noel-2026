@@ -75,6 +75,11 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
 .arch summary small{display:block;font-size:13.5px;font-weight:600;color:var(--mute)}
 .arch .hs{margin-top:10px}
 .mapsec{margin-top:30px}
+.gmh{margin:0 0 8px}
+.gml{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.gml a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--pine);color:var(--snow);font-weight:600;text-decoration:none}
+.gml a:first-child{flex:1 0 100%;justify-content:center;min-height:52px}
+.gml a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .mbtn{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 .mbtn button{font:600 14px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer}
 .mbtn button[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:var(--snow)}
@@ -203,6 +208,15 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
 
  <section class="mapsec" id="bando" aria-labelledby="h-map">
   <h2 id="h-map">Bản đồ lịch trình</h2>
+  <p class="gmh"><b>Mở bằng Google Maps</b>, bấm một phát là có đường đi:</p>
+  <div class="gml">
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=1717+rue+Berri%2C+Montreal%2C+QC&amp;waypoints=2+rue+De+Richelieu%2C+Chambly%2C+QC%7CMaxi+320+boulevard+Leclerc+Ouest%2C+Granby%2C+QC%7C111+rue+Saint-Charles+Sud%2C+Granby%2C+QC%7C700+rue+Drummond%2C+Granby%2C+QC%7CZoo+de+Granby%2C+QC%7C120+rue+des+Pins%2C+Magog%2C+QC%7C69+Chemin+Roy%2C+Magog%2C+QC%7C2240+Chemin+du+Parc%2C+Orford%2C+QC%7C3321+chemin+du+Parc%2C+Orford%2C+QC&amp;destination=12+rue+Merry+Sud%2C+Magog%2C+QC">Cả chuyến</a>
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=1717+rue+Berri%2C+Montreal%2C+QC&amp;waypoints=2+rue+De+Richelieu%2C+Chambly%2C+QC%7CMaxi+320+boulevard+Leclerc+Ouest%2C+Granby%2C+QC%7C111+rue+Saint-Charles+Sud%2C+Granby%2C+QC%7C700+rue+Drummond%2C+Granby%2C+QC&amp;destination=Zoo+de+Granby%2C+QC">Sáng T7</a>
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=Zoo+de+Granby%2C+QC&amp;waypoints=2000+boulevard+Pierre-Laporte%2C+Bromont%2C+QC%7CZoo+de+Granby%2C+QC%7C120+rue+des+Pins%2C+Magog%2C+QC%7C2911+chemin+Milletta%2C+Magog%2C+QC%7C120+rue+des+Pins%2C+Magog%2C+QC%7C69+Chemin+Roy%2C+Magog%2C+QC&amp;destination=2240+Chemin+du+Parc%2C+Orford%2C+QC">Chiều T7</a>
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=2240+Chemin+du+Parc%2C+Orford%2C+QC&amp;waypoints=3321+chemin+du+Parc%2C+Orford%2C+QC%7C12+rue+Merry+Sud%2C+Magog%2C+QC%7C2911+chemin+Milletta%2C+Magog%2C+QC%7C12+rue+Merry+Sud%2C+Magog%2C+QC&amp;destination=Montreal%2C+QC">Chủ nhật</a>
+   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;origin=45.26580%2C-72.15300&amp;waypoints=45.26771%2C-72.16143%7C45.27036%2C-72.16158%7C45.26851%2C-72.15586&amp;destination=Maison+Merry%2C+Magog%2C+QC">Đi bộ Magog</a>
+  </div>
+  <p class="gmh"><b>Hoặc xem ngay ở đây:</b></p>
   <div class="mbtn" role="group" aria-label="Chọn đoạn đường">
    <button type="button" data-v="all" aria-pressed="true">Cả chuyến</button>
    <button type="button" data-v="gran" aria-pressed="false">T7: Granby</button>
@@ -211,10 +225,7 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
   </div>
   <div id="map" role="region" aria-label="Bản đồ các điểm dừng"></div>
   <ol class="stops" id="stops"></ol>
-  <p class="note">Nét liền là xe Quân, nét đứt đỏ là bus, nét chấm xanh là đi bộ, điểm xám là ghé thêm nếu còn sức. Mở cả tuyến trong Google Maps:
-   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=Montreal%2C+QC&amp;waypoints=2+rue+De+Richelieu%2C+Chambly%2C+QC%7CMaxi+320+boulevard+Leclerc+Ouest%2C+Granby%2C+QC%7C700+rue+Drummond%2C+Granby%2C+QC&amp;destination=Zoo+de+Granby%2C+QC">sáng 26</a> ·
-   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=Zoo+de+Granby%2C+QC&amp;waypoints=120+rue+des+Pins%2C+Magog%2C+QC%7C69+Chemin+Roy%2C+Magog%2C+QC&amp;destination=2240+Chemin+du+Parc%2C+Orford%2C+QC">chiều 26</a> ·
-   <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;origin=2240+Chemin+du+Parc%2C+Orford%2C+QC&amp;waypoints=3321+chemin+du+Parc%2C+Orford%2C+QC%7CParc+de+la+Pointe-Merry%2C+Magog%2C+QC&amp;destination=2911+chemin+Milletta%2C+Magog%2C+QC">chủ nhật 27</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;origin=45.26580%2C-72.15300&amp;waypoints=45.26771%2C-72.16143%7C45.27036%2C-72.16158%7C45.26851%2C-72.15586&amp;destination=Maison+Merry%2C+Magog%2C+QC">đi bộ Magog</a></p>
+  <p class="note">Nét liền là xe Quân, nét đứt đỏ là bus, nét chấm xanh là đi bộ, điểm xám là ghé thêm nếu còn sức.</p>
  </section>
 
  <section class="play" id="chim" aria-labelledby="h-chim">
