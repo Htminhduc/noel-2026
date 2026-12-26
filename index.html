@@ -126,7 +126,7 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
    <div>
     <h3>Mỗi người</h3>
     <ul class="chk">
-     <li><label><input type="checkbox" data-k="p-boi"><span class="t"><b>Đồ bơi</b>, dép không trơn<small>Hot tub mở 9:00–22:00; sáng 27 trả nhà 9:30 nên ngâm tối 26. Đeo kính áp tròng thì mang kính thường</small></span></label></li>
+     <li><label><input type="checkbox" data-k="p-boi"><span class="t"><b>Đồ bơi</b>, dép không trơn<small>Hot tub mở 9:00–22:00; ngâm tối 26, và sáng 27 nếu bỏ đoạn đi rừng. Đeo kính áp tròng thì mang kính thường</small></span></label></li>
      <li><label><input type="checkbox" data-k="p-khan"><span class="t">Khăn tắm cũ cho hot tub, túi nilon đựng đồ ướt<small>Nhà có khăn tắm, nhưng 6 người dùng chung và không có máy sấy quần áo</small></span></label></li>
      <li><label><input type="checkbox" data-k="p-ao"><span class="t">Áo khoác chắn gió, áo len hoặc nỉ, áo giữ nhiệt<small>Ở zoo cảm giác khoảng −5 tới −1°C; mặc nhiều lớp để cởi bớt khi vào các nhà có sưởi</small></span></label></li>
      <li><label><input type="checkbox" data-k="p-mu"><span class="t">Mũ che tai, găng tay, khăn quàng<small>Gió giật 40–60 km/h lúc trưa</small></span></label></li>
@@ -176,6 +176,7 @@ input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(
     <div class="d" role="rowheader">CN 27</div><div role="cell"><b>7:45</b></div><div role="cell">Nướng lò đùi gà, khoai lang, xúc xích còn lại (khoảng 45 phút); 8:30 ăn cùng mì và nước lẩu còn dư, rồi dọn nhà</div>
     <div role="cell"></div><div role="cell"><b>9:30</b></div><div role="cell">Trả nhà, chở 2 lượt lên cổng Le Cerisier, mỗi lượt khoảng 6 phút</div>
     <div role="cell"></div><div role="cell"><b>9:50–10:40</b></div><div role="cell"><b>Đi bộ trong rừng Mont-Orford</b>, <a href="https://www.google.com/maps/search/?api=1&amp;query=3321+chemin+du+Parc%2C+Orford%2C+QC">3321 Chemin du Parc</a>: đường số 2, dễ, đi khoảng 20 phút rồi quay lại. Vé $10,28 mỗi người; đường có thể đóng băng, thuê đinh bám giày $8,25 ở cổng. Sáng đó xem lại <a href="https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford#modale=conditions-neige">đường nào mở</a></div>
+    <div role="cell"></div><div role="cell"><b>Hoặc</b></div><div role="cell"><b>Bỏ đoạn đi rừng, ngâm hot tub ở nhà</b> 9:00–10:15, trả nhà 10:40, từ 11:15 lịch như cũ. Sáng đó tùy sức và tùy đường mà chọn; chốt đi rừng rồi hãy mua vé công viên</div>
     <div role="cell"></div><div role="cell"><b>11:15</b></div><div role="cell">Tới trung tâm Magog (chở 2 lượt, mỗi lượt khoảng 11 phút), 11:30 ăn trưa ở rue Principale. Đậu xe ở đây luôn tới 15:00</div>
     <div role="cell"></div><div role="cell"><b>12:30–14:00</b></div><div role="cell"><b>Đi bộ quanh Magog, đủ 6 người</b>: vòng khoảng 2,9 km, chừng 40 phút đi, còn lại là dừng xem và chụp hình. Tháp ngắm cảnh Pointe-Merry, tượng Magog, tượng quái vật hồ Memphré, nhà thờ Saint-Patrice, nhà hát Vieux Clocher. Xem nút <a href="#bando">"CN: đi bộ Magog"</a> trên bản đồ</div>
     <div role="cell"></div><div role="cell"><b>14:00–15:00</b></div><div role="cell"><b>Nghỉ trong nhà:</b> <a href="https://www.maisonmerry.ca/coordonnees-et-horaire">Maison Merry</a> (bảo tàng nhỏ, chủ nhật này mở 12:00–17:00, $12, sinh viên $7) hoặc ngồi cà phê ở rue Principale</div>
@@ -347,7 +348,7 @@ const S=[
  ['10','17:45','Đường đuốc','Đã mua 6 vé',45.28290,-72.17925,'69 Chemin Roy, Magog, QC'],
  ['11','18:50','Cozyvibe','Lẩu, hockey, hot tub',45.30938,-72.16510,'2240 Chemin du Parc, Orford, QC'],
  ['A','9:30','Cozyvibe','Trả nhà, chở 2 lượt',45.30938,-72.16510,'2240 Chemin du Parc, Orford, QC'],
- ['B','9:50','Rừng Mont-Orford','Đi bộ đường số 2, dễ',45.32188,-72.21745,'3321 chemin du Parc, Orford, QC'],
+ ['B','9:50','Rừng Mont-Orford','Đi bộ đường số 2, dễ; hoặc ở nhà ngâm hot tub',45.32188,-72.21745,'3321 chemin du Parc, Orford, QC'],
  ['C','11:15','Trung tâm Magog','Ăn trưa, 12:30 đi bộ, 14:00 nghỉ',45.26625,-72.15533,'12 rue Merry Sud, Magog, QC'],
  ['C1','11:30','Rue Principale','Ăn trưa, đậu xe luôn ở đây',45.26580,-72.15300,'rue Principale Ouest, Magog, QC'],
  ['C2','12:30','Cầu sông Magog','Nơi khai sinh thị trấn',45.26592,-72.15570,'45.26592,-72.15570'],
